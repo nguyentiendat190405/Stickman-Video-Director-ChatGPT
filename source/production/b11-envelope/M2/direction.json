@@ -1,0 +1,122 @@
+[
+  {
+    "accent": "dữ liệu",
+    "intent": "điềm tĩnh",
+    "rate": 3.65,
+    "pause": 0.2,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "ba phút",
+    "intent": "áp đặt",
+    "rate": 3.45,
+    "pause": 0.25,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "ký lệnh bắt",
+    "intent": "chốt lạnh",
+    "rate": 3.35,
+    "pause": 0.65,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "Anh Hưng",
+    "intent": "nhẹ nhưng lạnh",
+    "rate": 3.15,
+    "pause": 0.35,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "ba lần",
+    "intent": "nhắc chi tiết",
+    "rate": 3.5,
+    "pause": 0.25,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "bị xóa",
+    "intent": "đối chiếu",
+    "rate": 3.5,
+    "pause": 0.3,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "đúng ba lần",
+    "intent": "câu hỏi mồi",
+    "rate": 3.25,
+    "pause": 1.0,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "xoay lệch",
+    "intent": "lạnh",
+    "rate": 3.2,
+    "pause": 0.28,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "hai giờ mười lăm",
+    "intent": "nhấn mốc",
+    "rate": 3.25,
+    "pause": 0.45,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "Sau khi",
+    "intent": "chốt hạ",
+    "rate": 3.05,
+    "pause": 1.0,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "Cảm ơn",
+    "intent": "điềm tĩnh",
+    "rate": 3.35,
+    "pause": 0.45,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "chưa bao giờ",
+    "intent": "hạ giọng",
+    "rate": 3.1,
+    "pause": 0.9,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  }
+]

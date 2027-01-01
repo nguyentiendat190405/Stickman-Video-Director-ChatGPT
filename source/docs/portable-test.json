@@ -1,0 +1,24 @@
+{
+  "file": "preview.mp4",
+  "sha256": "b26a03cd1a8fa7ada56aa76d92995bcafac51ef6eefc61390da48ce87e1d0994",
+  "frames": 150,
+  "dimensions": [
+    960,
+    540
+  ],
+  "fps": "30/1",
+  "audio": "aac",
+  "channels": 2,
+  "drift_ms": 0,
+  "lufs": -15.2,
+  "peak_db": -2.1,
+  "asr": "Tối nay 5 ngày tiền gó cửa, ai đang đứng ngoài kia?",
+  "script": "Tối nay, Nam nghe tiếng gõ cửa. Ai đang đứng ngoài kia?",
+  "edits": 4,
+  "units": 12,
+  "low_change_seconds": [
+    4.25
+  ],
+  "intervals": 19,
+  "approved": false
+}

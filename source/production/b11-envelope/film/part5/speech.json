@@ -1,0 +1,163 @@
+[
+  {
+    "text": "Th\u00ec... th\u00ec t\u00f4i \u0111o\u00e1n v\u1eady th\u00f4i!",
+    "start": 0.12,
+    "voice": "00.wav",
+    "stop_sample": 81927,
+    "stop": 1.7068125,
+    "caption_end": 1.8668125,
+    "lines": [
+      "Th\u00ec... th\u00ec t\u00f4i \u0111o\u00e1n v\u1eady th\u00f4i!"
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "M\u00e0 camera h\u00e0nh lang B v\u1ed1n \u0111\u00e3 b\u1ecb xoay l\u1ec7ch sang tr\u00e1i r\u1ed3i.",
+    "start": 2.12,
+    "voice": "01.wav",
+    "stop_sample": 255331,
+    "stop": 5.319395833333333,
+    "caption_end": 5.44,
+    "lines": [
+      "M\u00e0 camera h\u00e0nh lang B v\u1ed1n \u0111\u00e3",
+      "b\u1ecb xoay l\u1ec7ch sang tr\u00e1i r\u1ed3i."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "C\u00f3 kh\u00f4i ph\u1ee5c \u0111\u01b0\u1ee3c, c\u0169ng ch\u1eb3ng quay th\u1ea5y c\u1eeda k\u00e9t s\u1eaft \u0111\u00e2u!",
+    "start": 5.58,
+    "voice": "02.wav",
+    "stop_sample": 411130,
+    "stop": 8.565208333333333,
+    "caption_end": 8.725208333333333,
+    "lines": [
+      "C\u00f3 kh\u00f4i ph\u1ee5c \u0111\u01b0\u1ee3c, c\u0169ng ch\u1eb3ng",
+      "quay th\u1ea5y c\u1eeda k\u00e9t s\u1eaft \u0111\u00e2u!"
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Camera h\u00e0nh lang B ch\u1ec9 b\u1ecb xoay l\u1ec7ch",
+    "start": 10.59,
+    "voice": "03.wav",
+    "stop_sample": 608942,
+    "stop": 12.686291666666667,
+    "caption_end": 12.79,
+    "lines": [
+      "Camera h\u00e0nh lang B ch\u1ec9 b\u1ecb xoay l\u1ec7ch"
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "v\u00e0o l\u00fac hai gi\u1edd m\u01b0\u1eddi l\u0103m s\u00e1ng h\u00f4m qua.",
+    "start": 13.07,
+    "voice": "04.wav",
+    "stop_sample": 720048,
+    "stop": 15.001,
+    "caption_end": 15.161,
+    "lines": [
+      "v\u00e0o l\u00fac hai gi\u1edd m\u01b0\u1eddi l\u0103m s\u00e1ng h\u00f4m qua."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Sau khi v\u1ee5 tr\u1ed9m x\u1ea3y ra.",
+    "start": 16.27,
+    "voice": "05.wav",
+    "stop_sample": 853449,
+    "stop": 17.7801875,
+    "caption_end": 17.9401875,
+    "lines": [
+      "Sau khi v\u1ee5 tr\u1ed9m x\u1ea3y ra."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "H\u01b0ng nh\u1eadn ra m\u00ecnh v\u1eeba \u0111\u1ec3 l\u1ed9 m\u1ed9t chi ti\u1ebft m\u00e0 ch\u1ec9 th\u1ee7 ph\u1ea1m m\u1edbi bi\u1ebft.",
+    "start": 20.84,
+    "voice": "06.wav",
+    "stop_sample": 1150400,
+    "stop": 23.966666666666665,
+    "caption_end": 24.08,
+    "lines": [
+      "H\u01b0ng nh\u1eadn ra m\u00ecnh v\u1eeba \u0111\u1ec3 l\u1ed9 m\u1ed9t",
+      "chi ti\u1ebft m\u00e0 ch\u1ec9 th\u1ee7 ph\u1ea1m m\u1edbi bi\u1ebft."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Anh ta b\u1eadt d\u1eady, ch\u1ed9p l\u1ea5y phong b\u00ec tr\u00ean b\u00e0n,",
+    "start": 24.71,
+    "voice": "07.wav",
+    "stop_sample": 1288202,
+    "stop": 26.837541666666667,
+    "caption_end": 26.997541666666667,
+    "lines": [
+      "Anh ta b\u1eadt d\u1eady, ch\u1ed9p",
+      "l\u1ea5y phong b\u00ec tr\u00ean b\u00e0n,"
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "r\u1ed3i x\u00e9 to\u1ea1c n\u00f3 ra \u0111\u1ec3 ti\u00eau h\u1ee7y b\u1eb1ng ch\u1ee9ng.",
+    "start": 27.54,
+    "voice": "08.wav",
+    "stop_sample": 1426947,
+    "stop": 29.7280625,
+    "caption_end": 29.8880625,
+    "lines": [
+      "r\u1ed3i x\u00e9 to\u1ea1c n\u00f3 ra \u0111\u1ec3",
+      "ti\u00eau h\u1ee7y b\u1eb1ng ch\u1ee9ng."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Nh\u01b0ng khi t\u1edd gi\u1ea5y r\u01a1i xu\u1ed1ng b\u00e0n,",
+    "start": 31.6,
+    "voice": "09.wav",
+    "stop_sample": 1597022,
+    "stop": 33.27129166666667,
+    "caption_end": 33.4,
+    "lines": [
+      "Nh\u01b0ng khi t\u1edd gi\u1ea5y r\u01a1i xu\u1ed1ng b\u00e0n,"
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "H\u01b0ng ch\u1ebft l\u1eb7ng.",
+    "start": 35.1,
+    "voice": "10.wav",
+    "stop_sample": 1723343,
+    "stop": 35.90297916666667,
+    "caption_end": 36.02,
+    "lines": [
+      "H\u01b0ng ch\u1ebft l\u1eb7ng."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "\u0110\u00f3 ch\u1ec9 l\u00e0 m\u1ed9t t\u1edd gi\u1ea5y tr\u1eafng tr\u01a1n.",
+    "start": 38.52,
+    "voice": "11.wav",
+    "stop_sample": 1940243,
+    "stop": 40.421729166666665,
+    "caption_end": 40.56,
+    "lines": [
+      "\u0110\u00f3 ch\u1ec9 l\u00e0 m\u1ed9t t\u1edd gi\u1ea5y tr\u1eafng tr\u01a1n."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  }
+]

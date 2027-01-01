@@ -1,0 +1,104 @@
+{
+  "voices": [
+    "Phạm Tuyên"
+  ],
+  "lines": [
+    {
+      "id": "l016",
+      "text": "Thám tử, nếu các anh thật sự khôi phục được dữ liệu,",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l017",
+      "text": "từ ổ cứng đã bị ghi đè ba lần,",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l018",
+      "text": "thì chắc anh đã còng tay tôi ngay ngoài cửa.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l019",
+      "text": "Chứ đâu cần ngồi đây chơi trò đếm ngược.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l020",
+      "text": "Hãy nói về sự thật đi.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l021",
+      "text": "Hai giờ sáng hôm đó, tôi đang ở nhà.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l022",
+      "text": "Tôi có hóa đơn giao đồ ăn lúc một giờ năm mươi.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l023",
+      "text": "Còn anh bảo vệ ca đêm, lại tắt bộ đàm suốt mười lăm phút.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l024",
+      "text": "Để đi ngủ.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l025",
+      "text": "Ông giám đốc thì đang nợ ngân hàng ngập đầu.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l030",
+      "text": "Thời gian sắp hết rồi đấy, thám tử.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l031",
+      "text": "Anh cứ xé phong bì ra đi.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l032",
+      "text": "Tôi cũng rất tò mò xem các anh đã tìm được gì.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l045",
+      "text": "Thì... thì tôi đoán vậy thôi!",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l046",
+      "text": "Mà camera hành lang B vốn đã bị xoay lệch sang trái rồi.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l047",
+      "text": "Có khôi phục được, cũng chẳng quay thấy cửa két sắt đâu!",
+      "at": 0,
+      "latest_end": 12
+    }
+  ],
+  "refs": "B11 V5 V10 S1 S2 S7"
+}

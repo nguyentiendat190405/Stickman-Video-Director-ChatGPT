@@ -1,0 +1,95 @@
+a1 1 0.98 Phòng trọ của Nam và Khang có một cái ghế.
+a2 0 0.94 ta tháng nay chưa ai nhìn thấy nó,
+a3 0 0.90 không phải vì mất vì quần áo phụ kiến rồi.
+a4 0 0.93 Bên cạnh là 6 cái bát mì xếp chồng lên nhau.
+a5 2 0.96 Cái dưới cùng, hai đứa cũng không nhớ là của ai.
+a6 0 0.99 Mọi thứ vẫn hết sức bình thường.
+a7 0 0.95 Cho đến khi điện thoại của Nam dung lên.
+a8 0 0.78 Mẹ nhấn.
+a9 1 0.83 Kháng ơi, dậy ngay.
+a10 1 0.96 Mẹ tao đang đứng ở đầu ngõ.
+a11 0 0.99 Mười lăm phút nữa mẹ lên tới phòng.
+a12 1 0.61 Cái gì? 15 phút á.
+a13 2 0.67 Tiền tìm cá chối đã mất 10 phút rồi.
+b1 0 1.00 Đừng bao giờ đánh giá thấp sinh viên khi sắp đến hạn.
+b2 0 0.95 Mới 3 giây trước, hai đứa còn chẳng buồn ngồi dậy.
+b3 0 0.99 Giờ thì cả một ban chỉ huy đã được thành lập.
+b4 0 0.98 Nam trải giấy ra vẽ sơ đồ căn phòng.
+b5 1 0.94 Bên trái là núi quần áo, bên phải là tháp bắt mì.
+b6 0 0.95 Nghe đây, không kịp giặt đâu.
+b7 0 0.82 Thứ gì dấu được thì dấu.
+b8 1 0.89 Thế còn thứ không dấu được.
+b9 1 0.76 Nghát xuống gầm dường.
+b10 0 0.65 Đó, tao lo đóng bác.
+b11 0 0.79 Em núi bên kia, mày tự sửa đi nhé.
+b12 0 0.93 Hai đứa đập tay rồi lau về hai hướng.
+b13 0 0.99 Kế hoạch rất đơn giản.
+b14 0 0.93 Chỉ có một thứ nam quyền tính.
+b15 1 0.76 thể tích kế tủ,
+c1 0 0.81 Nằm gòng quần áo trên ghế, trên dường rồi dưới sản.
+c2 0 0.89 Tiện tay nhặt luôn trước tất mất tích từ tháng trước.
+c3 1 0.95 Lần đầu tiên sau 3 tháng, cái ghế lại được thấy ánh mặt trời.
+c4 0 0.89 Nam ôm cả đúng, lao đào tiến về phía tủ.
+c5 0 0.95 Nhét vào, đóng lại.
+c6 1 0.89 Cái tù trả lại.
+c7 0 0.99 Nam nhét thêm lần nữa.
+c8 0 0.95 Lần này, cái tù trả thẳng vào mặt.
+c9 1 0.93 Đến đây thì phải vận dụng chiến thức vật lý lớp mời,
+c10 1 0.89 2 chân đạp sàn, lưng ép chặt cửa tủ,
+c11 0 0.95 một tay dữ nguyên tay còn lại với lấy,
+c12 0 0.99 cuộn băng dính,
+c13 0 0.99 một đường chéo, thêm một đường nữa cho chắc.
+c14 0 0.91 Xong, gọn gàng, tinh tế.
+c15 0 0.97 Miễn là không ai mở ra.
+d1 0 0.92 Ở đầu bên kia, Khang cũng vừa nhất được tháp mì 6 tầng.
+d2 0 0.90 Từ đây ra bồn rửa, đúng 4 bước.
+d3 1 0.96 Bước thứ nhất, an toàn.
+d4 0 0.76 Bước thứ 2, vấn ổn.
+d5 0 0.81 Bước thứ 3.
+d6 1 0.96 là một chiếc dép,
+d7 1 0.90 cả 6 cái bát đồng loạt cất cánh,
+d8 1 0.78 khăn trượt một mạch, ngửa người đưa 2 tay già,
+d9 0 0.57 1 cái, 2 cái, 3 cái,
+d10 0 0.54 4 năm.
+d11 1 0.82 cái thứ 6 về đích.
+d12 0 1.00 Không vỡ một cái nào.
+d13 0 0.91 Còn cái lo nước ngọt thì lặng lẽ lan xuống gầm dường.
+d14 1 0.90 Thồng đã gọn nhưng vẫn còn mùi mì tôm,
+d15 0 0.95 Em giải quyết bằng nửa bình xịt phòng.
+d16 0 0.93 Thơm chưa?
+d17 2 1.00 Tao không biết.
+d18 0 0.79 Đào có thể được đâu?
+e1 0 0.82 Đúng phút thứ 15 có tiếng bước trên ngoài hành lang,
+e2 0 0.99 rồi ba tiếng gõ cửa.
+e3 1 0.90 hai đứa nhìm nhau.
+e4 0 0.99 Chưa đầy một giây sau, cả hai đã ngồi thẳng lưng bên bàn học.
+e5 0 0.94 Trăm chú đến mức, nam còn chẳng kịp nhìn xem mình đang đọc gì.
+e6 1 0.98 Mẹ bước vào, nhìn quanh một lượt.
+e7 0 0.93 Ô, hôm nay hai đứa dọn phòng sạch sẽ quá nhỉ.
+e8 0 0.97 Lại còn thơm nữa chứ.
+e9 0 0.83 Dạ, bọn con lúc nào trả vọn gang hả mẹ?
+e10 0 0.94 Đúng lúc ấy ở phía sau lưng khẳng,
+e11 0 0.92 một một đầu băng dính từ từ bong ra.
+e12 1 0.97 Đầu bên kia cũng xin nghỉ,
+e13 0 0.91 thấy là toàn bộ tủ quần áo của Nam
+e14 0 0.90 chuyển sang người Khang cưới
+e15 0 0.82 giới gầm dường một cái lo nước ngọt thông thả lan ra
+e16 1 0.92 dừng lại ngay trước mũi dày của mẹ,
+f1 0 0.91 Cả phòng im phang phắc.
+f2 1 0.92 Từ giữa đúng quần áo, một bàn tay từ từ thỏ ra.
+f3 0 0.94 Khàng vẫn còn đủ lịch sự, để chào mẹ.
+f4 0 0.93 Mẹ đặt giỏ trái cây xuống bàn rồi miềm cười.
+f5 0 0.97 Mẹ ghé qua, mang cho hai đứa ít hoa quả thôi.
+f6 1 0.95 Mà này cái tủ nhà mình hình như hơi chặt rồi đấy.
+f7 0 0.98 Thôi hai đứa học tiếp đi.
+f8 0 0.82 À, năm này,
+f9 1 0.84 con xây quyền sách lại, đọc thế mọi cổ lắm.
+f10 1 0.84 15 phút dọn phòng, không một cái bát nào vỡ.
+f11 0 0.99 Chỉ có một thứ vỡ ngay từ lúc mẹ bước vào,
+f12 0 0.98 kế hoạch qua mặt mẹ.
+a 0.32 32.12577
+b 32.12577 68.15725
+c 68.15725 106.04073
+d 106.04073 145.50323
+e 145.50323 190.11352
+f 190.11352 225.5

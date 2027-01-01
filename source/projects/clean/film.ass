@@ -1,0 +1,101 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narrator,Noto Sans,71,&H00E6F8FF,&H000000FF,&H00191213,&H600F0A14,-1,0,0,0,100,100,0,0,1,5,1.9,2,80,80,66,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:02.69,Narrator,,0,0,0,,Phòng trọ của Nam và Khang, có một cái ghế.
+Dialogue: 0,0:00:02.89,0:00:04.95,Narrator,,0,0,0,,Ba tháng nay, chưa ai nhìn thấy nó.
+Dialogue: 0,0:00:05.70,0:00:08.20,Narrator,,0,0,0,,Không phải vì mất. Vì quần áo phủ kín rồi.
+Dialogue: 0,0:00:08.43,0:00:11.09,Narrator,,0,0,0,,Bên cạnh là sáu cái bát mì, xếp chồng lên nhau.
+Dialogue: 0,0:00:11.22,0:00:13.74,Narrator,,0,0,0,,Cái dưới cùng, hai đứa cũng không nhớ là của ai.
+Dialogue: 0,0:00:14.53,0:00:16.27,Narrator,,0,0,0,,Mọi thứ vẫn hết sức bình thường.
+Dialogue: 0,0:00:16.50,0:00:18.77,Narrator,,0,0,0,,Cho đến khi, điện thoại của Nam rung lên.
+Dialogue: 0,0:00:19.10,0:00:19.82,Narrator,,0,0,0,,Mẹ nhắn.
+Dialogue: 0,0:00:21.20,0:00:22.71,Narrator,,0,0,0,,Khang ơi! Dậy ngay!
+Dialogue: 0,0:00:22.85,0:00:24.40,Narrator,,0,0,0,,Mẹ tao đang đứng ở đầu ngõ.
+Dialogue: 0,0:00:24.47,0:00:26.26,Narrator,,0,0,0,,Mười lăm phút nữa mẹ lên tới phòng!
+Dialogue: 0,0:00:26.53,0:00:28.44,Narrator,,0,0,0,,Cái gì? Mười lăm phút á?
+Dialogue: 0,0:00:28.59,0:00:31.20,Narrator,,0,0,0,,Riêng tìm cái chổi, đã mất mười phút rồi!
+Dialogue: 0,0:00:32.13,0:00:34.83,Narrator,,0,0,0,,Đừng bao giờ đánh giá thấp sinh viên, khi sắp đến hạn.
+Dialogue: 0,0:00:34.97,0:00:37.64,Narrator,,0,0,0,,Mới ba giây trước, hai đứa còn chẳng buồn ngồi dậy.
+Dialogue: 0,0:00:37.83,0:00:40.28,Narrator,,0,0,0,,Giờ thì, cả một ban chỉ huy đã được thành lập.
+Dialogue: 0,0:00:40.81,0:00:43.11,Narrator,,0,0,0,,Nam trải giấy ra, vẽ sơ đồ căn phòng.
+Dialogue: 0,0:00:43.42,0:00:46.38,Narrator,,0,0,0,,Bên trái là núi quần áo. Bên phải là tháp bát mì.
+Dialogue: 0,0:00:46.63,0:00:48.40,Narrator,,0,0,0,,Nghe đây. Không kịp giặt đâu.
+Dialogue: 0,0:00:48.44,0:00:50.07,Narrator,,0,0,0,,Thứ gì giấu được, thì giấu.
+Dialogue: 0,0:00:50.33,0:00:51.92,Narrator,,0,0,0,,Thế còn thứ không giấu được?
+Dialogue: 0,0:00:52.10,0:00:53.38,Narrator,,0,0,0,,Nhét xuống gầm giường!
+Dialogue: 0,0:00:54.06,0:00:55.70,Narrator,,0,0,0,,Rõ! Tao lo đống bát.
+Dialogue: 0,0:00:55.78,0:00:58.27,Narrator,,0,0,0,,Cái núi bên kia, mày tự xử đi nhé!
+Dialogue: 0,0:00:58.58,0:01:00.98,Narrator,,0,0,0,,Hai đứa đập tay, rồi lao về hai hướng.
+Dialogue: 0,0:01:02.31,0:01:03.63,Narrator,,0,0,0,,Kế hoạch rất đơn giản.
+Dialogue: 0,0:01:03.84,0:01:05.47,Narrator,,0,0,0,,Chỉ có một thứ Nam quên tính.
+Dialogue: 0,0:01:06.05,0:01:07.11,Narrator,,0,0,0,,Thể tích cái tủ.
+Dialogue: 0,0:01:08.16,0:01:11.11,Narrator,,0,0,0,,Nam gom quần áo trên ghế, trên giường, rồi dưới sàn.
+Dialogue: 0,0:01:11.20,0:01:13.93,Narrator,,0,0,0,,Tiện tay, nhặt luôn chiếc tất mất tích từ tháng trước.
+Dialogue: 0,0:01:14.13,0:01:17.33,Narrator,,0,0,0,,Lần đầu tiên sau ba tháng,\Ncái ghế lại được thấy ánh mặt trời.
+Dialogue: 0,0:01:18.09,0:01:20.47,Narrator,,0,0,0,,Nam ôm cả đống, lảo đảo tiến về phía tủ.
+Dialogue: 0,0:01:20.71,0:01:21.96,Narrator,,0,0,0,,Nhét vào. Đóng lại.
+Dialogue: 0,0:01:22.12,0:01:23.17,Narrator,,0,0,0,,Cái tủ, trả lại.
+Dialogue: 0,0:01:24.21,0:01:25.51,Narrator,,0,0,0,,Nam nhét thêm lần nữa.
+Dialogue: 0,0:01:25.63,0:01:27.43,Narrator,,0,0,0,,Lần này, cái tủ trả thẳng vào mặt.
+Dialogue: 0,0:01:28.61,0:01:31.41,Narrator,,0,0,0,,Đến đây thì, phải vận dụng kiến thức vật lý lớp mười.
+Dialogue: 0,0:01:31.63,0:01:33.85,Narrator,,0,0,0,,Hai chân đạp sàn. Lưng ép chặt cửa tủ.
+Dialogue: 0,0:01:33.95,0:01:36.05,Narrator,,0,0,0,,Một tay giữ nguyên, tay còn lại với lấy...
+Dialogue: 0,0:01:36.33,0:01:37.16,Narrator,,0,0,0,,cuộn băng dính.
+Dialogue: 0,0:01:38.07,0:01:40.31,Narrator,,0,0,0,,Một đường chéo. Thêm một đường nữa cho chắc.
+Dialogue: 0,0:01:41.24,0:01:43.20,Narrator,,0,0,0,,Xong! Gọn gàng. Tinh tế.
+Dialogue: 0,0:01:43.61,0:01:45.28,Narrator,,0,0,0,,Miễn là, không ai mở ra.
+Dialogue: 0,0:01:46.04,0:01:49.11,Narrator,,0,0,0,,Ở đầu bên kia, Khang cũng vừa\Nnhấc được tháp mì sáu tầng.
+Dialogue: 0,0:01:49.19,0:01:51.02,Narrator,,0,0,0,,Từ đây ra bồn rửa, đúng bốn bước.
+Dialogue: 0,0:01:51.19,0:01:52.52,Narrator,,0,0,0,,Bước thứ nhất, an toàn.
+Dialogue: 0,0:01:53.35,0:01:54.71,Narrator,,0,0,0,,Bước thứ hai, vẫn ổn.
+Dialogue: 0,0:01:55.54,0:01:56.38,Narrator,,0,0,0,,Bước thứ ba...
+Dialogue: 0,0:01:57.16,0:01:58.13,Narrator,,0,0,0,,là một chiếc dép.
+Dialogue: 0,0:01:59.01,0:02:00.88,Narrator,,0,0,0,,Cả sáu cái bát, đồng loạt cất cánh!
+Dialogue: 0,0:02:01.71,0:02:04.42,Narrator,,0,0,0,,Khang trượt một mạch, ngửa người, đưa hai tay ra.
+Dialogue: 0,0:02:04.53,0:02:06.35,Narrator,,0,0,0,,Một cái. Hai cái. Ba cái.
+Dialogue: 0,0:02:06.78,0:02:07.53,Narrator,,0,0,0,,Bốn. Năm.
+Dialogue: 0,0:02:08.01,0:02:09.36,Narrator,,0,0,0,,Cái thứ sáu, về đích!
+Dialogue: 0,0:02:10.49,0:02:11.74,Narrator,,0,0,0,,Không vỡ một cái nào.
+Dialogue: 0,0:02:12.54,0:02:15.50,Narrator,,0,0,0,,Còn cái lon nước ngọt, thì lặng lẽ lăn xuống gầm giường.
+Dialogue: 0,0:02:15.86,0:02:18.12,Narrator,,0,0,0,,Phòng đã gọn. Nhưng vẫn còn mùi mì tôm.
+Dialogue: 0,0:02:18.36,0:02:20.25,Narrator,,0,0,0,,Nam giải quyết bằng nửa bình xịt phòng.
+Dialogue: 0,0:02:20.92,0:02:21.70,Narrator,,0,0,0,,Thơm chưa?
+Dialogue: 0,0:02:21.96,0:02:22.92,Narrator,,0,0,0,,Tao không biết!
+Dialogue: 0,0:02:23.20,0:02:24.48,Narrator,,0,0,0,,Tao có thở được đâu!
+Dialogue: 0,0:02:25.50,0:02:28.32,Narrator,,0,0,0,,Đúng phút thứ mười lăm,\Ncó tiếng bước chân ngoài hành lang.
+Dialogue: 0,0:02:28.52,0:02:29.82,Narrator,,0,0,0,,Rồi ba tiếng gõ cửa.
+Dialogue: 0,0:02:31.40,0:02:32.41,Narrator,,0,0,0,,Hai đứa nhìn nhau.
+Dialogue: 0,0:02:33.17,0:02:36.49,Narrator,,0,0,0,,Chưa đầy một giây sau,\Ncả hai đã ngồi thẳng lưng bên bàn học.
+Dialogue: 0,0:02:36.73,0:02:40.12,Narrator,,0,0,0,,Chăm chú đến mức, Nam còn chẳng\Nkịp nhìn xem mình đang đọc gì.
+Dialogue: 0,0:02:40.49,0:02:42.18,Narrator,,0,0,0,,Mẹ bước vào, nhìn quanh một lượt.
+Dialogue: 0,0:02:42.84,0:02:45.88,Narrator,,0,0,0,,Ồ, hôm nay hai đứa dọn phòng sạch sẽ quá nhỉ!
+Dialogue: 0,0:02:46.00,0:02:47.42,Narrator,,0,0,0,,Lại còn thơm nữa chứ.
+Dialogue: 0,0:02:47.74,0:02:50.34,Narrator,,0,0,0,,Dạ... bọn con lúc nào chả gọn gàng hả mẹ.
+Dialogue: 0,0:02:50.97,0:02:53.04,Narrator,,0,0,0,,Đúng lúc ấy, ở phía sau lưng Khang,
+Dialogue: 0,0:02:53.32,0:02:55.38,Narrator,,0,0,0,,một đầu băng dính, từ từ bong ra.
+Dialogue: 0,0:02:56.03,0:02:57.59,Narrator,,0,0,0,,Đầu bên kia, cũng xin nghỉ.
+Dialogue: 0,0:02:58.57,0:03:00.89,Narrator,,0,0,0,,Và thế là, toàn bộ tủ quần áo của Nam,
+Dialogue: 0,0:03:01.41,0:03:02.46,Narrator,,0,0,0,,chuyển sang người Khang.
+Dialogue: 0,0:03:03.79,0:03:06.93,Narrator,,0,0,0,,Từ dưới gầm giường,\Nmột cái lon nước ngọt thong thả lăn ra.
+Dialogue: 0,0:03:07.13,0:03:09.08,Narrator,,0,0,0,,Dừng lại, ngay trước mũi giày của mẹ.
+Dialogue: 0,0:03:10.11,0:03:11.52,Narrator,,0,0,0,,Cả phòng, im phăng phắc.
+Dialogue: 0,0:03:13.00,0:03:15.75,Narrator,,0,0,0,,Từ giữa đống quần áo, một bàn tay từ từ thò ra.
+Dialogue: 0,0:03:16.00,0:03:18.31,Narrator,,0,0,0,,Khang vẫn còn đủ lịch sự, để chào mẹ.
+Dialogue: 0,0:03:19.14,0:03:21.68,Narrator,,0,0,0,,Mẹ đặt giỏ trái cây xuống bàn, rồi mỉm cười.
+Dialogue: 0,0:03:21.98,0:03:24.91,Narrator,,0,0,0,,Mẹ ghé qua, mang cho hai đứa ít hoa quả thôi.
+Dialogue: 0,0:03:25.19,0:03:28.05,Narrator,,0,0,0,,Mà này, cái tủ nhà mình, hình như hơi chật rồi đấy.
+Dialogue: 0,0:03:28.45,0:03:30.05,Narrator,,0,0,0,,Thôi, hai đứa học tiếp đi.
+Dialogue: 0,0:03:30.24,0:03:31.16,Narrator,,0,0,0,,À, Nam này.
+Dialogue: 0,0:03:31.99,0:03:34.68,Narrator,,0,0,0,,Con xoay quyển sách lại, đọc thế mỏi cổ lắm.
+Dialogue: 0,0:03:36.08,0:03:38.77,Narrator,,0,0,0,,Mười lăm phút dọn phòng. Không một cái bát nào vỡ.
+Dialogue: 0,0:03:39.23,0:03:41.65,Narrator,,0,0,0,,Chỉ có một thứ, vỡ ngay từ lúc mẹ bước vào.
+Dialogue: 0,0:03:42.15,0:03:43.31,Narrator,,0,0,0,,Kế hoạch qua mặt mẹ.

@@ -1,0 +1,382 @@
+[
+  {
+    "accent": "hai triệu đô",
+    "intent": "mở lạnh",
+    "rate": 3.6,
+    "pause": 0.28,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "hai giờ sáng",
+    "intent": "hạ giọng",
+    "rate": 3.55,
+    "pause": 0.42,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "ba người",
+    "intent": "giải thích",
+    "rate": 4.0,
+    "pause": 0.18,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "Hưng",
+    "intent": "giới thiệu",
+    "rate": 3.8,
+    "pause": 0.45,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "Không dấu vân tay",
+    "intent": "liệt kê lạnh",
+    "rate": 3.85,
+    "pause": 0.24,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "không hề",
+    "intent": "đảo kỳ vọng",
+    "rate": 3.7,
+    "pause": 0.22,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "phong bì",
+    "intent": "gieo câu hỏi",
+    "rate": 3.45,
+    "pause": 0.65,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "đồng hồ",
+    "intent": "kéo nhịp",
+    "rate": 3.25,
+    "pause": 0.72,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "tim",
+    "intent": "quan sát",
+    "rate": 4.0,
+    "pause": 0.18,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "run",
+    "intent": "nhấn ngắn",
+    "rate": 3.8,
+    "pause": 0.36,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "khác",
+    "intent": "đảo nhịp",
+    "rate": 3.35,
+    "pause": 0.42,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "sửa lại kính",
+    "intent": "quan sát",
+    "rate": 3.85,
+    "pause": 0.16,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "nhìn thẳng",
+    "intent": "để phản ứng",
+    "rate": 3.6,
+    "pause": 0.42,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "rành rọt",
+    "intent": "phân tích",
+    "rate": 3.85,
+    "pause": 0.23,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 3,
+    "normalizedASRErrors": 3
+  },
+  {
+    "accent": "tự bào chữa",
+    "intent": "phân tích",
+    "rate": 4.0,
+    "pause": 0.14,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "hai người",
+    "intent": "tiếp",
+    "rate": 4.15,
+    "pause": 0.16,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "muốn biết",
+    "intent": "giấu thông tin",
+    "rate": 3.9,
+    "pause": 0.42,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "hai mươi giây",
+    "intent": "bóp thời gian",
+    "rate": 3.3,
+    "pause": 0.48,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "từ từ",
+    "intent": "kéo căng",
+    "rate": 3.45,
+    "pause": 0.24,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "mép giấy",
+    "intent": "cận tay",
+    "rate": 3.35,
+    "pause": 0.28,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "dừng lại",
+    "intent": "ngắt",
+    "rate": 3.3,
+    "pause": 0.8,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "câu rất bình thường",
+    "intent": "dẫn mồi",
+    "rate": 3.5,
+    "pause": 0.5,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "lặng đi",
+    "intent": "đợi phản ứng",
+    "rate": 3.45,
+    "pause": 0.35,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "liếc nhanh",
+    "intent": "quan sát",
+    "rate": 4.1,
+    "pause": 0.17,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "cái bẫy",
+    "intent": "thắt nút",
+    "rate": 3.8,
+    "pause": 0.6,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "chi tiết",
+    "intent": "đẩy cao",
+    "rate": 4.15,
+    "pause": 0.18,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "bật dậy",
+    "intent": "dồn dập",
+    "rate": 4.3,
+    "pause": 0.12,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "xé toạc",
+    "intent": "đỉnh điểm",
+    "rate": 4.2,
+    "pause": 0.35,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "tờ giấy",
+    "intent": "giảm nhịp",
+    "rate": 3.3,
+    "pause": 0.6,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "chết lặng",
+    "intent": "khoảng lặng",
+    "rate": 3.25,
+    "pause": 0.9,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "trắng trơn",
+    "intent": "lật bài",
+    "rate": 3.05,
+    "pause": 1.35,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "Chưa từng có",
+    "intent": "giải đáp",
+    "rate": 3.65,
+    "pause": 0.24,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "nỗi sợ",
+    "intent": "suy ngẫm",
+    "rate": 3.75,
+    "pause": 0.22,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "thông minh",
+    "intent": "phân tích",
+    "rate": 3.85,
+    "pause": 0.12,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "thủ phạm",
+    "intent": "kết nối",
+    "rate": 3.8,
+    "pause": 0.4,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "đồng hồ",
+    "intent": "lật lớp cuối",
+    "rate": 3.5,
+    "pause": 0.5,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "người thua cuộc",
+    "intent": "kết phim",
+    "rate": 3.3,
+    "pause": 0.55,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "lật bài trước",
+    "intent": "chậm và dứt",
+    "rate": 3.05,
+    "pause": 1.8,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  }
+]

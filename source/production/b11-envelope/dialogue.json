@@ -1,0 +1,662 @@
+[
+  {
+    "id": "l000",
+    "scene": 1,
+    "role": "N",
+    "rate": 3.6,
+    "pause": 0.28,
+    "accent": "hai triệu đô",
+    "intent": "mở lạnh",
+    "text": "Viên kim cương trị giá hai triệu đô đã biến mất khỏi két sắt."
+  },
+  {
+    "id": "l001",
+    "scene": 1,
+    "role": "N",
+    "rate": 3.55,
+    "pause": 0.42,
+    "accent": "hai giờ sáng",
+    "intent": "hạ giọng",
+    "text": "Thời điểm xảy ra vụ trộm là hai giờ sáng."
+  },
+  {
+    "id": "l002",
+    "scene": 1,
+    "role": "N",
+    "rate": 4.0,
+    "pause": 0.18,
+    "accent": "ba người",
+    "intent": "giải thích",
+    "text": "Chỉ có ba người biết mật khẩu: giám đốc, bảo vệ ca đêm,"
+  },
+  {
+    "id": "l003",
+    "scene": 1,
+    "role": "N",
+    "rate": 3.8,
+    "pause": 0.45,
+    "accent": "Hưng",
+    "intent": "giới thiệu",
+    "text": "và kế toán trưởng tên Hưng."
+  },
+  {
+    "id": "l004",
+    "scene": 1,
+    "role": "N",
+    "rate": 3.85,
+    "pause": 0.24,
+    "accent": "Không dấu vân tay",
+    "intent": "liệt kê lạnh",
+    "text": "Không dấu vân tay, không dấu cạy phá. Dữ liệu camera cũng biến mất."
+  },
+  {
+    "id": "l005",
+    "scene": 1,
+    "role": "N",
+    "rate": 3.7,
+    "pause": 0.22,
+    "accent": "không hề",
+    "intent": "đảo kỳ vọng",
+    "text": "Nhưng trong phòng hỏi cung số bốn, thám tử Minh không hề lo lắng."
+  },
+  {
+    "id": "l006",
+    "scene": 1,
+    "role": "N",
+    "rate": 3.45,
+    "pause": 0.65,
+    "accent": "phong bì",
+    "intent": "gieo câu hỏi",
+    "text": "Anh chỉ đặt lên bàn một chiếc phong bì dán kín,"
+  },
+  {
+    "id": "l007",
+    "scene": 1,
+    "role": "N",
+    "rate": 3.25,
+    "pause": 0.72,
+    "accent": "đồng hồ",
+    "intent": "kéo nhịp",
+    "text": "và một chiếc đồng hồ bấm giờ."
+  },
+  {
+    "id": "l008",
+    "scene": 2,
+    "role": "M",
+    "rate": 3.65,
+    "pause": 0.2,
+    "accent": "dữ liệu",
+    "intent": "điềm tĩnh",
+    "text": "Trong phong bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục."
+  },
+  {
+    "id": "l009",
+    "scene": 2,
+    "role": "M",
+    "rate": 3.45,
+    "pause": 0.25,
+    "accent": "ba phút",
+    "intent": "áp đặt",
+    "text": "Tôi cho anh đúng ba phút để tự khai."
+  },
+  {
+    "id": "l010",
+    "scene": 2,
+    "role": "M",
+    "rate": 3.35,
+    "pause": 0.65,
+    "accent": "ký lệnh bắt",
+    "intent": "chốt lạnh",
+    "text": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt."
+  },
+  {
+    "id": "l011",
+    "scene": 2,
+    "role": "N",
+    "rate": 4.0,
+    "pause": 0.18,
+    "accent": "tim",
+    "intent": "quan sát",
+    "text": "Nếu là kẻ trộm bình thường, lúc này tim đã đập loạn nhịp."
+  },
+  {
+    "id": "l012",
+    "scene": 2,
+    "role": "N",
+    "rate": 3.8,
+    "pause": 0.36,
+    "accent": "run",
+    "intent": "nhấn ngắn",
+    "text": "Hai tay có thể bắt đầu run."
+  },
+  {
+    "id": "l013",
+    "scene": 2,
+    "role": "N",
+    "rate": 3.35,
+    "pause": 0.42,
+    "accent": "khác",
+    "intent": "đảo nhịp",
+    "text": "Riêng Hưng thì khác."
+  },
+  {
+    "id": "l014",
+    "scene": 2,
+    "role": "N",
+    "rate": 3.85,
+    "pause": 0.16,
+    "accent": "sửa lại kính",
+    "intent": "quan sát",
+    "text": "Anh ta chẳng nhìn phong bì, chỉ thong thả sửa lại kính,"
+  },
+  {
+    "id": "l015",
+    "scene": 2,
+    "role": "N",
+    "rate": 3.6,
+    "pause": 0.42,
+    "accent": "nhìn thẳng",
+    "intent": "để phản ứng",
+    "text": "rồi nhìn thẳng vào mắt viên thám tử."
+  },
+  {
+    "id": "l016",
+    "scene": 2,
+    "role": "H",
+    "rate": 4.0,
+    "pause": 0.16,
+    "accent": "thật sự",
+    "intent": "mỉa mai",
+    "text": "Thám tử, nếu các anh thật sự khôi phục được dữ liệu,"
+  },
+  {
+    "id": "l017",
+    "scene": 2,
+    "role": "H",
+    "rate": 3.85,
+    "pause": 0.18,
+    "accent": "ba lần",
+    "intent": "tự tin",
+    "text": "từ ổ cứng đã bị ghi đè ba lần,"
+  },
+  {
+    "id": "l018",
+    "scene": 2,
+    "role": "H",
+    "rate": 4.25,
+    "pause": 0.18,
+    "accent": "còng tay",
+    "intent": "vặn lại",
+    "text": "thì chắc anh đã còng tay tôi ngay ngoài cửa."
+  },
+  {
+    "id": "l019",
+    "scene": 2,
+    "role": "H",
+    "rate": 3.9,
+    "pause": 0.7,
+    "accent": "đếm ngược",
+    "intent": "đắc ý",
+    "text": "Chứ đâu cần ngồi đây chơi trò đếm ngược."
+  },
+  {
+    "id": "l020",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.25,
+    "pause": 0.25,
+    "accent": "sự thật",
+    "intent": "tăng nhịp",
+    "text": "Hãy nói về sự thật đi."
+  },
+  {
+    "id": "l021",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.3,
+    "pause": 0.14,
+    "accent": "ở nhà",
+    "intent": "lập luận",
+    "text": "Hai giờ sáng hôm đó, tôi đang ở nhà."
+  },
+  {
+    "id": "l022",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.35,
+    "pause": 0.16,
+    "accent": "hóa đơn",
+    "intent": "dồn dẫn chứng",
+    "text": "Tôi có hóa đơn giao đồ ăn lúc một giờ năm mươi."
+  },
+  {
+    "id": "l023",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.35,
+    "pause": 0.18,
+    "accent": "bảo vệ",
+    "intent": "chuyển nghi vấn",
+    "text": "Còn anh bảo vệ ca đêm, lại tắt bộ đàm suốt mười lăm phút."
+  },
+  {
+    "id": "l024",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.1,
+    "pause": 0.22,
+    "accent": "đi ngủ",
+    "intent": "khinh thường",
+    "text": "Để đi ngủ."
+  },
+  {
+    "id": "l025",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.2,
+    "pause": 0.5,
+    "accent": "nợ ngân hàng",
+    "intent": "kết",
+    "text": "Ông giám đốc thì đang nợ ngân hàng ngập đầu."
+  },
+  {
+    "id": "l026",
+    "scene": 3,
+    "role": "N",
+    "rate": 3.85,
+    "pause": 0.23,
+    "accent": "rành rọt",
+    "intent": "phân tích",
+    "text": "Hưng trả lời rành rọt từng câu."
+  },
+  {
+    "id": "l027",
+    "scene": 3,
+    "role": "N",
+    "rate": 4.0,
+    "pause": 0.14,
+    "accent": "tự bào chữa",
+    "intent": "phân tích",
+    "text": "Anh ta không chỉ tự bào chữa, mà còn đẩy nghi vấn"
+  },
+  {
+    "id": "l028",
+    "scene": 3,
+    "role": "N",
+    "rate": 4.15,
+    "pause": 0.16,
+    "accent": "hai người",
+    "intent": "tiếp",
+    "text": "sang hai người còn lại."
+  },
+  {
+    "id": "l029",
+    "scene": 3,
+    "role": "N",
+    "rate": 3.9,
+    "pause": 0.42,
+    "accent": "muốn biết",
+    "intent": "giấu thông tin",
+    "text": "Hưng muốn biết trong chiếc phong bì có gì."
+  },
+  {
+    "id": "l030",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.05,
+    "pause": 0.22,
+    "accent": "sắp hết",
+    "intent": "giễu nhẹ",
+    "text": "Thời gian sắp hết rồi đấy, thám tử."
+  },
+  {
+    "id": "l031",
+    "scene": 3,
+    "role": "H",
+    "rate": 4.1,
+    "pause": 0.17,
+    "accent": "xé phong bì",
+    "intent": "thách thức",
+    "text": "Anh cứ xé phong bì ra đi."
+  },
+  {
+    "id": "l032",
+    "scene": 3,
+    "role": "H",
+    "rate": 3.8,
+    "pause": 0.65,
+    "accent": "tò mò",
+    "intent": "khiêu khích",
+    "text": "Tôi cũng rất tò mò xem các anh đã tìm được gì."
+  },
+  {
+    "id": "l033",
+    "scene": 4,
+    "role": "N",
+    "rate": 3.3,
+    "pause": 0.48,
+    "accent": "hai mươi giây",
+    "intent": "bóp thời gian",
+    "text": "Đồng hồ chỉ còn hai mươi giây."
+  },
+  {
+    "id": "l034",
+    "scene": 4,
+    "role": "N",
+    "rate": 3.45,
+    "pause": 0.24,
+    "accent": "từ từ",
+    "intent": "kéo căng",
+    "text": "Minh từ từ nâng chiếc phong bì lên."
+  },
+  {
+    "id": "l035",
+    "scene": 4,
+    "role": "N",
+    "rate": 3.35,
+    "pause": 0.28,
+    "accent": "mép giấy",
+    "intent": "cận tay",
+    "text": "Anh đặt ngón tay vào mép giấy."
+  },
+  {
+    "id": "l036",
+    "scene": 4,
+    "role": "N",
+    "rate": 3.3,
+    "pause": 0.8,
+    "accent": "dừng lại",
+    "intent": "ngắt",
+    "text": "Đúng lúc chuẩn bị xé, anh đột nhiên dừng lại."
+  },
+  {
+    "id": "l037",
+    "scene": 4,
+    "role": "N",
+    "rate": 3.5,
+    "pause": 0.5,
+    "accent": "câu rất bình thường",
+    "intent": "dẫn mồi",
+    "text": "Minh ngước mắt lên và hỏi một câu rất bình thường."
+  },
+  {
+    "id": "l038",
+    "scene": 4,
+    "role": "M",
+    "rate": 3.15,
+    "pause": 0.35,
+    "accent": "Anh Hưng",
+    "intent": "nhẹ nhưng lạnh",
+    "text": "Anh Hưng này."
+  },
+  {
+    "id": "l039",
+    "scene": 4,
+    "role": "M",
+    "rate": 3.5,
+    "pause": 0.25,
+    "accent": "ba lần",
+    "intent": "nhắc chi tiết",
+    "text": "Anh vừa nói ổ cứng đã bị ghi đè ba lần."
+  },
+  {
+    "id": "l040",
+    "scene": 4,
+    "role": "M",
+    "rate": 3.5,
+    "pause": 0.3,
+    "accent": "bị xóa",
+    "intent": "đối chiếu",
+    "text": "Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa."
+  },
+  {
+    "id": "l041",
+    "scene": 4,
+    "role": "M",
+    "rate": 3.25,
+    "pause": 1.0,
+    "accent": "đúng ba lần",
+    "intent": "câu hỏi mồi",
+    "text": "Làm sao anh biết nó bị ghi đè đúng ba lần?"
+  },
+  {
+    "id": "l042",
+    "scene": 4,
+    "role": "N",
+    "rate": 3.45,
+    "pause": 0.35,
+    "accent": "lặng đi",
+    "intent": "đợi phản ứng",
+    "text": "Cả căn phòng bỗng lặng đi."
+  },
+  {
+    "id": "l043",
+    "scene": 4,
+    "role": "N",
+    "rate": 4.1,
+    "pause": 0.17,
+    "accent": "liếc nhanh",
+    "intent": "quan sát",
+    "text": "Hưng liếc nhanh xuống mặt bàn rồi vội vàng lấy lại bình tĩnh."
+  },
+  {
+    "id": "l044",
+    "scene": 4,
+    "role": "N",
+    "rate": 3.8,
+    "pause": 0.6,
+    "accent": "cái bẫy",
+    "intent": "thắt nút",
+    "text": "Chính sự vội vàng đó đã đẩy anh ta vào cái bẫy thứ hai."
+  },
+  {
+    "id": "l045",
+    "scene": 5,
+    "role": "H",
+    "rate": 3.7,
+    "pause": 0.2,
+    "accent": "đoán",
+    "intent": "ấp úng",
+    "text": "Thì... thì tôi đoán vậy thôi!"
+  },
+  {
+    "id": "l046",
+    "scene": 5,
+    "role": "H",
+    "rate": 4.55,
+    "pause": 0.14,
+    "accent": "xoay lệch",
+    "intent": "nói vội",
+    "text": "Mà camera hành lang B vốn đã bị xoay lệch sang trái rồi."
+  },
+  {
+    "id": "l047",
+    "scene": 5,
+    "role": "H",
+    "rate": 4.65,
+    "pause": 0.7,
+    "accent": "chẳng quay thấy",
+    "intent": "phản xạ",
+    "text": "Có khôi phục được, cũng chẳng quay thấy cửa két sắt đâu!"
+  },
+  {
+    "id": "l048",
+    "scene": 5,
+    "role": "M",
+    "rate": 3.2,
+    "pause": 0.28,
+    "accent": "xoay lệch",
+    "intent": "lạnh",
+    "text": "Camera hành lang B chỉ bị xoay lệch"
+  },
+  {
+    "id": "l049",
+    "scene": 5,
+    "role": "M",
+    "rate": 3.25,
+    "pause": 0.45,
+    "accent": "hai giờ mười lăm",
+    "intent": "nhấn mốc",
+    "text": "vào lúc hai giờ mười lăm sáng hôm qua."
+  },
+  {
+    "id": "l050",
+    "scene": 5,
+    "role": "M",
+    "rate": 3.05,
+    "pause": 1.0,
+    "accent": "Sau khi",
+    "intent": "chốt hạ",
+    "text": "Sau khi vụ trộm xảy ra."
+  },
+  {
+    "id": "l051",
+    "scene": 5,
+    "role": "N",
+    "rate": 4.15,
+    "pause": 0.18,
+    "accent": "chi tiết",
+    "intent": "đẩy cao",
+    "text": "Hưng nhận ra mình vừa để lộ một chi tiết mà chỉ thủ phạm mới biết."
+  },
+  {
+    "id": "l052",
+    "scene": 5,
+    "role": "N",
+    "rate": 4.3,
+    "pause": 0.12,
+    "accent": "bật dậy",
+    "intent": "dồn dập",
+    "text": "Anh ta bật dậy, chộp lấy phong bì trên bàn,"
+  },
+  {
+    "id": "l053",
+    "scene": 5,
+    "role": "N",
+    "rate": 4.2,
+    "pause": 0.35,
+    "accent": "xé toạc",
+    "intent": "đỉnh điểm",
+    "text": "rồi xé toạc nó ra để tiêu hủy bằng chứng."
+  },
+  {
+    "id": "l054",
+    "scene": 5,
+    "role": "N",
+    "rate": 3.3,
+    "pause": 0.6,
+    "accent": "tờ giấy",
+    "intent": "giảm nhịp",
+    "text": "Nhưng khi tờ giấy rơi xuống bàn,"
+  },
+  {
+    "id": "l055",
+    "scene": 5,
+    "role": "N",
+    "rate": 3.25,
+    "pause": 0.9,
+    "accent": "chết lặng",
+    "intent": "khoảng lặng",
+    "text": "Hưng chết lặng."
+  },
+  {
+    "id": "l056",
+    "scene": 5,
+    "role": "N",
+    "rate": 3.05,
+    "pause": 1.35,
+    "accent": "trắng trơn",
+    "intent": "lật bài",
+    "text": "Đó chỉ là một tờ giấy trắng trơn."
+  },
+  {
+    "id": "l057",
+    "scene": 6,
+    "role": "N",
+    "rate": 3.65,
+    "pause": 0.24,
+    "accent": "Chưa từng có",
+    "intent": "giải đáp",
+    "text": "Chưa từng có dữ liệu camera nào được khôi phục."
+  },
+  {
+    "id": "l058",
+    "scene": 6,
+    "role": "N",
+    "rate": 3.75,
+    "pause": 0.22,
+    "accent": "nỗi sợ",
+    "intent": "suy ngẫm",
+    "text": "Minh dùng chiếc phong bì để khơi lên nỗi sợ bị lộ."
+  },
+  {
+    "id": "l059",
+    "scene": 6,
+    "role": "N",
+    "rate": 3.85,
+    "pause": 0.12,
+    "accent": "thông minh",
+    "intent": "phân tích",
+    "text": "Hưng càng thông minh, càng cố chứng minh mình vô tội,"
+  },
+  {
+    "id": "l060",
+    "scene": 6,
+    "role": "N",
+    "rate": 3.8,
+    "pause": 0.4,
+    "accent": "thủ phạm",
+    "intent": "kết nối",
+    "text": "thì lại càng dễ nói ra những điều chỉ thủ phạm mới biết."
+  },
+  {
+    "id": "l061",
+    "scene": 6,
+    "role": "N",
+    "rate": 3.5,
+    "pause": 0.5,
+    "accent": "đồng hồ",
+    "intent": "lật lớp cuối",
+    "text": "Minh lật chiếc đồng hồ lên. Bên dưới là một máy ghi âm."
+  },
+  {
+    "id": "l062",
+    "scene": 6,
+    "role": "M",
+    "rate": 3.35,
+    "pause": 0.45,
+    "accent": "Cảm ơn",
+    "intent": "điềm tĩnh",
+    "text": "Cảm ơn anh vì lời khai vừa rồi."
+  },
+  {
+    "id": "l063",
+    "scene": 6,
+    "role": "M",
+    "rate": 3.1,
+    "pause": 0.9,
+    "accent": "chưa bao giờ",
+    "intent": "hạ giọng",
+    "text": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì."
+  },
+  {
+    "id": "l064",
+    "scene": 6,
+    "role": "N",
+    "rate": 3.3,
+    "pause": 0.55,
+    "accent": "người thua cuộc",
+    "intent": "kết phim",
+    "text": "Khi đấu trí, người thua cuộc"
+  },
+  {
+    "id": "l065",
+    "scene": 6,
+    "role": "N",
+    "rate": 3.05,
+    "pause": 1.8,
+    "accent": "lật bài trước",
+    "intent": "chậm và dứt",
+    "text": "thường là người vội vàng lật bài trước."
+  }
+]

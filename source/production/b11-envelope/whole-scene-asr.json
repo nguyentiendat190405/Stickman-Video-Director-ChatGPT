@@ -1,0 +1,44 @@
+[
+  {
+    "scene": 1,
+    "edits": 22,
+    "units": 89,
+    "transcript": "Viên kim cương trị giá 2 triệu đô đã biến mất khỏi kết sắt. Thơ điểm xảy ra vụ trộm là 2 giờ sáng. Chỉ có 3 người biết mật khẩu giám đốc, bảo vệ ca đêm và kế toán trưởng tên hừng. Không dầu vân tay, không dấu cậy phá, dữ liệu camera cũng biến mất. Nhưng trong phòng hỏi cung số 4, thám tử Minh không hề lo lặng. Anh chỉ đặt lên bàn một chiếc phong bì giáng kín và một chiếc đồng hồ bấm giờ Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+    "expected": "Viên kim cương trị giá hai triệu đô đã biến mất khỏi két sắt. Thời điểm xảy ra vụ trộm là hai giờ sáng. Chỉ có ba người biết mật khẩu: giám đốc, bảo vệ ca đêm, và kế toán trưởng tên Hưng. Không dấu vân tay, không dấu cạy phá. Dữ liệu camera cũng biến mất. Nhưng trong phòng hỏi cung số bốn, thám tử Minh không hề lo lắng. Anh chỉ đặt lên bàn một chiếc phong bì dán kín, và một chiếc đồng hồ bấm giờ."
+  },
+  {
+    "scene": 2,
+    "edits": 10,
+    "units": 118,
+    "transcript": "Trong phòng bì là dữ liệu camera mà độ kỹ thuật vừa khôi phục. Tôi cho anh đúng 3 phút để tự khai. Sau đó, tôi sẽ mở nó ra và ký lệnh bắt. Nếu là kẻ trộm bình thường, lúc này tim đã đập loạn nhịp. 2 tay có thể bắt đầu dùn. Diêng hưng thì khác. Anh ta chẳng nhìn phòng bì, chỉ thông thả sở lại kính. Rồi nhìn thẳng vào mắt viên thám tử. Thám tử, nếu các anh thật sự khôi phục được dữ liệu. Từ ổ cứng đã bị ghi đề ba lần, thì chắc anh đã cộng tay tôi ngay ngoài cửa. Chứ đâu cần ngồi đây chơi trò điếm ngược.",
+    "expected": "Trong phong bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục. Tôi cho anh đúng ba phút để tự khai. Sau đó, tôi sẽ mở nó ra và ký lệnh bắt. Nếu là kẻ trộm bình thường, lúc này tim đã đập loạn nhịp. Hai tay có thể bắt đầu run. Riêng Hưng thì khác. Anh ta chẳng nhìn phong bì, chỉ thong thả sửa lại kính, rồi nhìn thẳng vào mắt viên thám tử. Thám tử, nếu các anh thật sự khôi phục được dữ liệu, từ ổ cứng đã bị ghi đè ba lần, thì chắc anh đã còng tay tôi ngay ngoài cửa. Chứ đâu cần ngồi đây chơi trò đếm ngược."
+  },
+  {
+    "scene": 3,
+    "edits": 5,
+    "units": 114,
+    "transcript": "Hãy nói về sự thật đi, hai giờ sáng hôm đó tôi đang ở nhà. Tôi có hóa đơn giao đồ ăn lúc một giờ 50, còn anh bảo vệ ca đêm, lại tắt bộ đàm suốt 15 phút để đi ngủ. Ông giám đốc thì đang nợ ngân hàng ngập đầu. Hưng trả lời danh giọt từng câu, anh ta không chỉ tự bào chữa mà còn đẩy nghi vấn, sang hai người còn lại, hưng muốn biết trong chiếc phong bì có gì. Thời gian sắp hết rồi đấy, thám tử, ảnh cứ sẽ phóng bì ra đi, tôi cũng rất tò mò xem các anh đã tìm được gì.",
+    "expected": "Hãy nói về sự thật đi. Hai giờ sáng hôm đó, tôi đang ở nhà. Tôi có hóa đơn giao đồ ăn lúc một giờ năm mươi. Còn anh bảo vệ ca đêm, lại tắt bộ đàm suốt mười lăm phút. Để đi ngủ. Ông giám đốc thì đang nợ ngân hàng ngập đầu. Hưng trả lời rành rọt từng câu. Anh ta không chỉ tự bào chữa, mà còn đẩy nghi vấn sang hai người còn lại. Hưng muốn biết trong chiếc phong bì có gì. Thời gian sắp hết rồi đấy, thám tử. Anh cứ xé phong bì ra đi. Tôi cũng rất tò mò xem các anh đã tìm được gì."
+  },
+  {
+    "scene": 4,
+    "edits": 6,
+    "units": 113,
+    "transcript": "Đồng hồ chỉ còn 20 giây. Mình từ từ nâng chiếc phong bị lên, anh đặt ngón tay vào mép giấy. Đúng lúc chuẩn bị xé, anh đột nhiên dừng lại. Mình ngước mắt lên và hỏi một câu rất bình thường. Anh Hưng này, anh vừa nói ổ cứng đã bị ghi đẻ 3 lần. Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa. Làm sao anh biết nó bị ghi đẻ đúng 3 lần? Cả căn phòng bỗng lặng đi, hưng lứt nhanh xuống mặt bàn rồi vội vàng lấy lại bình tĩnh. Chính sự vội vàng đó đã đẩy anh ta vào cái bẫy thứ 2.",
+    "expected": "Đồng hồ chỉ còn hai mươi giây. Minh từ từ nâng chiếc phong bì lên. Anh đặt ngón tay vào mép giấy. Đúng lúc chuẩn bị xé, anh đột nhiên dừng lại. Minh ngước mắt lên và hỏi một câu rất bình thường. Anh Hưng này. Anh vừa nói ổ cứng đã bị ghi đè ba lần. Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa. Làm sao anh biết nó bị ghi đè đúng ba lần? Cả căn phòng bỗng lặng đi. Hưng liếc nhanh xuống mặt bàn rồi vội vàng lấy lại bình tĩnh. Chính sự vội vàng đó đã đẩy anh ta vào cái bẫy thứ hai."
+  },
+  {
+    "scene": 5,
+    "edits": 7,
+    "units": 108,
+    "transcript": "Thì thì tôi đoán vậy thôi, mà camera hành lang bê vốn đã bị xoay lịch sang trái rồi. Có khôi phục được cũng chẳng quay thấy cửa kết sắt đâu. Camera hành lang bê chỉ bị xoay lịch vào lúc 2h15 sáng hôm qua, sau khi vụ trộm xảy ra. Hưng nhận ra mình vừa để lộ một chi tiết mà chỉ thủ phạm mới biết. Anh ta bật dậy, trộm lấy phong bì trên bàn, rồi sẽ tòa nó ra để tiêu hủy bằng chứng. Nhưng khi tờ giấy rơi xuống bàn, hưng chết lặng, đó chỉ là một tờ giấy trắng chơn.",
+    "expected": "Thì... thì tôi đoán vậy thôi! Mà camera hành lang B vốn đã bị xoay lệch sang trái rồi. Có khôi phục được, cũng chẳng quay thấy cửa két sắt đâu! Camera hành lang B chỉ bị xoay lệch vào lúc hai giờ mười lăm sáng hôm qua. Sau khi vụ trộm xảy ra. Hưng nhận ra mình vừa để lộ một chi tiết mà chỉ thủ phạm mới biết. Anh ta bật dậy, chộp lấy phong bì trên bàn, rồi xé toạc nó ra để tiêu hủy bằng chứng. Nhưng khi tờ giấy rơi xuống bàn, Hưng chết lặng. Đó chỉ là một tờ giấy trắng trơn."
+  },
+  {
+    "scene": 6,
+    "edits": 23,
+    "units": 92,
+    "transcript": "Chưa từng có dữ liệu camera nào được khôi phục. Mình dùng chiếc phong bì để khơi lên nối sợ bị lộ. Hương càng thông mình, càng cố chứng minh mình vô tội, thì lại càng dễ nói ra những điều chỉ thủ phạm mới biết. Mình lật chiếc đồng hồ lên, bên dưới là một máy ghi âm. Cảm ơn anh vì lấy khai vừa rồi. Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì. Khi đấu trí, người thu quộc. Thường là người vội vàng lật bài trước. Hãy subscribe cho kênh Ghiền Mì Gõ Để không bỏ lỡ những video hấp dẫn",
+    "expected": "Chưa từng có dữ liệu camera nào được khôi phục. Minh dùng chiếc phong bì để khơi lên nỗi sợ bị lộ. Hưng càng thông minh, càng cố chứng minh mình vô tội, thì lại càng dễ nói ra những điều chỉ thủ phạm mới biết. Minh lật chiếc đồng hồ lên. Bên dưới là một máy ghi âm. Cảm ơn anh vì lời khai vừa rồi. Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì. Khi đấu trí, người thua cuộc thường là người vội vàng lật bài trước."
+  }
+]

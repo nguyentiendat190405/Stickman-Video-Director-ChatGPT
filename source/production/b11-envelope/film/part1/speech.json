@@ -1,0 +1,112 @@
+[
+  {
+    "text": "Vi\u00ean kim c\u01b0\u01a1ng tr\u1ecb gi\u00e1 hai tri\u1ec7u \u0111\u00f4 \u0111\u00e3 bi\u1ebfn m\u1ea5t kh\u1ecfi k\u00e9t s\u1eaft.",
+    "start": 0.32,
+    "voice": "00.wav",
+    "stop_sample": 164010,
+    "stop": 3.416875,
+    "caption_end": 3.56,
+    "lines": [
+      "Vi\u00ean kim c\u01b0\u01a1ng tr\u1ecb gi\u00e1 hai tri\u1ec7u",
+      "\u0111\u00f4 \u0111\u00e3 bi\u1ebfn m\u1ea5t kh\u1ecfi k\u00e9t s\u1eaft."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Th\u1eddi \u0111i\u1ec3m x\u1ea3y ra v\u1ee5 tr\u1ed9m l\u00e0 hai gi\u1edd s\u00e1ng.",
+    "start": 5.19,
+    "voice": "01.wav",
+    "stop_sample": 346954,
+    "stop": 7.228208333333333,
+    "caption_end": 7.388208333333333,
+    "lines": [
+      "Th\u1eddi \u0111i\u1ec3m x\u1ea3y ra v\u1ee5",
+      "tr\u1ed9m l\u00e0 hai gi\u1edd s\u00e1ng."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Ch\u1ec9 c\u00f3 ba ng\u01b0\u1eddi bi\u1ebft m\u1eadt kh\u1ea9u: gi\u00e1m \u0111\u1ed1c, b\u1ea3o v\u1ec7 ca \u0111\u00eam,",
+    "start": 8.36,
+    "voice": "02.wav",
+    "stop_sample": 527312,
+    "stop": 10.985666666666667,
+    "caption_end": 11.12,
+    "lines": [
+      "Ch\u1ec9 c\u00f3 ba ng\u01b0\u1eddi bi\u1ebft m\u1eadt kh\u1ea9u:",
+      "gi\u00e1m \u0111\u1ed1c, b\u1ea3o v\u1ec7 ca \u0111\u00eam,"
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "v\u00e0 k\u1ebf to\u00e1n tr\u01b0\u1edfng t\u00ean H\u01b0ng.",
+    "start": 11.3,
+    "voice": "03.wav",
+    "stop_sample": 607168,
+    "stop": 12.649333333333333,
+    "caption_end": 12.78,
+    "lines": [
+      "v\u00e0 k\u1ebf to\u00e1n tr\u01b0\u1edfng t\u00ean H\u01b0ng."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Kh\u00f4ng d\u1ea5u v\u00e2n tay, kh\u00f4ng d\u1ea5u c\u1ea1y ph\u00e1. D\u1eef li\u1ec7u camera c\u0169ng bi\u1ebfn m\u1ea5t.",
+    "start": 14.23,
+    "voice": "04.wav",
+    "stop_sample": 851762,
+    "stop": 17.745041666666665,
+    "caption_end": 17.87,
+    "lines": [
+      "Kh\u00f4ng d\u1ea5u v\u00e2n tay, kh\u00f4ng d\u1ea5u c\u1ea1y",
+      "ph\u00e1. D\u1eef li\u1ec7u camera c\u0169ng bi\u1ebfn m\u1ea5t."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Nh\u01b0ng trong ph\u00f2ng h\u1ecfi cung s\u1ed1 b\u1ed1n, th\u00e1m t\u1eed Minh kh\u00f4ng h\u1ec1 lo l\u1eafng.",
+    "start": 18.86,
+    "voice": "05.wav",
+    "stop_sample": 1051694,
+    "stop": 21.910291666666666,
+    "caption_end": 22.070291666666666,
+    "lines": [
+      "Nh\u01b0ng trong ph\u00f2ng h\u1ecfi cung s\u1ed1 b\u1ed1n,",
+      "th\u00e1m t\u1eed Minh kh\u00f4ng h\u1ec1 lo l\u1eafng."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "Anh ch\u1ec9 \u0111\u1eb7t l\u00ean b\u00e0n m\u1ed9t chi\u1ebfc phong b\u00ec d\u00e1n k\u00edn,",
+    "start": 22.67,
+    "voice": "06.wav",
+    "stop_sample": 1186840,
+    "stop": 24.725833333333334,
+    "caption_end": 24.885833333333334,
+    "lines": [
+      "Anh ch\u1ec9 \u0111\u1eb7t l\u00ean b\u00e0n m\u1ed9t",
+      "chi\u1ebfc phong b\u00ec d\u00e1n k\u00edn,"
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  },
+  {
+    "text": "v\u00e0 m\u1ed9t chi\u1ebfc \u0111\u1ed3ng h\u1ed3 b\u1ea5m gi\u1edd.",
+    "start": 26.05,
+    "voice": "07.wav",
+    "stop_sample": 1324466,
+    "stop": 27.593041666666668,
+    "caption_end": 27.69,
+    "lines": [
+      "v\u00e0 m\u1ed9t chi\u1ebfc \u0111\u1ed3ng h\u1ed3 b\u1ea5m gi\u1edd."
+    ],
+    "fontSize": 57,
+    "speed": 1.0
+  }
+]

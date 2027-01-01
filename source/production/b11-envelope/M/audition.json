@@ -1,0 +1,3708 @@
+{
+  "selected_voice": "Thanh Bình",
+  "selected": [
+    {
+      "line": "l008",
+      "take": "l008-0-1",
+      "voice": "Thanh Bình",
+      "text": "Trong phong bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục.",
+      "transcript": "trong phong bì là dữ liệu camera mà đôi kỹ thuật vừa khôi phục.",
+      "errors": 1,
+      "fit": true,
+      "score": 103.98,
+      "words": [
+        {
+          "word": "trong",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.9194221496582031
+        },
+        {
+          "word": "phong",
+          "start": 0.12,
+          "end": 0.3,
+          "probability": 0.774552047252655
+        },
+        {
+          "word": "bì",
+          "start": 0.3,
+          "end": 0.52,
+          "probability": 0.7441225647926331
+        },
+        {
+          "word": "là",
+          "start": 0.52,
+          "end": 0.7,
+          "probability": 0.9734816551208496
+        },
+        {
+          "word": "dữ",
+          "start": 0.7,
+          "end": 0.9,
+          "probability": 0.6349477469921112
+        },
+        {
+          "word": "liệu",
+          "start": 0.9,
+          "end": 1.12,
+          "probability": 0.9596523344516754
+        },
+        {
+          "word": "camera",
+          "start": 1.12,
+          "end": 1.44,
+          "probability": 0.8433581590652466
+        },
+        {
+          "word": "mà",
+          "start": 1.44,
+          "end": 2.08,
+          "probability": 0.6917227506637573
+        },
+        {
+          "word": "đôi",
+          "start": 2.08,
+          "end": 2.24,
+          "probability": 0.8397019803524017
+        },
+        {
+          "word": "kỹ",
+          "start": 2.24,
+          "end": 2.42,
+          "probability": 0.6013186722993851
+        },
+        {
+          "word": "thuật",
+          "start": 2.42,
+          "end": 2.66,
+          "probability": 0.9870190620422363
+        },
+        {
+          "word": "vừa",
+          "start": 2.66,
+          "end": 3.08,
+          "probability": 0.9732385277748108
+        },
+        {
+          "word": "khôi",
+          "start": 3.08,
+          "end": 3.24,
+          "probability": 0.766056478023529
+        },
+        {
+          "word": "phục.",
+          "start": 3.24,
+          "end": 3.44,
+          "probability": 0.9887844324111938
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 18.98,
+        "speech_energy_spread_db": 12.3,
+        "nonquiet_fraction": 0.695,
+        "duration": 3.6
+      }
+    },
+    {
+      "line": "l009",
+      "take": "l009-0-1",
+      "voice": "Thanh Bình",
+      "text": "Tôi cho anh đúng ba phút để tự khai.",
+      "transcript": "Tôi cho anh đúng 3 phút để tự khai.",
+      "errors": 0,
+      "fit": true,
+      "score": 5.16,
+      "words": [
+        {
+          "word": "Tôi",
+          "start": 0.0,
+          "end": 0.08,
+          "probability": 0.713324248790741
+        },
+        {
+          "word": "cho",
+          "start": 0.08,
+          "end": 0.24,
+          "probability": 0.9981574416160583
+        },
+        {
+          "word": "anh",
+          "start": 0.24,
+          "end": 0.36,
+          "probability": 0.9885329008102417
+        },
+        {
+          "word": "đúng",
+          "start": 0.36,
+          "end": 0.54,
+          "probability": 0.962375819683075
+        },
+        {
+          "word": "3",
+          "start": 0.54,
+          "end": 0.72,
+          "probability": 0.8426352739334106
+        },
+        {
+          "word": "phút",
+          "start": 0.72,
+          "end": 0.96,
+          "probability": 0.9937736690044403
+        },
+        {
+          "word": "để",
+          "start": 0.96,
+          "end": 1.18,
+          "probability": 0.9876291751861572
+        },
+        {
+          "word": "tự",
+          "start": 1.18,
+          "end": 1.46,
+          "probability": 0.9495793879032135
+        },
+        {
+          "word": "khai.",
+          "start": 1.46,
+          "end": 1.74,
+          "probability": 0.9692612886428833
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 20.16,
+        "speech_energy_spread_db": 17.21,
+        "nonquiet_fraction": 0.804,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l010",
+      "take": "l010-0-0",
+      "voice": "Thanh Bình",
+      "text": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "transcript": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Sau",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7680119276046753
+        },
+        {
+          "word": "đó,",
+          "start": 0.18,
+          "end": 0.4,
+          "probability": 0.9995477795600891
+        },
+        {
+          "word": "tôi",
+          "start": 0.68,
+          "end": 0.98,
+          "probability": 0.9611124992370605
+        },
+        {
+          "word": "sẽ",
+          "start": 0.98,
+          "end": 1.14,
+          "probability": 0.9885616302490234
+        },
+        {
+          "word": "mở",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.9964844882488251
+        },
+        {
+          "word": "nó",
+          "start": 1.36,
+          "end": 1.46,
+          "probability": 0.9940151572227478
+        },
+        {
+          "word": "ra",
+          "start": 1.46,
+          "end": 1.68,
+          "probability": 0.9923334121704102
+        },
+        {
+          "word": "và",
+          "start": 1.68,
+          "end": 1.88,
+          "probability": 0.9833617806434631
+        },
+        {
+          "word": "ký",
+          "start": 1.88,
+          "end": 2.1,
+          "probability": 0.856360673904419
+        },
+        {
+          "word": "lệnh",
+          "start": 2.1,
+          "end": 2.32,
+          "probability": 0.9075561364491781
+        },
+        {
+          "word": "bắt.",
+          "start": 2.32,
+          "end": 2.46,
+          "probability": 0.8253063261508942
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.14,
+        "speech_energy_spread_db": 15.43,
+        "nonquiet_fraction": 0.731,
+        "duration": 2.56
+      }
+    },
+    {
+      "line": "l038",
+      "take": "l038-0-2",
+      "voice": "Thanh Bình",
+      "text": "Anh Hưng này.",
+      "transcript": "Anh hướng này!",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.6765559911727905
+        },
+        {
+          "word": "hướng",
+          "start": 0.18,
+          "end": 0.38,
+          "probability": 0.7887009779612223
+        },
+        {
+          "word": "này!",
+          "start": 0.38,
+          "end": 0.54,
+          "probability": 0.9891254901885986
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.81,
+        "speech_energy_spread_db": 8.86,
+        "nonquiet_fraction": 0.779,
+        "duration": 0.8
+      }
+    },
+    {
+      "line": "l039",
+      "take": "l039-0-0",
+      "voice": "Thanh Bình",
+      "text": "Anh vừa nói ổ cứng đã bị ghi đè ba lần.",
+      "transcript": "Anh vừa nói ổ cứng đã bị ghi đề 3 lần.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.7428080439567566
+        },
+        {
+          "word": "vừa",
+          "start": 0.16,
+          "end": 0.34,
+          "probability": 0.9599424004554749
+        },
+        {
+          "word": "nói",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9934717416763306
+        },
+        {
+          "word": "ổ",
+          "start": 0.5,
+          "end": 0.78,
+          "probability": 0.8938505947589874
+        },
+        {
+          "word": "cứng",
+          "start": 0.78,
+          "end": 0.96,
+          "probability": 0.9299256801605225
+        },
+        {
+          "word": "đã",
+          "start": 0.96,
+          "end": 1.14,
+          "probability": 0.8266811370849609
+        },
+        {
+          "word": "bị",
+          "start": 1.14,
+          "end": 1.3,
+          "probability": 0.9964286684989929
+        },
+        {
+          "word": "ghi",
+          "start": 1.3,
+          "end": 1.52,
+          "probability": 0.9365677833557129
+        },
+        {
+          "word": "đề",
+          "start": 1.52,
+          "end": 1.64,
+          "probability": 0.8168814182281494
+        },
+        {
+          "word": "3",
+          "start": 1.64,
+          "end": 1.8,
+          "probability": 0.6907464265823364
+        },
+        {
+          "word": "lần.",
+          "start": 1.8,
+          "end": 1.98,
+          "probability": 0.9522115588188171
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.69,
+        "speech_energy_spread_db": 14.11,
+        "nonquiet_fraction": 0.887,
+        "duration": 2.16
+      }
+    },
+    {
+      "line": "l040",
+      "take": "l040-0-0",
+      "voice": "Thanh Bình",
+      "text": "Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa.",
+      "transcript": "nhưng trong hổ sợ, chúng tôi chỉ ghi dữ liệu bị xóa.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "nhưng",
+          "start": 0.0,
+          "end": 0.06,
+          "probability": 0.642647385597229
+        },
+        {
+          "word": "trong",
+          "start": 0.06,
+          "end": 0.22,
+          "probability": 0.9787463545799255
+        },
+        {
+          "word": "hổ",
+          "start": 0.22,
+          "end": 0.44,
+          "probability": 0.614804670214653
+        },
+        {
+          "word": "sợ,",
+          "start": 0.44,
+          "end": 0.74,
+          "probability": 0.813577264547348
+        },
+        {
+          "word": "chúng",
+          "start": 0.88,
+          "end": 1.22,
+          "probability": 0.9706120491027832
+        },
+        {
+          "word": "tôi",
+          "start": 1.22,
+          "end": 1.38,
+          "probability": 0.858801543712616
+        },
+        {
+          "word": "chỉ",
+          "start": 1.38,
+          "end": 1.56,
+          "probability": 0.9939462542533875
+        },
+        {
+          "word": "ghi",
+          "start": 1.56,
+          "end": 1.76,
+          "probability": 0.886193186044693
+        },
+        {
+          "word": "dữ",
+          "start": 1.76,
+          "end": 1.9,
+          "probability": 0.7892893254756927
+        },
+        {
+          "word": "liệu",
+          "start": 1.9,
+          "end": 2.12,
+          "probability": 0.9688603281974792
+        },
+        {
+          "word": "bị",
+          "start": 2.12,
+          "end": 2.24,
+          "probability": 0.9946112632751465
+        },
+        {
+          "word": "xóa.",
+          "start": 2.24,
+          "end": 2.62,
+          "probability": 0.9165590604146322
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.2,
+        "speech_energy_spread_db": 16.47,
+        "nonquiet_fraction": 0.796,
+        "duration": 2.88
+      }
+    },
+    {
+      "line": "l041",
+      "take": "l041-0-2",
+      "voice": "Thanh Bình",
+      "text": "Làm sao anh biết nó bị ghi đè đúng ba lần?",
+      "transcript": "Làm sao anh biết nó bị ghi đề đúng 3 lần?",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Làm",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.5319683700799942
+        },
+        {
+          "word": "sao",
+          "start": 0.14,
+          "end": 0.34,
+          "probability": 0.9835091233253479
+        },
+        {
+          "word": "anh",
+          "start": 0.34,
+          "end": 0.54,
+          "probability": 0.9295430183410645
+        },
+        {
+          "word": "biết",
+          "start": 0.54,
+          "end": 0.72,
+          "probability": 0.9909836053848267
+        },
+        {
+          "word": "nó",
+          "start": 0.72,
+          "end": 0.92,
+          "probability": 0.9768113493919373
+        },
+        {
+          "word": "bị",
+          "start": 0.92,
+          "end": 1.06,
+          "probability": 0.9907922744750977
+        },
+        {
+          "word": "ghi",
+          "start": 1.06,
+          "end": 1.3,
+          "probability": 0.6133592054247856
+        },
+        {
+          "word": "đề",
+          "start": 1.3,
+          "end": 1.46,
+          "probability": 0.5427229702472687
+        },
+        {
+          "word": "đúng",
+          "start": 1.46,
+          "end": 1.74,
+          "probability": 0.8401965200901031
+        },
+        {
+          "word": "3",
+          "start": 1.74,
+          "end": 1.94,
+          "probability": 0.6260760426521301
+        },
+        {
+          "word": "lần?",
+          "start": 1.94,
+          "end": 2.16,
+          "probability": 0.9919652044773102
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.13,
+        "speech_energy_spread_db": 15.62,
+        "nonquiet_fraction": 0.727,
+        "duration": 2.96
+      }
+    },
+    {
+      "line": "l048",
+      "take": "l048-0-0",
+      "voice": "Thanh Bình",
+      "text": "Camera hành lang B chỉ bị xoay lệch",
+      "transcript": "Các bạn ra Hành Lan B chỉ bị xoay lạc.",
+      "errors": 5,
+      "fit": true,
+      "score": 500.0,
+      "words": [
+        {
+          "word": "Các",
+          "start": 0.0,
+          "end": 0.06,
+          "probability": 0.6098404675722122
+        },
+        {
+          "word": "bạn",
+          "start": 0.06,
+          "end": 0.18,
+          "probability": 0.5910110473632812
+        },
+        {
+          "word": "ra",
+          "start": 0.18,
+          "end": 0.3,
+          "probability": 0.8572540283203125
+        },
+        {
+          "word": "Hành",
+          "start": 0.3,
+          "end": 0.48,
+          "probability": 0.5906358733773232
+        },
+        {
+          "word": "Lan",
+          "start": 0.48,
+          "end": 0.62,
+          "probability": 0.41793614625930786
+        },
+        {
+          "word": "B",
+          "start": 0.62,
+          "end": 0.82,
+          "probability": 0.761170506477356
+        },
+        {
+          "word": "chỉ",
+          "start": 0.82,
+          "end": 1.04,
+          "probability": 0.9599395990371704
+        },
+        {
+          "word": "bị",
+          "start": 1.04,
+          "end": 1.2,
+          "probability": 0.9953018426895142
+        },
+        {
+          "word": "xoay",
+          "start": 1.2,
+          "end": 1.44,
+          "probability": 0.8975176413853964
+        },
+        {
+          "word": "lạc.",
+          "start": 1.44,
+          "end": 1.64,
+          "probability": 0.8038224379221598
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.65,
+        "speech_energy_spread_db": 13.13,
+        "nonquiet_fraction": 0.908,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l049",
+      "take": "l049-0-2",
+      "voice": "Thanh Bình",
+      "text": "vào lúc hai giờ mười lăm sáng hôm qua.",
+      "transcript": "Bỏ lúc 2 giờ 15 sáng hôm qua.",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Bỏ",
+          "start": 0.0,
+          "end": 0.04,
+          "probability": 0.18691241927444935
+        },
+        {
+          "word": "lúc",
+          "start": 0.04,
+          "end": 0.2,
+          "probability": 0.955972284078598
+        },
+        {
+          "word": "2",
+          "start": 0.2,
+          "end": 0.42,
+          "probability": 0.8843103051185608
+        },
+        {
+          "word": "giờ",
+          "start": 0.42,
+          "end": 0.56,
+          "probability": 0.7402252554893494
+        },
+        {
+          "word": "15",
+          "start": 0.56,
+          "end": 0.86,
+          "probability": 0.9673240184783936
+        },
+        {
+          "word": "sáng",
+          "start": 0.86,
+          "end": 1.1,
+          "probability": 0.9545575976371765
+        },
+        {
+          "word": "hôm",
+          "start": 1.1,
+          "end": 1.24,
+          "probability": 0.9434646964073181
+        },
+        {
+          "word": "qua.",
+          "start": 1.24,
+          "end": 1.44,
+          "probability": 0.9977163076400757
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.59,
+        "speech_energy_spread_db": 15.78,
+        "nonquiet_fraction": 0.704,
+        "duration": 2.16
+      }
+    },
+    {
+      "line": "l050",
+      "take": "l050-0-0",
+      "voice": "Thanh Bình",
+      "text": "Sau khi vụ trộm xảy ra.",
+      "transcript": "Sau khi vụ trộm xảy ra",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Sau",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.22196495532989502
+        },
+        {
+          "word": "khi",
+          "start": 0.2,
+          "end": 0.34,
+          "probability": 0.987359344959259
+        },
+        {
+          "word": "vụ",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.6935592889785767
+        },
+        {
+          "word": "trộm",
+          "start": 0.5,
+          "end": 0.76,
+          "probability": 0.7245177229245504
+        },
+        {
+          "word": "xảy",
+          "start": 0.76,
+          "end": 0.98,
+          "probability": 0.826290229956309
+        },
+        {
+          "word": "ra",
+          "start": 0.98,
+          "end": 1.08,
+          "probability": 0.9964621663093567
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.07,
+        "speech_energy_spread_db": 19.16,
+        "nonquiet_fraction": 0.857,
+        "duration": 1.36
+      }
+    },
+    {
+      "line": "l062",
+      "take": "l062-0-0",
+      "voice": "Thanh Bình",
+      "text": "Cảm ơn anh vì lời khai vừa rồi.",
+      "transcript": "Cảm ơn anh vì lời khai vừa rồi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Cảm",
+          "start": 0.0,
+          "end": 0.1,
+          "probability": 0.8344553907712301
+        },
+        {
+          "word": "ơn",
+          "start": 0.1,
+          "end": 0.22,
+          "probability": 0.9994530081748962
+        },
+        {
+          "word": "anh",
+          "start": 0.22,
+          "end": 0.34,
+          "probability": 0.6916474103927612
+        },
+        {
+          "word": "vì",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9639294743537903
+        },
+        {
+          "word": "lời",
+          "start": 0.5,
+          "end": 0.68,
+          "probability": 0.9670582413673401
+        },
+        {
+          "word": "khai",
+          "start": 0.68,
+          "end": 0.86,
+          "probability": 0.689179465174675
+        },
+        {
+          "word": "vừa",
+          "start": 0.86,
+          "end": 1.0,
+          "probability": 0.9801798164844513
+        },
+        {
+          "word": "rồi.",
+          "start": 1.0,
+          "end": 1.14,
+          "probability": 0.9842345118522644
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.52,
+        "speech_energy_spread_db": 11.97,
+        "nonquiet_fraction": 0.887,
+        "duration": 1.36
+      }
+    },
+    {
+      "line": "l063",
+      "take": "l063-0-0",
+      "voice": "Thanh Bình",
+      "text": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì.",
+      "transcript": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bị.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Thứ",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.920590728521347
+        },
+        {
+          "word": "tôi",
+          "start": 0.14,
+          "end": 0.34,
+          "probability": 0.9754692316055298
+        },
+        {
+          "word": "cần",
+          "start": 0.34,
+          "end": 0.6,
+          "probability": 0.9721740484237671
+        },
+        {
+          "word": "chưa",
+          "start": 0.6,
+          "end": 0.86,
+          "probability": 0.9233003258705139
+        },
+        {
+          "word": "bao",
+          "start": 0.86,
+          "end": 1.04,
+          "probability": 0.9998594522476196
+        },
+        {
+          "word": "giờ",
+          "start": 1.04,
+          "end": 1.28,
+          "probability": 0.9992457628250122
+        },
+        {
+          "word": "nằm",
+          "start": 1.28,
+          "end": 1.88,
+          "probability": 0.9728987018267313
+        },
+        {
+          "word": "trong",
+          "start": 1.88,
+          "end": 2.02,
+          "probability": 0.9522521495819092
+        },
+        {
+          "word": "chiếc",
+          "start": 2.02,
+          "end": 2.22,
+          "probability": 0.8888127605120341
+        },
+        {
+          "word": "phong",
+          "start": 2.22,
+          "end": 2.34,
+          "probability": 0.8144318163394928
+        },
+        {
+          "word": "bị.",
+          "start": 2.34,
+          "end": 2.48,
+          "probability": 0.3428480327129364
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.8,
+        "speech_energy_spread_db": 17.87,
+        "nonquiet_fraction": 0.788,
+        "duration": 2.72
+      }
+    }
+  ],
+  "all_takes": [
+    {
+      "line": "l008",
+      "take": "l008-0-0",
+      "voice": "Thanh Bình",
+      "text": "Trong phong bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục.",
+      "transcript": "trong phòng bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục.",
+      "errors": 1,
+      "fit": true,
+      "score": 106.56,
+      "words": [
+        {
+          "word": "trong",
+          "start": 0.0,
+          "end": 0.06,
+          "probability": 0.6784783601760864
+        },
+        {
+          "word": "phòng",
+          "start": 0.06,
+          "end": 0.22,
+          "probability": 0.7889092564582825
+        },
+        {
+          "word": "bì",
+          "start": 0.22,
+          "end": 0.42,
+          "probability": 0.5987444072961807
+        },
+        {
+          "word": "là",
+          "start": 0.42,
+          "end": 0.56,
+          "probability": 0.8557161092758179
+        },
+        {
+          "word": "dữ",
+          "start": 0.56,
+          "end": 0.72,
+          "probability": 0.8532939851284027
+        },
+        {
+          "word": "liệu",
+          "start": 0.72,
+          "end": 0.94,
+          "probability": 0.7706716656684875
+        },
+        {
+          "word": "camera",
+          "start": 0.94,
+          "end": 1.22,
+          "probability": 0.6605967879295349
+        },
+        {
+          "word": "mà",
+          "start": 1.22,
+          "end": 1.5,
+          "probability": 0.9659486413002014
+        },
+        {
+          "word": "đội",
+          "start": 1.5,
+          "end": 1.72,
+          "probability": 0.8391263782978058
+        },
+        {
+          "word": "kỹ",
+          "start": 1.72,
+          "end": 1.84,
+          "probability": 0.8461613953113556
+        },
+        {
+          "word": "thuật",
+          "start": 1.84,
+          "end": 2.04,
+          "probability": 0.9835462868213654
+        },
+        {
+          "word": "vừa",
+          "start": 2.04,
+          "end": 2.26,
+          "probability": 0.9350585639476776
+        },
+        {
+          "word": "khôi",
+          "start": 2.26,
+          "end": 2.44,
+          "probability": 0.8542523086071014
+        },
+        {
+          "word": "phục.",
+          "start": 2.44,
+          "end": 2.64,
+          "probability": 0.9818426370620728
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 21.56,
+        "speech_energy_spread_db": 13.61,
+        "nonquiet_fraction": 0.834,
+        "duration": 2.8
+      }
+    },
+    {
+      "line": "l008",
+      "take": "l008-0-1",
+      "voice": "Thanh Bình",
+      "text": "Trong phong bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục.",
+      "transcript": "trong phong bì là dữ liệu camera mà đôi kỹ thuật vừa khôi phục.",
+      "errors": 1,
+      "fit": true,
+      "score": 103.98,
+      "words": [
+        {
+          "word": "trong",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.9194221496582031
+        },
+        {
+          "word": "phong",
+          "start": 0.12,
+          "end": 0.3,
+          "probability": 0.774552047252655
+        },
+        {
+          "word": "bì",
+          "start": 0.3,
+          "end": 0.52,
+          "probability": 0.7441225647926331
+        },
+        {
+          "word": "là",
+          "start": 0.52,
+          "end": 0.7,
+          "probability": 0.9734816551208496
+        },
+        {
+          "word": "dữ",
+          "start": 0.7,
+          "end": 0.9,
+          "probability": 0.6349477469921112
+        },
+        {
+          "word": "liệu",
+          "start": 0.9,
+          "end": 1.12,
+          "probability": 0.9596523344516754
+        },
+        {
+          "word": "camera",
+          "start": 1.12,
+          "end": 1.44,
+          "probability": 0.8433581590652466
+        },
+        {
+          "word": "mà",
+          "start": 1.44,
+          "end": 2.08,
+          "probability": 0.6917227506637573
+        },
+        {
+          "word": "đôi",
+          "start": 2.08,
+          "end": 2.24,
+          "probability": 0.8397019803524017
+        },
+        {
+          "word": "kỹ",
+          "start": 2.24,
+          "end": 2.42,
+          "probability": 0.6013186722993851
+        },
+        {
+          "word": "thuật",
+          "start": 2.42,
+          "end": 2.66,
+          "probability": 0.9870190620422363
+        },
+        {
+          "word": "vừa",
+          "start": 2.66,
+          "end": 3.08,
+          "probability": 0.9732385277748108
+        },
+        {
+          "word": "khôi",
+          "start": 3.08,
+          "end": 3.24,
+          "probability": 0.766056478023529
+        },
+        {
+          "word": "phục.",
+          "start": 3.24,
+          "end": 3.44,
+          "probability": 0.9887844324111938
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 18.98,
+        "speech_energy_spread_db": 12.3,
+        "nonquiet_fraction": 0.695,
+        "duration": 3.6
+      }
+    },
+    {
+      "line": "l008",
+      "take": "l008-0-2",
+      "voice": "Thanh Bình",
+      "text": "Trong phong bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục.",
+      "transcript": "trong phong bỉ là dư liệu camera mà đội kỹ thuật vừa khôi phục.",
+      "errors": 2,
+      "fit": true,
+      "score": 206.14,
+      "words": [
+        {
+          "word": "trong",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.9202016592025757
+        },
+        {
+          "word": "phong",
+          "start": 0.14,
+          "end": 0.32,
+          "probability": 0.7684409022331238
+        },
+        {
+          "word": "bỉ",
+          "start": 0.32,
+          "end": 0.56,
+          "probability": 0.612741157412529
+        },
+        {
+          "word": "là",
+          "start": 0.56,
+          "end": 0.72,
+          "probability": 0.9030389785766602
+        },
+        {
+          "word": "dư",
+          "start": 0.72,
+          "end": 0.9,
+          "probability": 0.656299889087677
+        },
+        {
+          "word": "liệu",
+          "start": 0.9,
+          "end": 1.12,
+          "probability": 0.8435769379138947
+        },
+        {
+          "word": "camera",
+          "start": 1.12,
+          "end": 1.38,
+          "probability": 0.6429473161697388
+        },
+        {
+          "word": "mà",
+          "start": 1.38,
+          "end": 1.72,
+          "probability": 0.9077596664428711
+        },
+        {
+          "word": "đội",
+          "start": 1.72,
+          "end": 1.94,
+          "probability": 0.7788929045200348
+        },
+        {
+          "word": "kỹ",
+          "start": 1.94,
+          "end": 2.06,
+          "probability": 0.575621984899044
+        },
+        {
+          "word": "thuật",
+          "start": 2.06,
+          "end": 2.26,
+          "probability": 0.922543078660965
+        },
+        {
+          "word": "vừa",
+          "start": 2.26,
+          "end": 2.52,
+          "probability": 0.9423023462295532
+        },
+        {
+          "word": "khôi",
+          "start": 2.52,
+          "end": 2.7,
+          "probability": 0.8164154887199402
+        },
+        {
+          "word": "phục.",
+          "start": 2.7,
+          "end": 2.9,
+          "probability": 0.9757317006587982
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 21.14,
+        "speech_energy_spread_db": 13.9,
+        "nonquiet_fraction": 0.814,
+        "duration": 3.04
+      }
+    },
+    {
+      "line": "l009",
+      "take": "l009-0-0",
+      "voice": "Thanh Bình",
+      "text": "Tôi cho anh đúng ba phút để tự khai.",
+      "transcript": "Ôi cho anh đúng 3 phút để tự khai.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.44,
+      "words": [
+        {
+          "word": "Ôi",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7220952957868576
+        },
+        {
+          "word": "cho",
+          "start": 0.18,
+          "end": 0.28,
+          "probability": 0.9877673387527466
+        },
+        {
+          "word": "anh",
+          "start": 0.28,
+          "end": 0.42,
+          "probability": 0.9806488156318665
+        },
+        {
+          "word": "đúng",
+          "start": 0.42,
+          "end": 0.62,
+          "probability": 0.9378122389316559
+        },
+        {
+          "word": "3",
+          "start": 0.62,
+          "end": 0.8,
+          "probability": 0.8889320492744446
+        },
+        {
+          "word": "phút",
+          "start": 0.8,
+          "end": 1.0,
+          "probability": 0.9919030666351318
+        },
+        {
+          "word": "để",
+          "start": 1.0,
+          "end": 1.12,
+          "probability": 0.9860257506370544
+        },
+        {
+          "word": "tự",
+          "start": 1.12,
+          "end": 1.28,
+          "probability": 0.9546059668064117
+        },
+        {
+          "word": "khai.",
+          "start": 1.28,
+          "end": 1.56,
+          "probability": 0.7887585163116455
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 15.44,
+        "speech_energy_spread_db": 16.12,
+        "nonquiet_fraction": 0.844,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l009",
+      "take": "l009-0-1",
+      "voice": "Thanh Bình",
+      "text": "Tôi cho anh đúng ba phút để tự khai.",
+      "transcript": "Tôi cho anh đúng 3 phút để tự khai.",
+      "errors": 0,
+      "fit": true,
+      "score": 5.16,
+      "words": [
+        {
+          "word": "Tôi",
+          "start": 0.0,
+          "end": 0.08,
+          "probability": 0.713324248790741
+        },
+        {
+          "word": "cho",
+          "start": 0.08,
+          "end": 0.24,
+          "probability": 0.9981574416160583
+        },
+        {
+          "word": "anh",
+          "start": 0.24,
+          "end": 0.36,
+          "probability": 0.9885329008102417
+        },
+        {
+          "word": "đúng",
+          "start": 0.36,
+          "end": 0.54,
+          "probability": 0.962375819683075
+        },
+        {
+          "word": "3",
+          "start": 0.54,
+          "end": 0.72,
+          "probability": 0.8426352739334106
+        },
+        {
+          "word": "phút",
+          "start": 0.72,
+          "end": 0.96,
+          "probability": 0.9937736690044403
+        },
+        {
+          "word": "để",
+          "start": 0.96,
+          "end": 1.18,
+          "probability": 0.9876291751861572
+        },
+        {
+          "word": "tự",
+          "start": 1.18,
+          "end": 1.46,
+          "probability": 0.9495793879032135
+        },
+        {
+          "word": "khai.",
+          "start": 1.46,
+          "end": 1.74,
+          "probability": 0.9692612886428833
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 20.16,
+        "speech_energy_spread_db": 17.21,
+        "nonquiet_fraction": 0.804,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l009",
+      "take": "l009-0-2",
+      "voice": "Thanh Bình",
+      "text": "Tôi cho anh đúng ba phút để tự khai.",
+      "transcript": "Tối cho anh đúng 3 phút để tự khai.",
+      "errors": 1,
+      "fit": true,
+      "score": 104.43,
+      "words": [
+        {
+          "word": "Tối",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.5553044378757477
+        },
+        {
+          "word": "cho",
+          "start": 0.2,
+          "end": 0.32,
+          "probability": 0.991878867149353
+        },
+        {
+          "word": "anh",
+          "start": 0.32,
+          "end": 0.46,
+          "probability": 0.964369535446167
+        },
+        {
+          "word": "đúng",
+          "start": 0.46,
+          "end": 0.76,
+          "probability": 0.8466976881027222
+        },
+        {
+          "word": "3",
+          "start": 0.76,
+          "end": 0.94,
+          "probability": 0.8417176604270935
+        },
+        {
+          "word": "phút",
+          "start": 0.94,
+          "end": 1.18,
+          "probability": 0.9930492043495178
+        },
+        {
+          "word": "để",
+          "start": 1.18,
+          "end": 1.3,
+          "probability": 0.9962658286094666
+        },
+        {
+          "word": "tự",
+          "start": 1.3,
+          "end": 1.44,
+          "probability": 0.9651511013507843
+        },
+        {
+          "word": "khai.",
+          "start": 1.44,
+          "end": 1.72,
+          "probability": 0.9745218455791473
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 19.43,
+        "speech_energy_spread_db": 17.98,
+        "nonquiet_fraction": 0.868,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l010",
+      "take": "l010-0-0",
+      "voice": "Thanh Bình",
+      "text": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "transcript": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Sau",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7680119276046753
+        },
+        {
+          "word": "đó,",
+          "start": 0.18,
+          "end": 0.4,
+          "probability": 0.9995477795600891
+        },
+        {
+          "word": "tôi",
+          "start": 0.68,
+          "end": 0.98,
+          "probability": 0.9611124992370605
+        },
+        {
+          "word": "sẽ",
+          "start": 0.98,
+          "end": 1.14,
+          "probability": 0.9885616302490234
+        },
+        {
+          "word": "mở",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.9964844882488251
+        },
+        {
+          "word": "nó",
+          "start": 1.36,
+          "end": 1.46,
+          "probability": 0.9940151572227478
+        },
+        {
+          "word": "ra",
+          "start": 1.46,
+          "end": 1.68,
+          "probability": 0.9923334121704102
+        },
+        {
+          "word": "và",
+          "start": 1.68,
+          "end": 1.88,
+          "probability": 0.9833617806434631
+        },
+        {
+          "word": "ký",
+          "start": 1.88,
+          "end": 2.1,
+          "probability": 0.856360673904419
+        },
+        {
+          "word": "lệnh",
+          "start": 2.1,
+          "end": 2.32,
+          "probability": 0.9075561364491781
+        },
+        {
+          "word": "bắt.",
+          "start": 2.32,
+          "end": 2.46,
+          "probability": 0.8253063261508942
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.14,
+        "speech_energy_spread_db": 15.43,
+        "nonquiet_fraction": 0.731,
+        "duration": 2.56
+      }
+    },
+    {
+      "line": "l010",
+      "take": "l010-0-1",
+      "voice": "Thanh Bình",
+      "text": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "transcript": "Sau đó, tôi sẽ mở nó ra và ký lịch mất.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Sau",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.8838168382644653
+        },
+        {
+          "word": "đó,",
+          "start": 0.16,
+          "end": 0.38,
+          "probability": 0.9995379447937012
+        },
+        {
+          "word": "tôi",
+          "start": 0.64,
+          "end": 0.88,
+          "probability": 0.983951210975647
+        },
+        {
+          "word": "sẽ",
+          "start": 0.88,
+          "end": 1.08,
+          "probability": 0.9914180040359497
+        },
+        {
+          "word": "mở",
+          "start": 1.08,
+          "end": 1.3,
+          "probability": 0.9895710051059723
+        },
+        {
+          "word": "nó",
+          "start": 1.3,
+          "end": 1.42,
+          "probability": 0.9992249011993408
+        },
+        {
+          "word": "ra",
+          "start": 1.42,
+          "end": 1.68,
+          "probability": 0.9890268445014954
+        },
+        {
+          "word": "và",
+          "start": 1.68,
+          "end": 1.9,
+          "probability": 0.9712221622467041
+        },
+        {
+          "word": "ký",
+          "start": 1.9,
+          "end": 2.12,
+          "probability": 0.7881182432174683
+        },
+        {
+          "word": "lịch",
+          "start": 2.12,
+          "end": 2.26,
+          "probability": 0.7356761544942856
+        },
+        {
+          "word": "mất.",
+          "start": 2.26,
+          "end": 2.42,
+          "probability": 0.7277725636959076
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.26,
+        "speech_energy_spread_db": 16.66,
+        "nonquiet_fraction": 0.767,
+        "duration": 2.56
+      }
+    },
+    {
+      "line": "l010",
+      "take": "l010-0-2",
+      "voice": "Thanh Bình",
+      "text": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "transcript": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "errors": 0,
+      "fit": true,
+      "score": 4.36,
+      "words": [
+        {
+          "word": "Sau",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.6122211813926697
+        },
+        {
+          "word": "đó,",
+          "start": 0.16,
+          "end": 0.38,
+          "probability": 0.9992160797119141
+        },
+        {
+          "word": "tôi",
+          "start": 0.72,
+          "end": 1.04,
+          "probability": 0.958817183971405
+        },
+        {
+          "word": "sẽ",
+          "start": 1.04,
+          "end": 1.24,
+          "probability": 0.9936647415161133
+        },
+        {
+          "word": "mở",
+          "start": 1.24,
+          "end": 1.52,
+          "probability": 0.9933784008026123
+        },
+        {
+          "word": "nó",
+          "start": 1.52,
+          "end": 1.66,
+          "probability": 0.991919755935669
+        },
+        {
+          "word": "ra",
+          "start": 1.66,
+          "end": 1.92,
+          "probability": 0.9879777431488037
+        },
+        {
+          "word": "và",
+          "start": 1.92,
+          "end": 2.1,
+          "probability": 0.9441797137260437
+        },
+        {
+          "word": "ký",
+          "start": 2.1,
+          "end": 2.3,
+          "probability": 0.8139447271823883
+        },
+        {
+          "word": "lệnh",
+          "start": 2.3,
+          "end": 2.44,
+          "probability": 0.8529492815335592
+        },
+        {
+          "word": "bắt.",
+          "start": 2.44,
+          "end": 2.58,
+          "probability": 0.9614733159542084
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 19.36,
+        "speech_energy_spread_db": 15.98,
+        "nonquiet_fraction": 0.736,
+        "duration": 2.72
+      }
+    },
+    {
+      "line": "l038",
+      "take": "l038-0-0",
+      "voice": "Thanh Bình",
+      "text": "Anh Hưng này.",
+      "transcript": "Ăn hôm nay. Chưa mơ!",
+      "errors": 5,
+      "fit": true,
+      "score": 501.52,
+      "words": [
+        {
+          "word": "Ăn",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7422741452852885
+        },
+        {
+          "word": "hôm",
+          "start": 0.22,
+          "end": 0.36,
+          "probability": 0.68022620677948
+        },
+        {
+          "word": "nay.",
+          "start": 0.36,
+          "end": 0.54,
+          "probability": 0.9440034031867981
+        },
+        {
+          "word": "Chưa",
+          "start": 0.9,
+          "end": 1.34,
+          "probability": 0.5515872165560722
+        },
+        {
+          "word": "mơ!",
+          "start": 1.34,
+          "end": 1.58,
+          "probability": 0.5724365413188934
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 16.52,
+        "speech_energy_spread_db": 13.56,
+        "nonquiet_fraction": 0.619,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l038",
+      "take": "l038-0-1",
+      "voice": "Thanh Bình",
+      "text": "Anh Hưng này.",
+      "transcript": "Tạm biệt.",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Tạm",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.3265039746960004
+        },
+        {
+          "word": "biệt.",
+          "start": 0.12,
+          "end": 0.5,
+          "probability": 0.8640570938587189
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 4.16,
+        "speech_energy_spread_db": 8.62,
+        "nonquiet_fraction": 0.705,
+        "duration": 0.64
+      }
+    },
+    {
+      "line": "l038",
+      "take": "l038-0-2",
+      "voice": "Thanh Bình",
+      "text": "Anh Hưng này.",
+      "transcript": "Anh hướng này!",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.6765559911727905
+        },
+        {
+          "word": "hướng",
+          "start": 0.18,
+          "end": 0.38,
+          "probability": 0.7887009779612223
+        },
+        {
+          "word": "này!",
+          "start": 0.38,
+          "end": 0.54,
+          "probability": 0.9891254901885986
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.81,
+        "speech_energy_spread_db": 8.86,
+        "nonquiet_fraction": 0.779,
+        "duration": 0.8
+      }
+    },
+    {
+      "line": "l039",
+      "take": "l039-0-0",
+      "voice": "Thanh Bình",
+      "text": "Anh vừa nói ổ cứng đã bị ghi đè ba lần.",
+      "transcript": "Anh vừa nói ổ cứng đã bị ghi đề 3 lần.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.7428080439567566
+        },
+        {
+          "word": "vừa",
+          "start": 0.16,
+          "end": 0.34,
+          "probability": 0.9599424004554749
+        },
+        {
+          "word": "nói",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9934717416763306
+        },
+        {
+          "word": "ổ",
+          "start": 0.5,
+          "end": 0.78,
+          "probability": 0.8938505947589874
+        },
+        {
+          "word": "cứng",
+          "start": 0.78,
+          "end": 0.96,
+          "probability": 0.9299256801605225
+        },
+        {
+          "word": "đã",
+          "start": 0.96,
+          "end": 1.14,
+          "probability": 0.8266811370849609
+        },
+        {
+          "word": "bị",
+          "start": 1.14,
+          "end": 1.3,
+          "probability": 0.9964286684989929
+        },
+        {
+          "word": "ghi",
+          "start": 1.3,
+          "end": 1.52,
+          "probability": 0.9365677833557129
+        },
+        {
+          "word": "đề",
+          "start": 1.52,
+          "end": 1.64,
+          "probability": 0.8168814182281494
+        },
+        {
+          "word": "3",
+          "start": 1.64,
+          "end": 1.8,
+          "probability": 0.6907464265823364
+        },
+        {
+          "word": "lần.",
+          "start": 1.8,
+          "end": 1.98,
+          "probability": 0.9522115588188171
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.69,
+        "speech_energy_spread_db": 14.11,
+        "nonquiet_fraction": 0.887,
+        "duration": 2.16
+      }
+    },
+    {
+      "line": "l039",
+      "take": "l039-0-1",
+      "voice": "Thanh Bình",
+      "text": "Anh vừa nói ổ cứng đã bị ghi đè ba lần.",
+      "transcript": "Anh vừa nói ổ cứng đã bị khi đề 3 lần.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.7317796945571899
+        },
+        {
+          "word": "vừa",
+          "start": 0.14,
+          "end": 0.28,
+          "probability": 0.5736074149608612
+        },
+        {
+          "word": "nói",
+          "start": 0.28,
+          "end": 0.42,
+          "probability": 0.9971079230308533
+        },
+        {
+          "word": "ổ",
+          "start": 0.42,
+          "end": 0.68,
+          "probability": 0.8906628489494324
+        },
+        {
+          "word": "cứng",
+          "start": 0.68,
+          "end": 0.84,
+          "probability": 0.939418762922287
+        },
+        {
+          "word": "đã",
+          "start": 0.84,
+          "end": 1.02,
+          "probability": 0.8778896927833557
+        },
+        {
+          "word": "bị",
+          "start": 1.02,
+          "end": 1.18,
+          "probability": 0.9925177097320557
+        },
+        {
+          "word": "khi",
+          "start": 1.18,
+          "end": 1.34,
+          "probability": 0.3943978250026703
+        },
+        {
+          "word": "đề",
+          "start": 1.34,
+          "end": 1.54,
+          "probability": 0.4898723363876343
+        },
+        {
+          "word": "3",
+          "start": 1.54,
+          "end": 1.72,
+          "probability": 0.5994959473609924
+        },
+        {
+          "word": "lần.",
+          "start": 1.72,
+          "end": 1.92,
+          "probability": 0.9763548076152802
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.27,
+        "speech_energy_spread_db": 15.79,
+        "nonquiet_fraction": 0.755,
+        "duration": 2.72
+      }
+    },
+    {
+      "line": "l039",
+      "take": "l039-0-2",
+      "voice": "Thanh Bình",
+      "text": "Anh vừa nói ổ cứng đã bị ghi đè ba lần.",
+      "transcript": "Anh vừa nói ổ cứng đã bị khi đầy 3 lần.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.8314488530158997
+        },
+        {
+          "word": "vừa",
+          "start": 0.18,
+          "end": 0.34,
+          "probability": 0.940902829170227
+        },
+        {
+          "word": "nói",
+          "start": 0.34,
+          "end": 0.46,
+          "probability": 0.9909735321998596
+        },
+        {
+          "word": "ổ",
+          "start": 0.46,
+          "end": 0.74,
+          "probability": 0.9219229817390442
+        },
+        {
+          "word": "cứng",
+          "start": 0.74,
+          "end": 0.92,
+          "probability": 0.8613554239273071
+        },
+        {
+          "word": "đã",
+          "start": 0.92,
+          "end": 1.08,
+          "probability": 0.9386760592460632
+        },
+        {
+          "word": "bị",
+          "start": 1.08,
+          "end": 1.22,
+          "probability": 0.998955249786377
+        },
+        {
+          "word": "khi",
+          "start": 1.22,
+          "end": 1.36,
+          "probability": 0.2653467357158661
+        },
+        {
+          "word": "đầy",
+          "start": 1.36,
+          "end": 1.54,
+          "probability": 0.6386422713597616
+        },
+        {
+          "word": "3",
+          "start": 1.54,
+          "end": 1.68,
+          "probability": 0.620819628238678
+        },
+        {
+          "word": "lần.",
+          "start": 1.68,
+          "end": 1.92,
+          "probability": 0.9784010946750641
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.27,
+        "speech_energy_spread_db": 15.65,
+        "nonquiet_fraction": 0.85,
+        "duration": 2.16
+      }
+    },
+    {
+      "line": "l040",
+      "take": "l040-0-0",
+      "voice": "Thanh Bình",
+      "text": "Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa.",
+      "transcript": "nhưng trong hổ sợ, chúng tôi chỉ ghi dữ liệu bị xóa.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "nhưng",
+          "start": 0.0,
+          "end": 0.06,
+          "probability": 0.642647385597229
+        },
+        {
+          "word": "trong",
+          "start": 0.06,
+          "end": 0.22,
+          "probability": 0.9787463545799255
+        },
+        {
+          "word": "hổ",
+          "start": 0.22,
+          "end": 0.44,
+          "probability": 0.614804670214653
+        },
+        {
+          "word": "sợ,",
+          "start": 0.44,
+          "end": 0.74,
+          "probability": 0.813577264547348
+        },
+        {
+          "word": "chúng",
+          "start": 0.88,
+          "end": 1.22,
+          "probability": 0.9706120491027832
+        },
+        {
+          "word": "tôi",
+          "start": 1.22,
+          "end": 1.38,
+          "probability": 0.858801543712616
+        },
+        {
+          "word": "chỉ",
+          "start": 1.38,
+          "end": 1.56,
+          "probability": 0.9939462542533875
+        },
+        {
+          "word": "ghi",
+          "start": 1.56,
+          "end": 1.76,
+          "probability": 0.886193186044693
+        },
+        {
+          "word": "dữ",
+          "start": 1.76,
+          "end": 1.9,
+          "probability": 0.7892893254756927
+        },
+        {
+          "word": "liệu",
+          "start": 1.9,
+          "end": 2.12,
+          "probability": 0.9688603281974792
+        },
+        {
+          "word": "bị",
+          "start": 2.12,
+          "end": 2.24,
+          "probability": 0.9946112632751465
+        },
+        {
+          "word": "xóa.",
+          "start": 2.24,
+          "end": 2.62,
+          "probability": 0.9165590604146322
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.2,
+        "speech_energy_spread_db": 16.47,
+        "nonquiet_fraction": 0.796,
+        "duration": 2.88
+      }
+    },
+    {
+      "line": "l040",
+      "take": "l040-0-1",
+      "voice": "Thanh Bình",
+      "text": "Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa.",
+      "transcript": "Nếu em trong hồ sơ, chúng tôi chỉ gây dư liệu bị xóa.",
+      "errors": 4,
+      "fit": true,
+      "score": 400.0,
+      "words": [
+        {
+          "word": "Nếu",
+          "start": 0.0,
+          "end": 0.04,
+          "probability": 0.42254917323589325
+        },
+        {
+          "word": "em",
+          "start": 0.04,
+          "end": 0.1,
+          "probability": 0.547205924987793
+        },
+        {
+          "word": "trong",
+          "start": 0.1,
+          "end": 0.24,
+          "probability": 0.8635399341583252
+        },
+        {
+          "word": "hồ",
+          "start": 0.24,
+          "end": 0.44,
+          "probability": 0.8326825499534607
+        },
+        {
+          "word": "sơ,",
+          "start": 0.44,
+          "end": 0.68,
+          "probability": 0.9542911350727081
+        },
+        {
+          "word": "chúng",
+          "start": 1.12,
+          "end": 1.2,
+          "probability": 0.9709501266479492
+        },
+        {
+          "word": "tôi",
+          "start": 1.2,
+          "end": 1.4,
+          "probability": 0.9898864030838013
+        },
+        {
+          "word": "chỉ",
+          "start": 1.4,
+          "end": 1.58,
+          "probability": 0.9953981041908264
+        },
+        {
+          "word": "gây",
+          "start": 1.58,
+          "end": 1.76,
+          "probability": 0.7636981904506683
+        },
+        {
+          "word": "dư",
+          "start": 1.76,
+          "end": 1.92,
+          "probability": 0.7937353253364563
+        },
+        {
+          "word": "liệu",
+          "start": 1.92,
+          "end": 2.1,
+          "probability": 0.9079038500785828
+        },
+        {
+          "word": "bị",
+          "start": 2.1,
+          "end": 2.22,
+          "probability": 0.9938347339630127
+        },
+        {
+          "word": "xóa.",
+          "start": 2.22,
+          "end": 2.56,
+          "probability": 0.8582846323649088
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.22,
+        "speech_energy_spread_db": 16.37,
+        "nonquiet_fraction": 0.791,
+        "duration": 2.8
+      }
+    },
+    {
+      "line": "l040",
+      "take": "l040-0-2",
+      "voice": "Thanh Bình",
+      "text": "Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa.",
+      "transcript": "trong hồ sơ, chúng tôi chỉ ghi giữ liệu bị xóa.",
+      "errors": 2,
+      "fit": true,
+      "score": 207.2,
+      "words": [
+        {
+          "word": "trong",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.06269017606973648
+        },
+        {
+          "word": "hồ",
+          "start": 0.18,
+          "end": 0.44,
+          "probability": 0.7888076305389404
+        },
+        {
+          "word": "sơ,",
+          "start": 0.44,
+          "end": 0.74,
+          "probability": 0.9578698575496674
+        },
+        {
+          "word": "chúng",
+          "start": 1.12,
+          "end": 1.22,
+          "probability": 0.9586541056632996
+        },
+        {
+          "word": "tôi",
+          "start": 1.22,
+          "end": 1.38,
+          "probability": 0.8915454149246216
+        },
+        {
+          "word": "chỉ",
+          "start": 1.38,
+          "end": 1.58,
+          "probability": 0.9958829879760742
+        },
+        {
+          "word": "ghi",
+          "start": 1.58,
+          "end": 1.8,
+          "probability": 0.8485289514064789
+        },
+        {
+          "word": "giữ",
+          "start": 1.8,
+          "end": 1.96,
+          "probability": 0.7140003740787506
+        },
+        {
+          "word": "liệu",
+          "start": 1.96,
+          "end": 2.14,
+          "probability": 0.9806467890739441
+        },
+        {
+          "word": "bị",
+          "start": 2.14,
+          "end": 2.26,
+          "probability": 0.9914268255233765
+        },
+        {
+          "word": "xóa.",
+          "start": 2.26,
+          "end": 2.58,
+          "probability": 0.919808010260264
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 22.2,
+        "speech_energy_spread_db": 17.65,
+        "nonquiet_fraction": 0.776,
+        "duration": 2.8
+      }
+    },
+    {
+      "line": "l041",
+      "take": "l041-0-0",
+      "voice": "Thanh Bình",
+      "text": "Làm sao anh biết nó bị ghi đè đúng ba lần?",
+      "transcript": "Anh biết nó bị ghi đe đúng 3 lần",
+      "errors": 3,
+      "fit": true,
+      "score": 306.16,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.54,
+          "probability": 0.03563924506306648
+        },
+        {
+          "word": "biết",
+          "start": 0.54,
+          "end": 0.74,
+          "probability": 0.7899065613746643
+        },
+        {
+          "word": "nó",
+          "start": 0.74,
+          "end": 0.96,
+          "probability": 0.6878178715705872
+        },
+        {
+          "word": "bị",
+          "start": 0.96,
+          "end": 1.1,
+          "probability": 0.993693470954895
+        },
+        {
+          "word": "ghi",
+          "start": 1.1,
+          "end": 1.28,
+          "probability": 0.8696205615997314
+        },
+        {
+          "word": "đe",
+          "start": 1.28,
+          "end": 1.46,
+          "probability": 0.6804614663124084
+        },
+        {
+          "word": "đúng",
+          "start": 1.46,
+          "end": 1.6,
+          "probability": 0.8565179705619812
+        },
+        {
+          "word": "3",
+          "start": 1.6,
+          "end": 1.78,
+          "probability": 0.7364914417266846
+        },
+        {
+          "word": "lần",
+          "start": 1.78,
+          "end": 1.98,
+          "probability": 0.9907593429088593
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 21.16,
+        "speech_energy_spread_db": 16.27,
+        "nonquiet_fraction": 0.883,
+        "duration": 2.16
+      }
+    },
+    {
+      "line": "l041",
+      "take": "l041-0-1",
+      "voice": "Thanh Bình",
+      "text": "Làm sao anh biết nó bị ghi đè đúng ba lần?",
+      "transcript": "Làm sao anh viết nó bị ghi đẻ đúng 3 lần?",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Làm",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.8782214820384979
+        },
+        {
+          "word": "sao",
+          "start": 0.3,
+          "end": 0.44,
+          "probability": 0.9884309768676758
+        },
+        {
+          "word": "anh",
+          "start": 0.44,
+          "end": 0.54,
+          "probability": 0.9532485008239746
+        },
+        {
+          "word": "viết",
+          "start": 0.54,
+          "end": 0.7,
+          "probability": 0.7648040652275085
+        },
+        {
+          "word": "nó",
+          "start": 0.7,
+          "end": 0.82,
+          "probability": 0.9808787107467651
+        },
+        {
+          "word": "bị",
+          "start": 0.82,
+          "end": 0.98,
+          "probability": 0.9935287833213806
+        },
+        {
+          "word": "ghi",
+          "start": 0.98,
+          "end": 1.18,
+          "probability": 0.9435001611709595
+        },
+        {
+          "word": "đẻ",
+          "start": 1.18,
+          "end": 1.36,
+          "probability": 0.8440260589122772
+        },
+        {
+          "word": "đúng",
+          "start": 1.36,
+          "end": 1.52,
+          "probability": 0.9115359783172607
+        },
+        {
+          "word": "3",
+          "start": 1.52,
+          "end": 1.68,
+          "probability": 0.7475245594978333
+        },
+        {
+          "word": "lần?",
+          "start": 1.68,
+          "end": 1.82,
+          "probability": 0.9907961487770081
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.26,
+        "speech_energy_spread_db": 13.03,
+        "nonquiet_fraction": 0.829,
+        "duration": 2.08
+      }
+    },
+    {
+      "line": "l041",
+      "take": "l041-0-2",
+      "voice": "Thanh Bình",
+      "text": "Làm sao anh biết nó bị ghi đè đúng ba lần?",
+      "transcript": "Làm sao anh biết nó bị ghi đề đúng 3 lần?",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Làm",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.5319683700799942
+        },
+        {
+          "word": "sao",
+          "start": 0.14,
+          "end": 0.34,
+          "probability": 0.9835091233253479
+        },
+        {
+          "word": "anh",
+          "start": 0.34,
+          "end": 0.54,
+          "probability": 0.9295430183410645
+        },
+        {
+          "word": "biết",
+          "start": 0.54,
+          "end": 0.72,
+          "probability": 0.9909836053848267
+        },
+        {
+          "word": "nó",
+          "start": 0.72,
+          "end": 0.92,
+          "probability": 0.9768113493919373
+        },
+        {
+          "word": "bị",
+          "start": 0.92,
+          "end": 1.06,
+          "probability": 0.9907922744750977
+        },
+        {
+          "word": "ghi",
+          "start": 1.06,
+          "end": 1.3,
+          "probability": 0.6133592054247856
+        },
+        {
+          "word": "đề",
+          "start": 1.3,
+          "end": 1.46,
+          "probability": 0.5427229702472687
+        },
+        {
+          "word": "đúng",
+          "start": 1.46,
+          "end": 1.74,
+          "probability": 0.8401965200901031
+        },
+        {
+          "word": "3",
+          "start": 1.74,
+          "end": 1.94,
+          "probability": 0.6260760426521301
+        },
+        {
+          "word": "lần?",
+          "start": 1.94,
+          "end": 2.16,
+          "probability": 0.9919652044773102
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.13,
+        "speech_energy_spread_db": 15.62,
+        "nonquiet_fraction": 0.727,
+        "duration": 2.96
+      }
+    },
+    {
+      "line": "l048",
+      "take": "l048-0-0",
+      "voice": "Thanh Bình",
+      "text": "Camera hành lang B chỉ bị xoay lệch",
+      "transcript": "Các bạn ra Hành Lan B chỉ bị xoay lạc.",
+      "errors": 5,
+      "fit": true,
+      "score": 500.0,
+      "words": [
+        {
+          "word": "Các",
+          "start": 0.0,
+          "end": 0.06,
+          "probability": 0.6098404675722122
+        },
+        {
+          "word": "bạn",
+          "start": 0.06,
+          "end": 0.18,
+          "probability": 0.5910110473632812
+        },
+        {
+          "word": "ra",
+          "start": 0.18,
+          "end": 0.3,
+          "probability": 0.8572540283203125
+        },
+        {
+          "word": "Hành",
+          "start": 0.3,
+          "end": 0.48,
+          "probability": 0.5906358733773232
+        },
+        {
+          "word": "Lan",
+          "start": 0.48,
+          "end": 0.62,
+          "probability": 0.41793614625930786
+        },
+        {
+          "word": "B",
+          "start": 0.62,
+          "end": 0.82,
+          "probability": 0.761170506477356
+        },
+        {
+          "word": "chỉ",
+          "start": 0.82,
+          "end": 1.04,
+          "probability": 0.9599395990371704
+        },
+        {
+          "word": "bị",
+          "start": 1.04,
+          "end": 1.2,
+          "probability": 0.9953018426895142
+        },
+        {
+          "word": "xoay",
+          "start": 1.2,
+          "end": 1.44,
+          "probability": 0.8975176413853964
+        },
+        {
+          "word": "lạc.",
+          "start": 1.44,
+          "end": 1.64,
+          "probability": 0.8038224379221598
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.65,
+        "speech_energy_spread_db": 13.13,
+        "nonquiet_fraction": 0.908,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l048",
+      "take": "l048-0-1",
+      "voice": "Thanh Bình",
+      "text": "Camera hành lang B chỉ bị xoay lệch",
+      "transcript": "Câm mây ra hành lắng bế chỉ bị xoay lạnh.",
+      "errors": 6,
+      "fit": true,
+      "score": 600.0,
+      "words": [
+        {
+          "word": "Câm",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.3178279660642147
+        },
+        {
+          "word": "mây",
+          "start": 0.12,
+          "end": 0.22,
+          "probability": 0.313057616353035
+        },
+        {
+          "word": "ra",
+          "start": 0.22,
+          "end": 0.34,
+          "probability": 0.7587665915489197
+        },
+        {
+          "word": "hành",
+          "start": 0.34,
+          "end": 0.52,
+          "probability": 0.9429011344909668
+        },
+        {
+          "word": "lắng",
+          "start": 0.52,
+          "end": 0.76,
+          "probability": 0.5058242082595825
+        },
+        {
+          "word": "bế",
+          "start": 0.76,
+          "end": 0.96,
+          "probability": 0.6485459804534912
+        },
+        {
+          "word": "chỉ",
+          "start": 0.96,
+          "end": 1.14,
+          "probability": 0.7900545597076416
+        },
+        {
+          "word": "bị",
+          "start": 1.14,
+          "end": 1.3,
+          "probability": 0.996574878692627
+        },
+        {
+          "word": "xoay",
+          "start": 1.3,
+          "end": 1.54,
+          "probability": 0.9331777691841125
+        },
+        {
+          "word": "lạnh.",
+          "start": 1.54,
+          "end": 1.68,
+          "probability": 0.6850597560405731
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.1,
+        "speech_energy_spread_db": 14.19,
+        "nonquiet_fraction": 0.923,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l048",
+      "take": "l048-0-2",
+      "voice": "Thanh Bình",
+      "text": "Camera hành lang B chỉ bị xoay lệch",
+      "transcript": "Cảm ơn các bạn đã đăng ký kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh kênh.",
+      "errors": 25,
+      "fit": true,
+      "score": 2500.0,
+      "words": [
+        {
+          "word": "Cảm",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.550182913740476
+        },
+        {
+          "word": "ơn",
+          "start": 0.14,
+          "end": 0.24,
+          "probability": 0.9719544947147369
+        },
+        {
+          "word": "các",
+          "start": 0.24,
+          "end": 0.34,
+          "probability": 0.7872347235679626
+        },
+        {
+          "word": "bạn",
+          "start": 0.34,
+          "end": 0.34,
+          "probability": 0.5498777031898499
+        },
+        {
+          "word": "đã",
+          "start": 0.34,
+          "end": 0.4,
+          "probability": 0.1683126837015152
+        },
+        {
+          "word": "đăng",
+          "start": 0.4,
+          "end": 0.4,
+          "probability": 0.08840881660580635
+        },
+        {
+          "word": "ký",
+          "start": 0.4,
+          "end": 0.82,
+          "probability": 0.7968064546585083
+        },
+        {
+          "word": "kênh",
+          "start": 0.82,
+          "end": 0.9,
+          "probability": 0.8003931840260824
+        },
+        {
+          "word": "kênh",
+          "start": 0.9,
+          "end": 0.9,
+          "probability": 0.6102474431196848
+        },
+        {
+          "word": "kênh",
+          "start": 0.9,
+          "end": 0.9,
+          "probability": 0.6692673017581304
+        },
+        {
+          "word": "kênh",
+          "start": 0.9,
+          "end": 1.08,
+          "probability": 0.7200245757897695
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.08,
+          "probability": 0.7246958514054617
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.08,
+          "probability": 0.7527933120727539
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.08,
+          "probability": 0.7848555545012156
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.08,
+          "probability": 0.8531447847684225
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.08,
+          "probability": 0.901710569858551
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.08,
+          "probability": 0.9352823694547018
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.08,
+          "probability": 0.9487473766009012
+        },
+        {
+          "word": "kênh",
+          "start": 1.08,
+          "end": 1.1,
+          "probability": 0.9529955585797628
+        },
+        {
+          "word": "kênh",
+          "start": 1.1,
+          "end": 1.1,
+          "probability": 0.9696853359540304
+        },
+        {
+          "word": "kênh",
+          "start": 1.1,
+          "end": 1.1,
+          "probability": 0.9699000517527262
+        },
+        {
+          "word": "kênh",
+          "start": 1.1,
+          "end": 1.18,
+          "probability": 0.9732912381490072
+        },
+        {
+          "word": "kênh",
+          "start": 1.18,
+          "end": 1.18,
+          "probability": 0.9777869582176208
+        },
+        {
+          "word": "kênh",
+          "start": 1.18,
+          "end": 1.18,
+          "probability": 0.9797775149345398
+        },
+        {
+          "word": "kênh.",
+          "start": 1.18,
+          "end": 1.26,
+          "probability": 0.9810044964154562
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.36,
+        "speech_energy_spread_db": 12.47,
+        "nonquiet_fraction": 0.679,
+        "duration": 2.4
+      }
+    },
+    {
+      "line": "l049",
+      "take": "l049-0-0",
+      "voice": "Thanh Bình",
+      "text": "vào lúc hai giờ mười lăm sáng hôm qua.",
+      "transcript": "Tàu lúc 2 giờ 15 sáng hôm qua. Đạy!",
+      "errors": 4,
+      "fit": true,
+      "score": 400.0,
+      "words": [
+        {
+          "word": "Tàu",
+          "start": 0.0,
+          "end": 0.1,
+          "probability": 0.44003213196992874
+        },
+        {
+          "word": "lúc",
+          "start": 0.1,
+          "end": 0.24,
+          "probability": 0.9346944689750671
+        },
+        {
+          "word": "2",
+          "start": 0.24,
+          "end": 0.46,
+          "probability": 0.9144417643547058
+        },
+        {
+          "word": "giờ",
+          "start": 0.46,
+          "end": 0.68,
+          "probability": 0.5891600251197815
+        },
+        {
+          "word": "15",
+          "start": 0.68,
+          "end": 1.02,
+          "probability": 0.9523458480834961
+        },
+        {
+          "word": "sáng",
+          "start": 1.02,
+          "end": 1.26,
+          "probability": 0.5770287215709686
+        },
+        {
+          "word": "hôm",
+          "start": 1.26,
+          "end": 1.42,
+          "probability": 0.9893818795681
+        },
+        {
+          "word": "qua.",
+          "start": 1.42,
+          "end": 1.64,
+          "probability": 0.9987063407897949
+        },
+        {
+          "word": "Đạy!",
+          "start": 2.16,
+          "end": 2.6,
+          "probability": 0.6162423193454742
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.47,
+        "speech_energy_spread_db": 15.61,
+        "nonquiet_fraction": 0.632,
+        "duration": 2.72
+      }
+    },
+    {
+      "line": "l049",
+      "take": "l049-0-1",
+      "voice": "Thanh Bình",
+      "text": "vào lúc hai giờ mười lăm sáng hôm qua.",
+      "transcript": "Tỏ lúc 2h15 sáng hôm qua.",
+      "errors": 5,
+      "fit": true,
+      "score": 500.0,
+      "words": [
+        {
+          "word": "Tỏ",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.35354770720005035
+        },
+        {
+          "word": "lúc",
+          "start": 0.14,
+          "end": 0.3,
+          "probability": 0.902825653553009
+        },
+        {
+          "word": "2h15",
+          "start": 0.3,
+          "end": 1.08,
+          "probability": 0.6895582477251688
+        },
+        {
+          "word": "sáng",
+          "start": 1.08,
+          "end": 1.32,
+          "probability": 0.8897604644298553
+        },
+        {
+          "word": "hôm",
+          "start": 1.32,
+          "end": 1.44,
+          "probability": 0.9745822846889496
+        },
+        {
+          "word": "qua.",
+          "start": 1.44,
+          "end": 1.66,
+          "probability": 0.9994701743125916
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.99,
+        "speech_energy_spread_db": 14.78,
+        "nonquiet_fraction": 0.762,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l049",
+      "take": "l049-0-2",
+      "voice": "Thanh Bình",
+      "text": "vào lúc hai giờ mười lăm sáng hôm qua.",
+      "transcript": "Bỏ lúc 2 giờ 15 sáng hôm qua.",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Bỏ",
+          "start": 0.0,
+          "end": 0.04,
+          "probability": 0.18691241927444935
+        },
+        {
+          "word": "lúc",
+          "start": 0.04,
+          "end": 0.2,
+          "probability": 0.955972284078598
+        },
+        {
+          "word": "2",
+          "start": 0.2,
+          "end": 0.42,
+          "probability": 0.8843103051185608
+        },
+        {
+          "word": "giờ",
+          "start": 0.42,
+          "end": 0.56,
+          "probability": 0.7402252554893494
+        },
+        {
+          "word": "15",
+          "start": 0.56,
+          "end": 0.86,
+          "probability": 0.9673240184783936
+        },
+        {
+          "word": "sáng",
+          "start": 0.86,
+          "end": 1.1,
+          "probability": 0.9545575976371765
+        },
+        {
+          "word": "hôm",
+          "start": 1.1,
+          "end": 1.24,
+          "probability": 0.9434646964073181
+        },
+        {
+          "word": "qua.",
+          "start": 1.24,
+          "end": 1.44,
+          "probability": 0.9977163076400757
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.59,
+        "speech_energy_spread_db": 15.78,
+        "nonquiet_fraction": 0.704,
+        "duration": 2.16
+      }
+    },
+    {
+      "line": "l050",
+      "take": "l050-0-0",
+      "voice": "Thanh Bình",
+      "text": "Sau khi vụ trộm xảy ra.",
+      "transcript": "Sau khi vụ trộm xảy ra",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Sau",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.22196495532989502
+        },
+        {
+          "word": "khi",
+          "start": 0.2,
+          "end": 0.34,
+          "probability": 0.987359344959259
+        },
+        {
+          "word": "vụ",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.6935592889785767
+        },
+        {
+          "word": "trộm",
+          "start": 0.5,
+          "end": 0.76,
+          "probability": 0.7245177229245504
+        },
+        {
+          "word": "xảy",
+          "start": 0.76,
+          "end": 0.98,
+          "probability": 0.826290229956309
+        },
+        {
+          "word": "ra",
+          "start": 0.98,
+          "end": 1.08,
+          "probability": 0.9964621663093567
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.07,
+        "speech_energy_spread_db": 19.16,
+        "nonquiet_fraction": 0.857,
+        "duration": 1.36
+      }
+    },
+    {
+      "line": "l050",
+      "take": "l050-0-1",
+      "voice": "Thanh Bình",
+      "text": "Sau khi vụ trộm xảy ra.",
+      "transcript": "Lâu kì vụt dụng xảy ra J.O.R.",
+      "errors": 7,
+      "fit": true,
+      "score": 701.23,
+      "words": [
+        {
+          "word": "Lâu",
+          "start": 0.0,
+          "end": 0.12,
+          "probability": 0.16263972036540508
+        },
+        {
+          "word": "kì",
+          "start": 0.12,
+          "end": 0.24,
+          "probability": 0.5123751014471054
+        },
+        {
+          "word": "vụt",
+          "start": 0.24,
+          "end": 0.5,
+          "probability": 0.4747612476348877
+        },
+        {
+          "word": "dụng",
+          "start": 0.5,
+          "end": 0.68,
+          "probability": 0.4143699010213216
+        },
+        {
+          "word": "xảy",
+          "start": 0.68,
+          "end": 1.26,
+          "probability": 0.3094204266866048
+        },
+        {
+          "word": "ra",
+          "start": 1.26,
+          "end": 1.48,
+          "probability": 0.7180454134941101
+        },
+        {
+          "word": "J",
+          "start": 1.48,
+          "end": 1.76,
+          "probability": 0.0332375131547451
+        },
+        {
+          "word": ".O",
+          "start": 1.76,
+          "end": 2.06,
+          "probability": 0.5085097216069698
+        },
+        {
+          "word": ".R.",
+          "start": 2.06,
+          "end": 2.2,
+          "probability": 0.4941965714097023
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 16.23,
+        "speech_energy_spread_db": 15.54,
+        "nonquiet_fraction": 0.672,
+        "duration": 2.56
+      }
+    },
+    {
+      "line": "l050",
+      "take": "l050-0-2",
+      "voice": "Thanh Bình",
+      "text": "Sau khi vụ trộm xảy ra.",
+      "transcript": "Xấu khi mũ trộm xảy ra.",
+      "errors": 2,
+      "fit": true,
+      "score": 206.2,
+      "words": [
+        {
+          "word": "Xấu",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.24705741927027702
+        },
+        {
+          "word": "khi",
+          "start": 0.22,
+          "end": 0.34,
+          "probability": 0.3005385994911194
+        },
+        {
+          "word": "mũ",
+          "start": 0.34,
+          "end": 0.54,
+          "probability": 0.49520135919253033
+        },
+        {
+          "word": "trộm",
+          "start": 0.54,
+          "end": 0.78,
+          "probability": 0.472864809135596
+        },
+        {
+          "word": "xảy",
+          "start": 0.78,
+          "end": 0.96,
+          "probability": 0.5409077803293864
+        },
+        {
+          "word": "ra.",
+          "start": 0.96,
+          "end": 1.08,
+          "probability": 0.9201797246932983
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 21.2,
+        "speech_energy_spread_db": 19.27,
+        "nonquiet_fraction": 0.83,
+        "duration": 1.44
+      }
+    },
+    {
+      "line": "l062",
+      "take": "l062-0-0",
+      "voice": "Thanh Bình",
+      "text": "Cảm ơn anh vì lời khai vừa rồi.",
+      "transcript": "Cảm ơn anh vì lời khai vừa rồi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Cảm",
+          "start": 0.0,
+          "end": 0.1,
+          "probability": 0.8344553907712301
+        },
+        {
+          "word": "ơn",
+          "start": 0.1,
+          "end": 0.22,
+          "probability": 0.9994530081748962
+        },
+        {
+          "word": "anh",
+          "start": 0.22,
+          "end": 0.34,
+          "probability": 0.6916474103927612
+        },
+        {
+          "word": "vì",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9639294743537903
+        },
+        {
+          "word": "lời",
+          "start": 0.5,
+          "end": 0.68,
+          "probability": 0.9670582413673401
+        },
+        {
+          "word": "khai",
+          "start": 0.68,
+          "end": 0.86,
+          "probability": 0.689179465174675
+        },
+        {
+          "word": "vừa",
+          "start": 0.86,
+          "end": 1.0,
+          "probability": 0.9801798164844513
+        },
+        {
+          "word": "rồi.",
+          "start": 1.0,
+          "end": 1.14,
+          "probability": 0.9842345118522644
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.52,
+        "speech_energy_spread_db": 11.97,
+        "nonquiet_fraction": 0.887,
+        "duration": 1.36
+      }
+    },
+    {
+      "line": "l062",
+      "take": "l062-0-1",
+      "voice": "Thanh Bình",
+      "text": "Cảm ơn anh vì lời khai vừa rồi.",
+      "transcript": "Cảm ơn anh vì lời khai vừa rồi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Cảm",
+          "start": 0.0,
+          "end": 0.02,
+          "probability": 0.3928532575567563
+        },
+        {
+          "word": "ơn",
+          "start": 0.02,
+          "end": 0.22,
+          "probability": 0.9893597066402435
+        },
+        {
+          "word": "anh",
+          "start": 0.22,
+          "end": 0.34,
+          "probability": 0.9756479263305664
+        },
+        {
+          "word": "vì",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9442189335823059
+        },
+        {
+          "word": "lời",
+          "start": 0.5,
+          "end": 0.68,
+          "probability": 0.9233761727809906
+        },
+        {
+          "word": "khai",
+          "start": 0.68,
+          "end": 0.94,
+          "probability": 0.8405899703502655
+        },
+        {
+          "word": "vừa",
+          "start": 0.94,
+          "end": 1.1,
+          "probability": 0.9673898816108704
+        },
+        {
+          "word": "rồi.",
+          "start": 1.1,
+          "end": 1.32,
+          "probability": 0.9724709987640381
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.04,
+        "speech_energy_spread_db": 16.6,
+        "nonquiet_fraction": 0.674,
+        "duration": 2.24
+      }
+    },
+    {
+      "line": "l062",
+      "take": "l062-0-2",
+      "voice": "Thanh Bình",
+      "text": "Cảm ơn anh vì lời khai vừa rồi.",
+      "transcript": "Cảm ơn anh vì lời khai vừa rồi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Cảm",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.8837631543477377
+        },
+        {
+          "word": "ơn",
+          "start": 0.14,
+          "end": 0.24,
+          "probability": 0.9979476630687714
+        },
+        {
+          "word": "anh",
+          "start": 0.24,
+          "end": 0.34,
+          "probability": 0.9088287949562073
+        },
+        {
+          "word": "vì",
+          "start": 0.34,
+          "end": 0.5,
+          "probability": 0.9597840905189514
+        },
+        {
+          "word": "lời",
+          "start": 0.5,
+          "end": 0.66,
+          "probability": 0.9358504414558411
+        },
+        {
+          "word": "khai",
+          "start": 0.66,
+          "end": 0.86,
+          "probability": 0.8968394696712494
+        },
+        {
+          "word": "vừa",
+          "start": 0.86,
+          "end": 1.02,
+          "probability": 0.9811145663261414
+        },
+        {
+          "word": "rồi.",
+          "start": 1.02,
+          "end": 1.14,
+          "probability": 0.9744611382484436
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.8,
+        "speech_energy_spread_db": 15.0,
+        "nonquiet_fraction": 0.851,
+        "duration": 1.44
+      }
+    },
+    {
+      "line": "l063",
+      "take": "l063-0-0",
+      "voice": "Thanh Bình",
+      "text": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì.",
+      "transcript": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bị.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Thứ",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.920590728521347
+        },
+        {
+          "word": "tôi",
+          "start": 0.14,
+          "end": 0.34,
+          "probability": 0.9754692316055298
+        },
+        {
+          "word": "cần",
+          "start": 0.34,
+          "end": 0.6,
+          "probability": 0.9721740484237671
+        },
+        {
+          "word": "chưa",
+          "start": 0.6,
+          "end": 0.86,
+          "probability": 0.9233003258705139
+        },
+        {
+          "word": "bao",
+          "start": 0.86,
+          "end": 1.04,
+          "probability": 0.9998594522476196
+        },
+        {
+          "word": "giờ",
+          "start": 1.04,
+          "end": 1.28,
+          "probability": 0.9992457628250122
+        },
+        {
+          "word": "nằm",
+          "start": 1.28,
+          "end": 1.88,
+          "probability": 0.9728987018267313
+        },
+        {
+          "word": "trong",
+          "start": 1.88,
+          "end": 2.02,
+          "probability": 0.9522521495819092
+        },
+        {
+          "word": "chiếc",
+          "start": 2.02,
+          "end": 2.22,
+          "probability": 0.8888127605120341
+        },
+        {
+          "word": "phong",
+          "start": 2.22,
+          "end": 2.34,
+          "probability": 0.8144318163394928
+        },
+        {
+          "word": "bị.",
+          "start": 2.34,
+          "end": 2.48,
+          "probability": 0.3428480327129364
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.8,
+        "speech_energy_spread_db": 17.87,
+        "nonquiet_fraction": 0.788,
+        "duration": 2.72
+      }
+    },
+    {
+      "line": "l063",
+      "take": "l063-0-1",
+      "voice": "Thanh Bình",
+      "text": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì.",
+      "transcript": "Thứ tôi cần chưa bao giờ nằm trong chiếc phòng bị.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Thứ",
+          "start": 0.0,
+          "end": 0.08,
+          "probability": 0.44244228303432465
+        },
+        {
+          "word": "tôi",
+          "start": 0.08,
+          "end": 0.2,
+          "probability": 0.9520110487937927
+        },
+        {
+          "word": "cần",
+          "start": 0.2,
+          "end": 0.38,
+          "probability": 0.9971945285797119
+        },
+        {
+          "word": "chưa",
+          "start": 0.38,
+          "end": 0.62,
+          "probability": 0.8672192096710205
+        },
+        {
+          "word": "bao",
+          "start": 0.62,
+          "end": 0.8,
+          "probability": 0.9998359680175781
+        },
+        {
+          "word": "giờ",
+          "start": 0.8,
+          "end": 0.98,
+          "probability": 0.9988623857498169
+        },
+        {
+          "word": "nằm",
+          "start": 0.98,
+          "end": 1.3,
+          "probability": 0.9833823243776957
+        },
+        {
+          "word": "trong",
+          "start": 1.3,
+          "end": 1.46,
+          "probability": 0.995701014995575
+        },
+        {
+          "word": "chiếc",
+          "start": 1.46,
+          "end": 1.7,
+          "probability": 0.9340057770411173
+        },
+        {
+          "word": "phòng",
+          "start": 1.7,
+          "end": 1.82,
+          "probability": 0.832192450761795
+        },
+        {
+          "word": "bị.",
+          "start": 1.82,
+          "end": 1.98,
+          "probability": 0.4556763470172882
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 14.53,
+        "speech_energy_spread_db": 16.12,
+        "nonquiet_fraction": 0.739,
+        "duration": 2.56
+      }
+    },
+    {
+      "line": "l063",
+      "take": "l063-0-2",
+      "voice": "Thanh Bình",
+      "text": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì.",
+      "transcript": "Thụ tôi cần chưa bao giờ nằm trong chiếc phòng bị.",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Thụ",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.5499598234891891
+        },
+        {
+          "word": "tôi",
+          "start": 0.14,
+          "end": 0.3,
+          "probability": 0.827892541885376
+        },
+        {
+          "word": "cần",
+          "start": 0.3,
+          "end": 0.5,
+          "probability": 0.8538132309913635
+        },
+        {
+          "word": "chưa",
+          "start": 0.5,
+          "end": 0.64,
+          "probability": 0.7220674157142639
+        },
+        {
+          "word": "bao",
+          "start": 0.64,
+          "end": 0.8,
+          "probability": 0.9997957348823547
+        },
+        {
+          "word": "giờ",
+          "start": 0.8,
+          "end": 1.0,
+          "probability": 0.9996274709701538
+        },
+        {
+          "word": "nằm",
+          "start": 1.0,
+          "end": 1.46,
+          "probability": 0.9265460173288981
+        },
+        {
+          "word": "trong",
+          "start": 1.46,
+          "end": 1.62,
+          "probability": 0.9978713989257812
+        },
+        {
+          "word": "chiếc",
+          "start": 1.62,
+          "end": 1.8,
+          "probability": 0.8639087875684103
+        },
+        {
+          "word": "phòng",
+          "start": 1.8,
+          "end": 1.92,
+          "probability": 0.9114013612270355
+        },
+        {
+          "word": "bị.",
+          "start": 1.92,
+          "end": 2.06,
+          "probability": 0.38188087940216064
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.61,
+        "speech_energy_spread_db": 18.06,
+        "nonquiet_fraction": 0.735,
+        "duration": 2.56
+      }
+    }
+  ],
+  "reference_metrics": [],
+  "objective_errors": 15,
+  "fit": true,
+  "human_audition": "not_checked",
+  "method": "Blind ASR, sample durations, acoustic range; no reference identity cloning"
+}

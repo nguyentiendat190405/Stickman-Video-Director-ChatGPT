@@ -1,0 +1,84 @@
+[
+  {
+    "take": "0-0",
+    "accent": "sắc lệnh",
+    "intent": "trang trọng",
+    "pause": 0.18,
+    "lines": [
+      "Đức vua vừa ban",
+      "một sắc lệnh."
+    ],
+    "fx": [
+      [
+        0.47,
+        "paper",
+        -0.16,
+        0.48
+      ]
+    ]
+  },
+  {
+    "take": "0-0",
+    "accent": "cắt giảm",
+    "intent": "dứt khoát",
+    "pause": 0.36,
+    "lines": [
+      "Từ nay, phải cắt giảm",
+      "giấy tờ!"
+    ]
+  },
+  {
+    "take": "0-0",
+    "accent": "đóng dấu",
+    "intent": "tỉnh bơ",
+    "pause": 0.56,
+    "fx": [
+      [
+        1.22,
+        "thud",
+        0.23,
+        0.72
+      ]
+    ]
+  },
+  {
+    "take": "0-0",
+    "accent": "thêm",
+    "intent": "treo câu",
+    "pause": 0.46,
+    "lines": [
+      "Rồi ông xin nhà vua",
+      "ký thêm..."
+    ]
+  },
+  {
+    "take": "0-0",
+    "accent": "ba",
+    "intent": "không cười",
+    "pause": 0.95,
+    "lines": [
+      "ba bản sao",
+      "của chính sắc lệnh ấy."
+    ],
+    "fx": [
+      [
+        0.05,
+        "paper",
+        0.2,
+        0.5
+      ],
+      [
+        0.32,
+        "paper",
+        0.1,
+        0.45
+      ],
+      [
+        0.57,
+        "paper",
+        0.1,
+        0.4
+      ]
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "cues": [
+    {
+      "text": "Thấy bác đứng dưới mưa, tôi đưa bác chiếc ô.",
+      "start": 0.28,
+      "end": 2.64,
+      "accent": "ô",
+      "intent": "đề nghị"
+    },
+    {
+      "text": "Bác gọi tôi lại.",
+      "start": 3.79,
+      "end": 4.79,
+      "accent": "lại",
+      "intent": "bất ngờ"
+    },
+    {
+      "text": "Rồi đưa tôi một chiếc áo mưa.",
+      "start": 5.64,
+      "end": 7.28,
+      "accent": "áo mưa",
+      "intent": "nhận áo"
+    },
+    {
+      "text": "Tôi hỏi, bác có sẵn áo mưa à?",
+      "start": 7.83,
+      "end": 9.87,
+      "accent": "sẵn",
+      "intent": "nghi ngờ"
+    },
+    {
+      "text": "Bác cười.",
+      "start": 10.27,
+      "end": 11.03,
+      "accent": "cười",
+      "intent": "ngừng"
+    },
+    {
+      "text": "Bác bán áo mưa mà!",
+      "start": 11.3,
+      "end": 12.46,
+      "accent": "bán",
+      "intent": "vỡ lẽ"
+    }
+  ],
+  "contacts": [
+    3.18,
+    7.4
+  ],
+  "alignment": "phrase"
+}

@@ -1,0 +1,1296 @@
+{
+  "selected_voice": "Hải Đăng",
+  "selected": [
+    {
+      "line": "l00",
+      "take": "l00-0-2",
+      "voice": "Hải Đăng",
+      "text": "Thấy bác đứng dưới mưa, tôi đưa bác chiếc ô.",
+      "transcript": "Thế bác đứng dưới mưa, tôi đưa bác chiếc ồn.\"",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Thế",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.46722346544265747
+        },
+        {
+          "word": "bác",
+          "start": 0.14,
+          "end": 0.32,
+          "probability": 0.8462352454662323
+        },
+        {
+          "word": "đứng",
+          "start": 0.32,
+          "end": 0.52,
+          "probability": 0.9867750108242035
+        },
+        {
+          "word": "dưới",
+          "start": 0.52,
+          "end": 0.78,
+          "probability": 0.9661604364713033
+        },
+        {
+          "word": "mưa,",
+          "start": 0.78,
+          "end": 1.04,
+          "probability": 0.9705509841442108
+        },
+        {
+          "word": "tôi",
+          "start": 1.2,
+          "end": 1.4,
+          "probability": 0.9383947253227234
+        },
+        {
+          "word": "đưa",
+          "start": 1.4,
+          "end": 1.54,
+          "probability": 0.8482849895954132
+        },
+        {
+          "word": "bác",
+          "start": 1.54,
+          "end": 1.72,
+          "probability": 0.9957260489463806
+        },
+        {
+          "word": "chiếc",
+          "start": 1.72,
+          "end": 1.92,
+          "probability": 0.8394744594891866
+        },
+        {
+          "word": "ồn.\"",
+          "start": 1.92,
+          "end": 2.24,
+          "probability": 0.6404411643743515
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 5.93,
+        "speech_energy_spread_db": 17.46,
+        "nonquiet_fraction": 0.773,
+        "duration": 2.32
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-0",
+      "voice": "Hải Đăng",
+      "text": "Bác gọi tôi lại.",
+      "transcript": "Bắt gọi tôi lại.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.7587953805923462
+        },
+        {
+          "word": "gọi",
+          "start": 0.26,
+          "end": 0.4,
+          "probability": 0.5276662185788155
+        },
+        {
+          "word": "tôi",
+          "start": 0.4,
+          "end": 0.54,
+          "probability": 0.5553664565086365
+        },
+        {
+          "word": "lại.",
+          "start": 0.54,
+          "end": 0.74,
+          "probability": 0.9951514005661011
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.84,
+        "speech_energy_spread_db": 20.61,
+        "nonquiet_fraction": 0.731,
+        "duration": 0.96
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-0",
+      "voice": "Hải Đăng",
+      "text": "Rồi đưa tôi một chiếc áo mưa.",
+      "transcript": "Rồi, đưa tôi một chiếc áo mưa",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Rồi,",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.7786172032356262
+        },
+        {
+          "word": "đưa",
+          "start": 0.46,
+          "end": 0.58,
+          "probability": 0.9790862500667572
+        },
+        {
+          "word": "tôi",
+          "start": 0.58,
+          "end": 0.66,
+          "probability": 0.7951167225837708
+        },
+        {
+          "word": "một",
+          "start": 0.66,
+          "end": 0.8,
+          "probability": 0.7242799401283264
+        },
+        {
+          "word": "chiếc",
+          "start": 0.8,
+          "end": 1.0,
+          "probability": 0.9086747368176779
+        },
+        {
+          "word": "áo",
+          "start": 1.0,
+          "end": 1.14,
+          "probability": 0.9651638567447662
+        },
+        {
+          "word": "mưa",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.9654108285903931
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 3.53,
+        "speech_energy_spread_db": 14.46,
+        "nonquiet_fraction": 0.796,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-0",
+      "voice": "Hải Đăng",
+      "text": "Tôi hỏi, bác có sẵn áo mưa à?",
+      "transcript": "Tôi hỏi, bác có sẵn áo mưa à?",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Tôi",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.5977951288223267
+        },
+        {
+          "word": "hỏi,",
+          "start": 0.16,
+          "end": 0.46,
+          "probability": 0.9784065783023834
+        },
+        {
+          "word": "bác",
+          "start": 0.7,
+          "end": 0.96,
+          "probability": 0.6325363516807556
+        },
+        {
+          "word": "có",
+          "start": 0.96,
+          "end": 1.06,
+          "probability": 0.6155481934547424
+        },
+        {
+          "word": "sẵn",
+          "start": 1.06,
+          "end": 1.3,
+          "probability": 0.8541138768196106
+        },
+        {
+          "word": "áo",
+          "start": 1.3,
+          "end": 1.42,
+          "probability": 0.7897754907608032
+        },
+        {
+          "word": "mưa",
+          "start": 1.42,
+          "end": 1.66,
+          "probability": 0.9726636707782745
+        },
+        {
+          "word": "à?",
+          "start": 1.66,
+          "end": 1.78,
+          "probability": 0.8010789752006531
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.79,
+        "speech_energy_spread_db": 18.55,
+        "nonquiet_fraction": 0.741,
+        "duration": 2.0
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-0",
+      "voice": "Hải Đăng",
+      "text": "Bác cười.",
+      "transcript": "Bác cười!",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Bác",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.5014671236276627
+        },
+        {
+          "word": "cười!",
+          "start": 0.26,
+          "end": 0.46,
+          "probability": 0.9517440497875214
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.41,
+        "speech_energy_spread_db": 21.14,
+        "nonquiet_fraction": 0.739,
+        "duration": 0.72
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-0",
+      "voice": "Hải Đăng",
+      "text": "Bác bán áo mưa mà!",
+      "transcript": "Bắt bà náu mưa mà!",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.7825335562229156
+        },
+        {
+          "word": "bà",
+          "start": 0.26,
+          "end": 0.4,
+          "probability": 0.8610189855098724
+        },
+        {
+          "word": "náu",
+          "start": 0.4,
+          "end": 0.56,
+          "probability": 0.5306136508782705
+        },
+        {
+          "word": "mưa",
+          "start": 0.56,
+          "end": 0.76,
+          "probability": 0.9339881241321564
+        },
+        {
+          "word": "mà!",
+          "start": 0.76,
+          "end": 0.86,
+          "probability": 0.9272121787071228
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 4.56,
+        "speech_energy_spread_db": 16.61,
+        "nonquiet_fraction": 0.807,
+        "duration": 1.12
+      }
+    }
+  ],
+  "all_takes": [
+    {
+      "line": "l00",
+      "take": "l00-0-0",
+      "voice": "Hải Đăng",
+      "text": "Thấy bác đứng dưới mưa, tôi đưa bác chiếc ô.",
+      "transcript": "Thấy bắt đứng dưới mưa, tụi đều bắt chiếc ổ.",
+      "errors": 5,
+      "fit": true,
+      "score": 500.0,
+      "words": [
+        {
+          "word": "Thấy",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.6481825709342957
+        },
+        {
+          "word": "bắt",
+          "start": 0.2,
+          "end": 0.4,
+          "probability": 0.6766344308853149
+        },
+        {
+          "word": "đứng",
+          "start": 0.4,
+          "end": 0.62,
+          "probability": 0.8950226902961731
+        },
+        {
+          "word": "dưới",
+          "start": 0.62,
+          "end": 0.86,
+          "probability": 0.9503560662269592
+        },
+        {
+          "word": "mưa,",
+          "start": 0.86,
+          "end": 1.12,
+          "probability": 0.9848035573959351
+        },
+        {
+          "word": "tụi",
+          "start": 1.3,
+          "end": 1.46,
+          "probability": 0.6488023300965627
+        },
+        {
+          "word": "đều",
+          "start": 1.46,
+          "end": 1.54,
+          "probability": 0.49476208537817
+        },
+        {
+          "word": "bắt",
+          "start": 1.54,
+          "end": 1.72,
+          "probability": 0.8646263182163239
+        },
+        {
+          "word": "chiếc",
+          "start": 1.72,
+          "end": 1.96,
+          "probability": 0.9500226378440857
+        },
+        {
+          "word": "ổ.",
+          "start": 1.96,
+          "end": 2.12,
+          "probability": 0.7361948192119598
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.54,
+        "speech_energy_spread_db": 17.78,
+        "nonquiet_fraction": 0.782,
+        "duration": 2.32
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-0-1",
+      "voice": "Hải Đăng",
+      "text": "Thấy bác đứng dưới mưa, tôi đưa bác chiếc ô.",
+      "transcript": "Thế bắt đứng dưới mưa, tôi đưa bắt chịu ồn.",
+      "errors": 5,
+      "fit": true,
+      "score": 500.0,
+      "words": [
+        {
+          "word": "Thế",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.522078275680542
+        },
+        {
+          "word": "bắt",
+          "start": 0.18,
+          "end": 0.34,
+          "probability": 0.8858322203159332
+        },
+        {
+          "word": "đứng",
+          "start": 0.34,
+          "end": 0.58,
+          "probability": 0.9901678264141083
+        },
+        {
+          "word": "dưới",
+          "start": 0.58,
+          "end": 0.76,
+          "probability": 0.9792617956797282
+        },
+        {
+          "word": "mưa,",
+          "start": 0.76,
+          "end": 1.02,
+          "probability": 0.9857717752456665
+        },
+        {
+          "word": "tôi",
+          "start": 1.26,
+          "end": 1.38,
+          "probability": 0.9557815790176392
+        },
+        {
+          "word": "đưa",
+          "start": 1.38,
+          "end": 1.52,
+          "probability": 0.9435612559318542
+        },
+        {
+          "word": "bắt",
+          "start": 1.52,
+          "end": 1.7,
+          "probability": 0.9117836356163025
+        },
+        {
+          "word": "chịu",
+          "start": 1.7,
+          "end": 1.88,
+          "probability": 0.6783598065376282
+        },
+        {
+          "word": "ồn.",
+          "start": 1.88,
+          "end": 2.12,
+          "probability": 0.7683707674344381
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.55,
+        "speech_energy_spread_db": 14.36,
+        "nonquiet_fraction": 0.765,
+        "duration": 2.24
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-0-2",
+      "voice": "Hải Đăng",
+      "text": "Thấy bác đứng dưới mưa, tôi đưa bác chiếc ô.",
+      "transcript": "Thế bác đứng dưới mưa, tôi đưa bác chiếc ồn.\"",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Thế",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.46722346544265747
+        },
+        {
+          "word": "bác",
+          "start": 0.14,
+          "end": 0.32,
+          "probability": 0.8462352454662323
+        },
+        {
+          "word": "đứng",
+          "start": 0.32,
+          "end": 0.52,
+          "probability": 0.9867750108242035
+        },
+        {
+          "word": "dưới",
+          "start": 0.52,
+          "end": 0.78,
+          "probability": 0.9661604364713033
+        },
+        {
+          "word": "mưa,",
+          "start": 0.78,
+          "end": 1.04,
+          "probability": 0.9705509841442108
+        },
+        {
+          "word": "tôi",
+          "start": 1.2,
+          "end": 1.4,
+          "probability": 0.9383947253227234
+        },
+        {
+          "word": "đưa",
+          "start": 1.4,
+          "end": 1.54,
+          "probability": 0.8482849895954132
+        },
+        {
+          "word": "bác",
+          "start": 1.54,
+          "end": 1.72,
+          "probability": 0.9957260489463806
+        },
+        {
+          "word": "chiếc",
+          "start": 1.72,
+          "end": 1.92,
+          "probability": 0.8394744594891866
+        },
+        {
+          "word": "ồn.\"",
+          "start": 1.92,
+          "end": 2.24,
+          "probability": 0.6404411643743515
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 5.93,
+        "speech_energy_spread_db": 17.46,
+        "nonquiet_fraction": 0.773,
+        "duration": 2.32
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-0",
+      "voice": "Hải Đăng",
+      "text": "Bác gọi tôi lại.",
+      "transcript": "Bắt gọi tôi lại.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.7587953805923462
+        },
+        {
+          "word": "gọi",
+          "start": 0.26,
+          "end": 0.4,
+          "probability": 0.5276662185788155
+        },
+        {
+          "word": "tôi",
+          "start": 0.4,
+          "end": 0.54,
+          "probability": 0.5553664565086365
+        },
+        {
+          "word": "lại.",
+          "start": 0.54,
+          "end": 0.74,
+          "probability": 0.9951514005661011
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.84,
+        "speech_energy_spread_db": 20.61,
+        "nonquiet_fraction": 0.731,
+        "duration": 0.96
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-1",
+      "voice": "Hải Đăng",
+      "text": "Bác gọi tôi lại.",
+      "transcript": "Ba cõi tu lạy",
+      "errors": 4,
+      "fit": true,
+      "score": 400.0,
+      "words": [
+        {
+          "word": "Ba",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.2608315646648407
+        },
+        {
+          "word": "cõi",
+          "start": 0.18,
+          "end": 0.42,
+          "probability": 0.3407382716735204
+        },
+        {
+          "word": "tu",
+          "start": 0.42,
+          "end": 0.52,
+          "probability": 0.4076431393623352
+        },
+        {
+          "word": "lạy",
+          "start": 0.52,
+          "end": 0.8,
+          "probability": 0.5620731810728709
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 5.05,
+        "speech_energy_spread_db": 19.01,
+        "nonquiet_fraction": 0.785,
+        "duration": 0.96
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-2",
+      "voice": "Hải Đăng",
+      "text": "Bác gọi tôi lại.",
+      "transcript": "Bắt gọi tươi lại",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.5891324281692505
+        },
+        {
+          "word": "gọi",
+          "start": 0.28,
+          "end": 0.44,
+          "probability": 0.6156564205884933
+        },
+        {
+          "word": "tươi",
+          "start": 0.44,
+          "end": 0.66,
+          "probability": 0.5418208489815394
+        },
+        {
+          "word": "lại",
+          "start": 0.66,
+          "end": 0.8,
+          "probability": 0.9022107124328613
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 5.7,
+        "speech_energy_spread_db": 17.17,
+        "nonquiet_fraction": 0.683,
+        "duration": 1.04
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-0",
+      "voice": "Hải Đăng",
+      "text": "Rồi đưa tôi một chiếc áo mưa.",
+      "transcript": "Rồi, đưa tôi một chiếc áo mưa",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Rồi,",
+          "start": 0.0,
+          "end": 0.34,
+          "probability": 0.7786172032356262
+        },
+        {
+          "word": "đưa",
+          "start": 0.46,
+          "end": 0.58,
+          "probability": 0.9790862500667572
+        },
+        {
+          "word": "tôi",
+          "start": 0.58,
+          "end": 0.66,
+          "probability": 0.7951167225837708
+        },
+        {
+          "word": "một",
+          "start": 0.66,
+          "end": 0.8,
+          "probability": 0.7242799401283264
+        },
+        {
+          "word": "chiếc",
+          "start": 0.8,
+          "end": 1.0,
+          "probability": 0.9086747368176779
+        },
+        {
+          "word": "áo",
+          "start": 1.0,
+          "end": 1.14,
+          "probability": 0.9651638567447662
+        },
+        {
+          "word": "mưa",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.9654108285903931
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 3.53,
+        "speech_energy_spread_db": 14.46,
+        "nonquiet_fraction": 0.796,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-1",
+      "voice": "Hải Đăng",
+      "text": "Rồi đưa tôi một chiếc áo mưa.",
+      "transcript": "Rồi đưa tôi một chức à mưa.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Rồi",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7371018379926682
+        },
+        {
+          "word": "đưa",
+          "start": 0.22,
+          "end": 0.4,
+          "probability": 0.9565756022930145
+        },
+        {
+          "word": "tôi",
+          "start": 0.4,
+          "end": 0.54,
+          "probability": 0.9768838286399841
+        },
+        {
+          "word": "một",
+          "start": 0.54,
+          "end": 0.7,
+          "probability": 0.8257811665534973
+        },
+        {
+          "word": "chức",
+          "start": 0.7,
+          "end": 0.88,
+          "probability": 0.6866870671510696
+        },
+        {
+          "word": "à",
+          "start": 0.88,
+          "end": 1.0,
+          "probability": 0.4763614535331726
+        },
+        {
+          "word": "mưa.",
+          "start": 1.0,
+          "end": 1.22,
+          "probability": 0.9294105768203735
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.72,
+        "speech_energy_spread_db": 18.75,
+        "nonquiet_fraction": 0.844,
+        "duration": 1.44
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-2",
+      "voice": "Hải Đăng",
+      "text": "Rồi đưa tôi một chiếc áo mưa.",
+      "transcript": "Rồi đưa tôi một chị ám mưa.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Rồi",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.7446497976779938
+        },
+        {
+          "word": "đưa",
+          "start": 0.28,
+          "end": 0.48,
+          "probability": 0.7266719937324524
+        },
+        {
+          "word": "tôi",
+          "start": 0.48,
+          "end": 0.6,
+          "probability": 0.9793436527252197
+        },
+        {
+          "word": "một",
+          "start": 0.6,
+          "end": 0.76,
+          "probability": 0.8731217384338379
+        },
+        {
+          "word": "chị",
+          "start": 0.76,
+          "end": 0.9,
+          "probability": 0.6331382989883423
+        },
+        {
+          "word": "ám",
+          "start": 0.9,
+          "end": 1.16,
+          "probability": 0.5789378583431244
+        },
+        {
+          "word": "mưa.",
+          "start": 1.16,
+          "end": 1.3,
+          "probability": 0.9829951524734497
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.45,
+        "speech_energy_spread_db": 17.63,
+        "nonquiet_fraction": 0.819,
+        "duration": 1.52
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-0",
+      "voice": "Hải Đăng",
+      "text": "Tôi hỏi, bác có sẵn áo mưa à?",
+      "transcript": "Tôi hỏi, bác có sẵn áo mưa à?",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Tôi",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.5977951288223267
+        },
+        {
+          "word": "hỏi,",
+          "start": 0.16,
+          "end": 0.46,
+          "probability": 0.9784065783023834
+        },
+        {
+          "word": "bác",
+          "start": 0.7,
+          "end": 0.96,
+          "probability": 0.6325363516807556
+        },
+        {
+          "word": "có",
+          "start": 0.96,
+          "end": 1.06,
+          "probability": 0.6155481934547424
+        },
+        {
+          "word": "sẵn",
+          "start": 1.06,
+          "end": 1.3,
+          "probability": 0.8541138768196106
+        },
+        {
+          "word": "áo",
+          "start": 1.3,
+          "end": 1.42,
+          "probability": 0.7897754907608032
+        },
+        {
+          "word": "mưa",
+          "start": 1.42,
+          "end": 1.66,
+          "probability": 0.9726636707782745
+        },
+        {
+          "word": "à?",
+          "start": 1.66,
+          "end": 1.78,
+          "probability": 0.8010789752006531
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.79,
+        "speech_energy_spread_db": 18.55,
+        "nonquiet_fraction": 0.741,
+        "duration": 2.0
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-1",
+      "voice": "Hải Đăng",
+      "text": "Tôi hỏi, bác có sẵn áo mưa à?",
+      "transcript": "Tôi hỏi bác có sẵn nào mưa?",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Tôi",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.6504677534103394
+        },
+        {
+          "word": "hỏi",
+          "start": 0.14,
+          "end": 0.44,
+          "probability": 0.9817180037498474
+        },
+        {
+          "word": "bác",
+          "start": 0.44,
+          "end": 0.7,
+          "probability": 0.5814539790153503
+        },
+        {
+          "word": "có",
+          "start": 0.7,
+          "end": 0.82,
+          "probability": 0.9626675248146057
+        },
+        {
+          "word": "sẵn",
+          "start": 0.82,
+          "end": 1.08,
+          "probability": 0.8679026961326599
+        },
+        {
+          "word": "nào",
+          "start": 1.08,
+          "end": 1.16,
+          "probability": 0.9495110511779785
+        },
+        {
+          "word": "mưa?",
+          "start": 1.16,
+          "end": 1.42,
+          "probability": 0.9621835649013519
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.36,
+        "speech_energy_spread_db": 21.06,
+        "nonquiet_fraction": 0.867,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-2",
+      "voice": "Hải Đăng",
+      "text": "Tôi hỏi, bác có sẵn áo mưa à?",
+      "transcript": "Tôi hỏi, bác có sất nào mưa?",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Tôi",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.5594803690910339
+        },
+        {
+          "word": "hỏi,",
+          "start": 0.16,
+          "end": 0.48,
+          "probability": 0.9785257577896118
+        },
+        {
+          "word": "bác",
+          "start": 0.8,
+          "end": 0.92,
+          "probability": 0.8359488844871521
+        },
+        {
+          "word": "có",
+          "start": 0.92,
+          "end": 1.02,
+          "probability": 0.933310329914093
+        },
+        {
+          "word": "sất",
+          "start": 1.02,
+          "end": 1.2,
+          "probability": 0.5630404204130173
+        },
+        {
+          "word": "nào",
+          "start": 1.2,
+          "end": 1.32,
+          "probability": 0.8132424354553223
+        },
+        {
+          "word": "mưa?",
+          "start": 1.32,
+          "end": 1.58,
+          "probability": 0.957021951675415
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.66,
+        "speech_energy_spread_db": 16.77,
+        "nonquiet_fraction": 0.729,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-0",
+      "voice": "Hải Đăng",
+      "text": "Bác cười.",
+      "transcript": "Bác cười!",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Bác",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.5014671236276627
+        },
+        {
+          "word": "cười!",
+          "start": 0.26,
+          "end": 0.46,
+          "probability": 0.9517440497875214
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.41,
+        "speech_energy_spread_db": 21.14,
+        "nonquiet_fraction": 0.739,
+        "duration": 0.72
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-1",
+      "voice": "Hải Đăng",
+      "text": "Bác cười.",
+      "transcript": "Bắt cười!",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.5586449503898621
+        },
+        {
+          "word": "cười!",
+          "start": 0.24,
+          "end": 0.44,
+          "probability": 0.8650547564029694
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.86,
+        "speech_energy_spread_db": 20.32,
+        "nonquiet_fraction": 0.623,
+        "duration": 0.64
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-2",
+      "voice": "Hải Đăng",
+      "text": "Bác cười.",
+      "transcript": "Bắt cười!",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.4656726270914078
+        },
+        {
+          "word": "cười!",
+          "start": 0.24,
+          "end": 0.46,
+          "probability": 0.9579097926616669
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.86,
+        "speech_energy_spread_db": 19.09,
+        "nonquiet_fraction": 0.675,
+        "duration": 0.8
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-0",
+      "voice": "Hải Đăng",
+      "text": "Bác bán áo mưa mà!",
+      "transcript": "Bắt bà náu mưa mà!",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.7825335562229156
+        },
+        {
+          "word": "bà",
+          "start": 0.26,
+          "end": 0.4,
+          "probability": 0.8610189855098724
+        },
+        {
+          "word": "náu",
+          "start": 0.4,
+          "end": 0.56,
+          "probability": 0.5306136508782705
+        },
+        {
+          "word": "mưa",
+          "start": 0.56,
+          "end": 0.76,
+          "probability": 0.9339881241321564
+        },
+        {
+          "word": "mà!",
+          "start": 0.76,
+          "end": 0.86,
+          "probability": 0.9272121787071228
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 4.56,
+        "speech_energy_spread_db": 16.61,
+        "nonquiet_fraction": 0.807,
+        "duration": 1.12
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-1",
+      "voice": "Hải Đăng",
+      "text": "Bác bán áo mưa mà!",
+      "transcript": "Bắt bạn ở mưa mà",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.6681051105260849
+        },
+        {
+          "word": "bạn",
+          "start": 0.26,
+          "end": 0.42,
+          "probability": 0.47889581322669983
+        },
+        {
+          "word": "ở",
+          "start": 0.42,
+          "end": 0.54,
+          "probability": 0.23879320919513702
+        },
+        {
+          "word": "mưa",
+          "start": 0.54,
+          "end": 0.76,
+          "probability": 0.9335183799266815
+        },
+        {
+          "word": "mà",
+          "start": 0.76,
+          "end": 0.88,
+          "probability": 0.7970831394195557
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 5.08,
+        "speech_energy_spread_db": 13.27,
+        "nonquiet_fraction": 0.817,
+        "duration": 1.12
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-2",
+      "voice": "Hải Đăng",
+      "text": "Bác bán áo mưa mà!",
+      "transcript": "Bắt bắn ảm mưa mà!",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Bắt",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.7113779485225677
+        },
+        {
+          "word": "bắn",
+          "start": 0.3,
+          "end": 0.48,
+          "probability": 0.3484211713075638
+        },
+        {
+          "word": "ảm",
+          "start": 0.48,
+          "end": 0.66,
+          "probability": 0.4885765512784322
+        },
+        {
+          "word": "mưa",
+          "start": 0.66,
+          "end": 0.82,
+          "probability": 0.8883591890335083
+        },
+        {
+          "word": "mà!",
+          "start": 0.82,
+          "end": 0.94,
+          "probability": 0.8896796703338623
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.71,
+        "speech_energy_spread_db": 14.97,
+        "nonquiet_fraction": 0.795,
+        "duration": 1.2
+      }
+    }
+  ],
+  "reference_metrics": [],
+  "objective_errors": 6,
+  "fit": true,
+  "human_audition": "not_checked",
+  "method": "Blind ASR, sample durations, acoustic range; no reference identity cloning"
+}

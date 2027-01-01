@@ -1,0 +1,55 @@
+function coin(x,y,s,turn=0){at(x,y,s,turn,()=>{O(0,0,49,49,'#c47e23',I,3);O(-3,-3,46,46,'#f8c658','#8c5420',3);O(-3,-3,38,38,null,'#b07a2e',2);text(-3,13,'1',48,'#a66419');for(let i=0;i<12;i++)O(40*H(i*PI/6)-3,40*S(i*PI/6)-3,2,2,W)})}
+function news(x,y,s,theta){at(x,y,s,theta,()=>{B(-187,-231,404,482,'#35252638');B(-200,-240,400,474,paper,I,3);text(0,-181,'TIN MIỀN TÂY',43,I,353,'Georgia');L(-171,-166,171,-166,I,5)
+ text(0,-125,'AI ĐÁNG NHẬN HUÂN CHƯƠNG?',21,red,360)
+ B(-169,-108,338,251,'#e6cc99')
+ bird(-14,120,.72,1,0,2,0,0,0,1)
+ for(let j=0;j<4;j++)for(let a of [-167,9])L(a,164+j*15,a+149-(j%3)*12,164+j*15,'#9b8160',5)})}
+function stamp(x,y,s){at(x,y,s,0,()=>{B(-59,-19,118,20,K,I,3);B(-48,-32,96,15,'#90472d',I);B(-16,-81,32,53,'#743024',I);O(0,-77,36,23,red,I,3)})}
+if(h==='f'){
+ if(n<4){
+ let laugh=n===3?q(.61):0,z=step(since('f2'),.42)
+ a.camera(n===2?634:640,n===2?339:360,n===2?1.33:1,()=>{
+ room(true);text(640,202,'NGHỊ VIỆN',23,W,262)
+ for(let j=0;j<2;j++){for(let b=0;b<6;b++){
+ let x=109+b*213,y=401+162*j,d=b<3?1:-1
+ if(j&&b===2)continue
+ man([2,14,15,2,6,14,14,2,2,14,2,15][j*6+b],x,y+10*laugh*S(15*t+b),.64+j*.18,d,{tilt:.07*S(4*t+b)+laugh*.16,wide:n===2&&b%2===0,grin:laugh>.2,mouth:laugh>.2?1:0,hand:[40,-137+23*S(6*t+b)]})
+ }desk(-14,357+j*163,1308)}
+ man(2,519,567-z*92,.97,1,{mouth:n>1?talk():0,hand:[104,-130-z*56],back:[103,-122],prop:pt=>{news(103,-25,.6,.14*wig(7));return pt(0,0)}})
+ desk(316,514,479)
+ })
+ }else if(n===4){board();news(638,338,1.15,-.11+.05*wig(4));for(let i=0;i<9;i++)at(640,337,1,i*T/9,()=>L(342,0,368+16*wig(8),0,red,5))}
+ else if(n===5){land();carry(177+704*p,544+8*wig(11),1.06,0,wig(11));tag('GIỮA THÁNG 11')}
+ else if(n===6||n===10||n===12){
+ let x=n===12?step(u-.44,.28):0
+ room()
+ grunt(629,555,1.19,1,{tilt:.23+.04*wig(7),wide:n===10,hand:[36+29*wig(9),-154+34*x],back:[128,-126],prop:pt=>{if(n===12)stamp(0,60,.87);else{L(-15,-56,11,47,K,5);P('M12 47L5 39L11 37Z',G)}return pt(0,0)}},true)
+ desk(164,445,946);for(let i=0;i<3;i++)paperStack(283+i*118,424,12+i*3+F(3*wig(4+i)))
+ paperStack(989,423,15);B(602,416,230,16,paper,I,2)
+ if(n===6)tag('THÁNG 12 • 1932')
+ if(n===12&&x>.98)memo(650,332,.99+.06*pulse(u-.74,.24),-.07,'LỆNH ĐIỀU ĐỘNG','RÚT QUÂN')
+ }else if(n<10){
+ board();text(640,119,'BÁO CÁO CUỐI CHIẾN DỊCH',40,jade)
+ L(638,153,638,447,'#bb976e',2)
+ for(let i=0;i<6;i++)at(225+i*52,279,step(since('f7')-.12*i,.32)*1.29+.001,-.08,()=>{B(-13,-42,26,76,G,I,2);P('M-12 -42Q0 -88 12 -42Z','#a05229',I,2);B(-16,26,32,9,'#bd7a3d',I,2)})
+ text(350,414,F(9860*step(since('f7'),1.22)).toLocaleString('vi-VN')+' viên đạn',46,red)
+ if(n>7){bird(938,331,.65,-1,0,0,0,1);text(936,414,F(986*step(since('f8'),1.13))+' con',46,jade)}
+ if(n===9){let d=q(.26,.48);at(640,530,.9+.1*d+.08*pulse(u-.52,.35),-.025,()=>{B(-331,-56,662,93,jade);text(0,7,'10 VIÊN CHO 1 CON',49,W,610)})}
+ }else if(n===11){land();for(let j=0;j<9;j++)bird(j*155+60,403+j%2*95,1,1,0,j,0,1,0,1);bird(636,586,1.5,1,0,4,0,1,0,1)}
+ else if(n<16){
+ board();farmer(326,533,1.13,1,{smirk:1,hand:[109,-115+12*wig(5)],back:[111,-84],prop:pt=>{coin(0,0,.72,wig(5)*.17);return pt(0,0)}})
+ text(864,174,'TIỀN THƯỞNG',43,jade)
+ if(n>=14)text(865,238,'6 THÁNG  •  1934',32,red)
+ let z=since('f13')
+ for(let i=0;i<min(20,F(z*4));i++){let b=step(z-i*.23,.35);coin(660+(i%5)*101,473-F(i/5)*49-383*(1-b),.66,.16*H(i+z*2))}
+ if(n===15)text(862,562,F(57034*q(.08,1.1)).toLocaleString('vi-VN')+' lượt',50,red)
+ }else if(n===16||n===17){land();farmer(307,540,1.11,1,{tilt:.1*wig(4),hand:[89,-130+15*wig(6)],prop:pt=>{coin(0,0,.48);return pt(0,0)}});bird(984,544,1.29,-1,0,1,0,step(since('f17'),.4))
+ gun(636,466+40*step(since('f17'),.73),.83,.13*step(since('f17'),.57),true)
+ }else{
+ board();let z=t-c.end-.07,b=sat(1+z/.76),y=95+337*b*b-(z>0?A(S(11*z))*93*Math.exp(-3.6*z):0)
+ O(640,501,68,9,'#38252433');coin(640,y,1.42,7*(b-1)+.4*wig(9)*(1-step(z,.56)))
+ if(z>0)for(let j=0;j<8;j++)at(640,423,1,j*T/8,()=>L(100,0,103+41*pulse(z,.68),0,och,4))
+ if(z>.25)text(640,202,'CUỘC CHIẾN ĐÀ ĐIỂU',45,jade)
+ slip(step(z-.94,.62),()=>B(0,0,1280,720,'#141e23'))
+ }
+}

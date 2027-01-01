@@ -1,0 +1,101 @@
+{
+  "duration": 222.0,
+  "frames": 6660,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "fps": "30/1",
+  "audio_codec": "aac",
+  "audio_duration": 222.0,
+  "peak": 0.9712351560592651,
+  "sha256": "35a69ae038df2a7ab2ee3f6772e8cbec59cc938162094c74cfa1363ab5ac8c11",
+  "cues": 66,
+  "sync": [
+    {
+      "scene": 1,
+      "offset_s": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "scene": 1,
+      "offset_s": 0.0,
+      "correlation": 0.9997
+    },
+    {
+      "scene": 2,
+      "offset_s": 0.0,
+      "correlation": 0.9995
+    },
+    {
+      "scene": 2,
+      "offset_s": 0.0,
+      "correlation": 0.9996
+    },
+    {
+      "scene": 2,
+      "offset_s": 0.0,
+      "correlation": 0.9993
+    },
+    {
+      "scene": 3,
+      "offset_s": 0.0,
+      "correlation": 0.9988
+    },
+    {
+      "scene": 3,
+      "offset_s": 0.0,
+      "correlation": 0.9993
+    },
+    {
+      "scene": 3,
+      "offset_s": 0.0,
+      "correlation": 0.9989
+    },
+    {
+      "scene": 4,
+      "offset_s": 0.0,
+      "correlation": 0.9988
+    },
+    {
+      "scene": 4,
+      "offset_s": 0.0,
+      "correlation": 0.9994
+    },
+    {
+      "scene": 4,
+      "offset_s": 0.0,
+      "correlation": 0.9998
+    },
+    {
+      "scene": 5,
+      "offset_s": 0.0,
+      "correlation": 0.9995
+    },
+    {
+      "scene": 5,
+      "offset_s": 0.0,
+      "correlation": 1.0
+    },
+    {
+      "scene": 6,
+      "offset_s": 0.0,
+      "correlation": 0.9997
+    },
+    {
+      "scene": 6,
+      "offset_s": 0.0,
+      "correlation": 0.9997
+    }
+  ],
+  "visual_review": "encoded sampled frames plus native proof sheets; no full real-time human viewing",
+  "voice_review": "ASR and acoustic diagnostics; no human listening certification",
+  "asr_errors": 46,
+  "asr_units": 634,
+  "asr_review_source_sha256": "f8aa42f5ef2c731656dd6b37524e320d23375fea7474eb8209565dfe9cc5744c",
+  "post_asr_audio_change": "-1.2 dB constant gain, AAC export from original PCM; old and new video stream identical, voice waveform compared",
+  "post_asr_audio_correlation": 0.9993903913526089,
+  "true_peak_dbfs": -3.1,
+  "integrated_lufs": -17.3,
+  "full_decode": "passed"
+}

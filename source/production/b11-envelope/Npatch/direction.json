@@ -1,0 +1,74 @@
+[
+  {
+    "accent": "run",
+    "intent": "nhấn ngắn",
+    "rate": 3.8,
+    "pause": 0.36,
+    "take": "0-1",
+    "listen": true,
+    "asr_edits": 1
+  },
+  {
+    "accent": "khác",
+    "intent": "đảo nhịp",
+    "rate": 3.35,
+    "pause": 0.42,
+    "take": "0-0",
+    "listen": true,
+    "asr_edits": 2
+  },
+  {
+    "accent": "sửa lại kính",
+    "intent": "quan sát",
+    "rate": 3.85,
+    "pause": 0.16,
+    "take": "0-0",
+    "listen": true,
+    "asr_edits": 1
+  },
+  {
+    "accent": "rành rọt",
+    "intent": "phân tích",
+    "rate": 3.85,
+    "pause": 0.23,
+    "take": "0-2",
+    "listen": true,
+    "asr_edits": 3
+  },
+  {
+    "accent": "từ từ",
+    "intent": "kéo căng",
+    "rate": 3.45,
+    "pause": 0.24,
+    "take": "0-2",
+    "listen": true,
+    "asr_edits": 2
+  },
+  {
+    "accent": "lặng đi",
+    "intent": "đợi phản ứng",
+    "rate": 3.45,
+    "pause": 0.35,
+    "take": "0-1",
+    "listen": true,
+    "asr_edits": 1
+  },
+  {
+    "accent": "nỗi sợ",
+    "intent": "suy ngẫm",
+    "rate": 3.75,
+    "pause": 0.22,
+    "take": "0-0",
+    "listen": true,
+    "asr_edits": 1
+  },
+  {
+    "accent": "người thua cuộc",
+    "intent": "kết phim",
+    "rate": 3.3,
+    "pause": 0.55,
+    "take": "0-0",
+    "listen": true,
+    "asr_edits": 2
+  }
+]

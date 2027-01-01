@@ -1,0 +1,117 @@
+{
+  "inputs": {
+    "project.json": "e93fbfcfdd7ff5cafa0f58916ecb5560950cd50179476d98187e63fef8cd64e3",
+    "story.txt": "96dc5912f59a070b260b9cbe44373e5f38ebf57d076b63a25983115bf719946e",
+    "shots.json": "a846e061ea6e960a59fc18a73230ac85b2ae16f78813e539f4f3eab146488856",
+    "mix.wav": "3dfeb86c77aa95aa3a7767887a0ce70a706731389f952ed11a3ff851bebb23c3",
+    "captions.json": "df131fc5b44982ce9492607dec2bee99088150706f28b30891c6de33f2aa1d19",
+    "words.json": "df131fc5b44982ce9492607dec2bee99088150706f28b30891c6de33f2aa1d19"
+  },
+  "font": "vendor/assets/fonts/NotoSans.ttf",
+  "fingerprint": "3e9e8884620ec89a7547ef20cd56bab26cdd6a6fc2e30d959770b39b39ff5a8e",
+  "test_only": false,
+  "warnings": [],
+  "motion": {
+    "shots": [
+      {
+        "start": 0,
+        "end": 1.174,
+        "aimWidths": 0.049,
+        "turnDegrees": 5.982,
+        "logSpanTravel": 0.103,
+        "logDistanceTravel": 0.073,
+        "peakAt": 0.467,
+        "holdSeconds": 0.3
+      },
+      {
+        "start": 1.174,
+        "end": 2.043,
+        "aimWidths": 0.014,
+        "turnDegrees": 3.075,
+        "logSpanTravel": 0.058,
+        "logDistanceTravel": 0.066,
+        "peakAt": 1.567,
+        "holdSeconds": 0.167
+      },
+      {
+        "start": 2.043,
+        "end": 3.086,
+        "aimWidths": 0.148,
+        "turnDegrees": 4.044,
+        "logSpanTravel": 0.383,
+        "logDistanceTravel": 0.317,
+        "peakAt": 2.567,
+        "holdSeconds": 0.133
+      },
+      {
+        "start": 3.086,
+        "end": 3.79,
+        "aimWidths": 0.207,
+        "turnDegrees": 7.068,
+        "logSpanTravel": 0.449,
+        "logDistanceTravel": 0.313,
+        "peakAt": 3.3,
+        "holdSeconds": 0.233
+      },
+      {
+        "start": 3.79,
+        "end": 5.59,
+        "aimWidths": 0.112,
+        "turnDegrees": 8.341,
+        "logSpanTravel": 0.05,
+        "logDistanceTravel": 0.058,
+        "peakAt": 4.6,
+        "holdSeconds": 0.3
+      },
+      {
+        "start": 5.59,
+        "end": 7.83,
+        "aimWidths": 0.391,
+        "turnDegrees": 2.562,
+        "logSpanTravel": 0.154,
+        "logDistanceTravel": 0.09,
+        "peakAt": 6.567,
+        "holdSeconds": 0.467
+      },
+      {
+        "start": 7.83,
+        "end": 14,
+        "aimWidths": 0.827,
+        "turnDegrees": 19.53,
+        "logSpanTravel": 0.441,
+        "logDistanceTravel": 0.461,
+        "peakAt": 11.533,
+        "holdSeconds": 1
+      }
+    ],
+    "flags": [],
+    "probe_seconds": [
+      0.467,
+      1.567,
+      2.567,
+      3.3,
+      4.6,
+      6.567,
+      11.533
+    ],
+    "guidance": "Inspect peaks, holds and cut continuity at 1×. Show the cause, carry a visible subject through depth, reveal the result, then settle. Deliberate stillness needs visible action or a reaction. Metrics alone never certify direction."
+  },
+  "video": "preview.mp4",
+  "video_sha256": "f661b54369ba63afc40e9d4b0642716c4cd610f041410d0e350c691232edb66e",
+  "ratio": "9:16",
+  "engine": "b6-studio-62",
+  "technical_fixture": false,
+  "purpose": "production",
+  "technical_status": "pass",
+  "kind": "preview",
+  "time_range": {
+    "start": 0,
+    "end": 14
+  },
+  "width": 540,
+  "height": 960,
+  "delivery_ready": false,
+  "report": "projects/B6/film/preview.json",
+  "media": "projects/B6/film/preview.mp4",
+  "next": "Run review-pack, caption-check and style-check with --beats. Playback review is pending."
+}

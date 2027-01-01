@@ -1,0 +1,80 @@
+{
+  "voices": [
+    "Quốc Tuấn"
+  ],
+  "lines": [
+    {
+      "id": "l008",
+      "text": "Trong phong bì là dữ liệu camera mà đội kỹ thuật vừa khôi phục.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l009",
+      "text": "Tôi cho anh đúng ba phút để tự khai.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l010",
+      "text": "Sau đó, tôi sẽ mở nó ra và ký lệnh bắt.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l038",
+      "text": "Anh Hưng này.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l039",
+      "text": "Anh vừa nói ổ cứng đã bị ghi đè ba lần.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l040",
+      "text": "Nhưng trong hồ sơ, chúng tôi chỉ ghi dữ liệu bị xóa.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l041",
+      "text": "Làm sao anh biết nó bị ghi đè đúng ba lần?",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l048",
+      "text": "Camera hành lang B chỉ bị xoay lệch",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l049",
+      "text": "vào lúc hai giờ mười lăm sáng hôm qua.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l050",
+      "text": "Sau khi vụ trộm xảy ra.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l062",
+      "text": "Cảm ơn anh vì lời khai vừa rồi.",
+      "at": 0,
+      "latest_end": 12
+    },
+    {
+      "id": "l063",
+      "text": "Thứ tôi cần chưa bao giờ nằm trong chiếc phong bì.",
+      "at": 0,
+      "latest_end": 12
+    }
+  ],
+  "refs": "B11 V5 V10 S1 S2 S7"
+}

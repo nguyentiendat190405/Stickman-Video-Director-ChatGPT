@@ -1,0 +1,2 @@
+cat base intro office fight chase end 2>/dev/null|sed 's/local+OFFSET/local+0/' >scene.cjs
+echo '}' >>scene.cjs

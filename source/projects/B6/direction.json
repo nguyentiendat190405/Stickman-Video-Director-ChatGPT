@@ -1,0 +1,38 @@
+[
+  {
+    "take": "0-0",
+    "accent": "ô",
+    "intent": "đề nghị",
+    "pause": 1.15
+  },
+  {
+    "take": "0-0",
+    "accent": "lại",
+    "intent": "bất ngờ",
+    "pause": 0.85
+  },
+  {
+    "take": "0-0",
+    "accent": "áo mưa",
+    "intent": "nhận áo",
+    "pause": 0.55
+  },
+  {
+    "take": "0-0",
+    "accent": "sẵn",
+    "intent": "nghi ngờ",
+    "pause": 0.4
+  },
+  {
+    "take": "0-0",
+    "accent": "cười",
+    "intent": "ngừng",
+    "pause": 0.27
+  },
+  {
+    "take": "0-0",
+    "accent": "bán",
+    "intent": "vỡ lẽ",
+    "pause": 0.88
+  }
+]

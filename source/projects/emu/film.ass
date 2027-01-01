@@ -1,0 +1,99 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Narrator,Noto Sans,71,&H00E6F8FF,&H000000FF,&H00191213,&H600F0A14,-1,0,0,0,100,100,0,0,1,5,1.9,2,80,80,66,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.32,0:00:02.38,Narrator,,0,0,0,,Nước Úc từng đem súng máy đi đánh chim.
+Dialogue: 0,0:00:02.65,0:00:06.21,Narrator,,0,0,0,,Chuyện xảy ra ở miền Tây nước Úc, năm 1932.
+Dialogue: 0,0:00:06.38,0:00:08.97,Narrator,,0,0,0,,Quân đội mang theo hai khẩu súng máy, 10.000 viên đạn,
+Dialogue: 0,0:00:09.09,0:00:11.50,Narrator,,0,0,0,,và cả một người quay phim để ghi lại chiến công.
+Dialogue: 0,0:00:12.03,0:00:14.82,Narrator,,0,0,0,,Phía bên kia, có khoảng 20.000 con đà điểu Úc.
+Dialogue: 0,0:00:15.23,0:00:16.25,Narrator,,0,0,0,,Chúng không biết bay.
+Dialogue: 0,0:00:16.73,0:00:18.25,Narrator,,0,0,0,,Hóa ra, cũng chẳng cần.
+Dialogue: 0,0:00:19.13,0:00:22.94,Narrator,,0,0,0,,Sau Thế chiến thứ nhất,\Nnhiều cựu binh Úc được cấp đất ở miền Tây.
+Dialogue: 0,0:00:23.04,0:00:25.50,Narrator,,0,0,0,,Họ cởi áo lính, cầm cuốc, rồi trồng lúa mì.
+Dialogue: 0,0:00:25.75,0:00:28.01,Narrator,,0,0,0,,Đất thì khô, giá lúa lại rớt thê thảm.
+Dialogue: 0,0:00:28.18,0:00:30.42,Narrator,,0,0,0,,Để giữ được vụ mùa, họ đào hồ trữ nước.
+Dialogue: 0,0:00:30.53,0:00:32.96,Narrator,,0,0,0,,Và đấy chính là điều đàn chim đang tìm kiếm.
+Dialogue: 0,0:00:33.43,0:00:36.77,Narrator,,0,0,0,,Tháng mười, hàng vạn con đà điểu\Ndi chuyển về phía những cánh đồng.
+Dialogue: 0,0:00:36.91,0:00:38.78,Narrator,,0,0,0,,Trước mặt chúng là cả một bàn tiệc.
+Dialogue: 0,0:00:38.92,0:00:41.31,Narrator,,0,0,0,,Lúa mì ăn thỏa thích. Nước uống ngay bên cạnh.
+Dialogue: 0,0:00:41.66,0:00:43.59,Narrator,,0,0,0,,Những gì không ăn hết, chúng giẫm bẹp.
+Dialogue: 0,0:00:43.77,0:00:46.79,Narrator,,0,0,0,,Trên đường đi, chúng còn để lại\Nvài lỗ thủng trên hàng rào.
+Dialogue: 0,0:00:47.02,0:00:49.12,Narrator,,0,0,0,,Vừa đủ rộng, cho lũ thỏ chui qua.
+Dialogue: 0,0:00:49.60,0:00:51.58,Narrator,,0,0,0,,Thế là có cả khách đến ăn ca hai.
+Dialogue: 0,0:00:52.26,0:00:54.60,Narrator,,0,0,0,,Các cựu binh quyết định tìm đến Bộ Quốc phòng.
+Dialogue: 0,0:00:54.68,0:00:56.59,Narrator,,0,0,0,,Thứ họ xin, là súng máy.
+Dialogue: 0,0:00:56.86,0:00:59.19,Narrator,,0,0,0,,Cứ hình dung cuộc gặp ấy diễn ra thế này.
+Dialogue: 0,0:00:59.59,0:01:01.98,Narrator,,0,0,0,,{\c&H93DAFF&}Thưa ngài, chúng tôi từng đánh trận ở châu Âu.
+Dialogue: 0,0:01:02.02,0:01:04.42,Narrator,,0,0,0,,{\c&H93DAFF&}Ở đây, chúng tôi chỉ muốn trồng lúa thôi.
+Dialogue: 0,0:01:04.54,0:01:07.71,Narrator,,0,0,0,,{\c&H93DAFF&}Nhưng cứ bắn được một con,\Nthì cả đàn đã sang ruộng bên rồi!
+Dialogue: 0,0:01:08.01,0:01:09.84,Narrator,,0,0,0,,{\c&HDDFFD0&}Tức là, mục tiêu di động?
+Dialogue: 0,0:01:10.32,0:01:11.77,Narrator,,0,0,0,,{\c&H93DAFF&}Dạ. Di động rất nhanh ạ!
+Dialogue: 0,0:01:12.13,0:01:14.86,Narrator,,0,0,0,,{\c&HDDFFD0&}Tốt quá. Lính của ta đang cần tập bắn.
+Dialogue: 0,0:01:15.16,0:01:17.32,Narrator,,0,0,0,,{\c&HDDFFD0&}À, nhớ cho người đi quay phim.
+Dialogue: 0,0:01:17.39,0:01:19.08,Narrator,,0,0,0,,{\c&HDDFFD0&}Để cả nước còn được xem.
+Dialogue: 0,0:01:19.68,0:01:21.94,Narrator,,0,0,0,,Và quả thật, có người mang máy quay theo.
+Dialogue: 0,0:01:22.18,0:01:25.03,Narrator,,0,0,0,,Đơn vị được điều tới gồm một thiếu tá và hai binh sĩ.
+Dialogue: 0,0:01:25.22,0:01:26.70,Narrator,,0,0,0,,Ba người, hai khẩu súng máy.
+Dialogue: 0,0:01:27.00,0:01:29.75,Narrator,,0,0,0,,Nếu chia đều, mỗi người phụ trách hơn sáu nghìn con.
+Dialogue: 0,0:01:30.40,0:01:32.50,Narrator,,0,0,0,,Ngày hai tháng mười một, chiến dịch bắt đầu.
+Dialogue: 0,0:01:32.68,0:01:34.90,Narrator,,0,0,0,,Toán lính phát hiện một đàn chừng năm mươi con.
+Dialogue: 0,0:01:35.04,0:01:36.97,Narrator,,0,0,0,,Họ tìm cách lùa chúng vào tầm bắn.
+Dialogue: 0,0:01:37.11,0:01:39.66,Narrator,,0,0,0,,Vừa nghe tiếng súng, cả đàn lập tức tách ra.
+Dialogue: 0,0:01:40.27,0:01:42.97,Narrator,,0,0,0,,Một nhóm chạy sang trái, một nhóm chạy sang phải.
+Dialogue: 0,0:01:43.06,0:01:45.56,Narrator,,0,0,0,,Vài con khác, có vẻ còn đổi ý giữa đường.
+Dialogue: 0,0:01:45.87,0:01:48.91,Narrator,,0,0,0,,Xạ thủ lia súng theo nhóm này, thì mất dấu nhóm kia.
+Dialogue: 0,0:01:49.15,0:01:52.34,Narrator,,0,0,0,,Bài tập bắn mục tiêu di động, đến đây là quá đạt yêu cầu.
+Dialogue: 0,0:01:52.82,0:01:54.29,Narrator,,0,0,0,,Hai ngày sau, họ đổi chỗ.
+Dialogue: 0,0:01:54.42,0:01:56.62,Narrator,,0,0,0,,Lần này, toán lính mai phục bên một đập nước.
+Dialogue: 0,0:01:56.85,0:01:59.42,Narrator,,0,0,0,,Hơn một nghìn con đà điểu, đang đi thẳng về phía họ.
+Dialogue: 0,0:01:59.72,0:02:00.73,Narrator,,0,0,0,,Không ai nhúc nhích.
+Dialogue: 0,0:02:00.87,0:02:02.75,Narrator,,0,0,0,,Cứ để chúng đến gần thêm chút nữa.
+Dialogue: 0,0:02:02.97,0:02:04.07,Narrator,,0,0,0,,Gần thêm chút nữa.
+Dialogue: 0,0:02:04.50,0:02:05.00,Narrator,,0,0,0,,Bắn!
+Dialogue: 0,0:02:06.55,0:02:07.79,Narrator,,0,0,0,,Mười hai con bị hạ.
+Dialogue: 0,0:02:08.00,0:02:09.02,Narrator,,0,0,0,,Rồi súng kẹt đạn.
+Dialogue: 0,0:02:10.63,0:02:13.60,Narrator,,0,0,0,,Trong lúc hai bên cùng tìm hiểu\Nxem chuyện gì vừa xảy ra,
+Dialogue: 0,0:02:13.82,0:02:15.10,Narrator,,0,0,0,,thì một bên đã đi hết.
+Dialogue: 0,0:02:15.46,0:02:17.65,Narrator,,0,0,0,,May mà vẫn còn một cái máy chạy rất đều.
+Dialogue: 0,0:02:18.06,0:02:19.04,Narrator,,0,0,0,,Máy quay phim.
+Dialogue: 0,0:02:19.91,0:02:22.95,Narrator,,0,0,0,,Không lùa được chim đến chỗ súng,\Nthì mang súng đến chỗ chim.
+Dialogue: 0,0:02:23.07,0:02:25.66,Narrator,,0,0,0,,Họ khiêng cả khẩu súng máy lên thùng một chiếc xe tải.
+Dialogue: 0,0:02:25.84,0:02:28.29,Narrator,,0,0,0,,Trên lý thuyết, cách này giải quyết được vấn đề.
+Dialogue: 0,0:02:28.56,0:02:30.28,Narrator,,0,0,0,,Trên thực tế, còn có ổ gà.
+Dialogue: 0,0:02:30.76,0:02:33.60,Narrator,,0,0,0,,Bánh trước vừa lọt xuống, nòng súng đã chĩa lên trời.
+Dialogue: 0,0:02:33.66,0:02:36.37,Narrator,,0,0,0,,Đến lượt bánh sau, xạ thủ lại ngắm thẳng xuống đất.
+Dialogue: 0,0:02:36.55,0:02:39.57,Narrator,,0,0,0,,Ở giữa trời và đất, đàn chim vẫn chạy rất bình thường.
+Dialogue: 0,0:02:39.92,0:02:43.06,Narrator,,0,0,0,,Còn nếu dựng thành phim hài,\Ncảnh này hẳn phải kết thúc thế này.
+Dialogue: 0,0:02:43.39,0:02:44.98,Narrator,,0,0,0,,Một con tạt ngang đầu xe.
+Dialogue: 0,0:02:45.05,0:02:47.22,Narrator,,0,0,0,,Tài xế đánh lái. Xạ thủ bay tiếp.
+Dialogue: 0,0:02:47.30,0:02:49.23,Narrator,,0,0,0,,Còn chiếc xe, dừng lại nhờ hàng rào.
+Dialogue: 0,0:02:49.86,0:02:53.04,Narrator,,0,0,0,,Sau sáu ngày, khoảng 2.500 viên đạn đã được bắn đi.
+Dialogue: 0,0:02:53.28,0:02:56.15,Narrator,,0,0,0,,Số chim bị hạ, có người ước tính chỉ vài chục con.
+Dialogue: 0,0:02:56.40,0:02:58.60,Narrator,,0,0,0,,Riêng hàng rào, xin tính thêm một đoạn.
+Dialogue: 0,0:02:59.37,0:03:01.17,Narrator,,0,0,0,,Tin tức bay về tận Quốc hội Úc.
+Dialogue: 0,0:03:01.36,0:03:04.02,Narrator,,0,0,0,,Trong lúc bàn xem ai xứng đáng được trao huân chương,
+Dialogue: 0,0:03:04.17,0:03:06.59,Narrator,,0,0,0,,một nghị sĩ đề nghị, cứ trao cho đà điểu.
+Dialogue: 0,0:03:06.88,0:03:09.17,Narrator,,0,0,0,,Vì từ đầu đến giờ, trận nào chúng cũng thắng.
+Dialogue: 0,0:03:09.85,0:03:11.66,Narrator,,0,0,0,,Giữa tháng mười một, quân đội trở lại.
+Dialogue: 0,0:03:11.88,0:03:14.43,Narrator,,0,0,0,,Đến tháng mười hai, bản báo cáo cuối cùng ghi nhận,
+Dialogue: 0,0:03:14.61,0:03:16.90,Narrator,,0,0,0,,9.860 viên đạn đã bắn.
+Dialogue: 0,0:03:17.18,0:03:19.39,Narrator,,0,0,0,,986 con đà điểu bị hạ.
+Dialogue: 0,0:03:19.76,0:03:21.86,Narrator,,0,0,0,,Trung bình, đúng mười viên cho một con.
+Dialogue: 0,0:03:22.45,0:03:26.19,Narrator,,0,0,0,,Trong báo cáo, viên chỉ huy còn tỏ ý\Nthán phục sức chịu đựng của chúng.
+Dialogue: 0,0:03:26.38,0:03:28.65,Narrator,,0,0,0,,Giá mà ông có cả một sư đoàn như thế.
+Dialogue: 0,0:03:29.03,0:03:31.21,Narrator,,0,0,0,,Quân đội rút về. Nông dân vẫn ở lại.
+Dialogue: 0,0:03:31.37,0:03:34.32,Narrator,,0,0,0,,Và họ còn một cách khác,\Nlĩnh tiền thưởng cho mỗi con chim.
+Dialogue: 0,0:03:34.50,0:03:37.36,Narrator,,0,0,0,,Chỉ trong sáu tháng của năm 1934,
+Dialogue: 0,0:03:37.53,0:03:39.73,Narrator,,0,0,0,,đã có hơn 57.000 lượt nhận thưởng.
+Dialogue: 0,0:03:40.19,0:03:43.18,Narrator,,0,0,0,,Rốt cuộc, thứ lên tiếng hiệu\Nquả nhất ở miền Tây nước Úc,
+Dialogue: 0,0:03:43.54,0:03:44.91,Narrator,,0,0,0,,lại chẳng phải tiếng súng.
+Dialogue: 0,0:03:45.52,0:03:46.57,Narrator,,0,0,0,,Mà là tiếng tiền.

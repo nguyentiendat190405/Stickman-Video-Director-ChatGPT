@@ -1,0 +1,59 @@
+[
+  {
+    "text": "Anh tung đồng xu để chọn người thắng.",
+    "start": 0.28,
+    "end": 2.16,
+    "accent": "tung",
+    "intent": "mở cược",
+    "lines": [
+      "Anh tung đồng xu",
+      "để chọn người thắng."
+    ]
+  },
+  {
+    "text": "Cô chọn mặt ngửa.",
+    "start": 2.28,
+    "end": 3.36,
+    "accent": "ngửa",
+    "intent": "quả quyết"
+  },
+  {
+    "text": "Đồng xu rơi xuống.",
+    "start": 3.63,
+    "end": 4.95,
+    "accent": "rơi",
+    "intent": "chờ"
+  },
+  {
+    "text": "Anh vẫn chưa mở tay.",
+    "start": 5.24,
+    "end": 6.48,
+    "accent": "chưa",
+    "intent": "ngập ngừng"
+  },
+  {
+    "text": "Cô mỉm cười.",
+    "start": 7.02,
+    "end": 7.94,
+    "accent": "cười",
+    "intent": "biết trước"
+  },
+  {
+    "text": "Chính anh vừa bảo tôi,",
+    "start": 8.2,
+    "end": 9.44,
+    "accent": "Chính anh",
+    "intent": "nhắc lại"
+  },
+  {
+    "text": "cả hai mặt đều là mặt ngửa.",
+    "start": 9.66,
+    "end": 11.3,
+    "accent": "hai mặt",
+    "intent": "tiết lộ",
+    "lines": [
+      "cả hai mặt",
+      "đều là mặt ngửa."
+    ]
+  }
+]

@@ -1,0 +1,55 @@
+1
+00:00:00,120 --> 00:00:03,221
+Trong phong bì là dữ liệu camera
+mà đội kỹ thuật vừa khôi phục.
+
+2
+00:00:03,480 --> 00:00:05,563
+Tôi cho anh đúng ba phút để tự khai.
+
+3
+00:00:05,850 --> 00:00:08,290
+Sau đó, tôi sẽ mở nó
+ra và ký lệnh bắt.
+
+4
+00:00:10,440 --> 00:00:13,280
+Nếu là kẻ trộm bình thường,
+lúc này tim đã đập loạn nhịp.
+
+5
+00:00:13,460 --> 00:00:15,020
+Hai tay có thể bắt đầu run.
+
+6
+00:00:15,830 --> 00:00:16,910
+Riêng Hưng thì khác.
+
+7
+00:00:18,130 --> 00:00:21,166
+Anh ta chẳng nhìn phong bì,
+chỉ thong thả sửa lại kính,
+
+8
+00:00:21,370 --> 00:00:23,250
+rồi nhìn thẳng vào mắt viên thám tử.
+
+9
+00:00:24,820 --> 00:00:27,820
+Thám tử, nếu các anh thật
+sự khôi phục được dữ liệu,
+
+10
+00:00:27,980 --> 00:00:30,100
+từ ổ cứng đã bị ghi đè ba lần,
+
+11
+00:00:30,280 --> 00:00:32,689
+thì chắc anh đã còng
+tay tôi ngay ngoài cửa.
+
+12
+00:00:32,900 --> 00:00:35,083
+Chứ đâu cần ngồi đây
+chơi trò đếm ngược.
+

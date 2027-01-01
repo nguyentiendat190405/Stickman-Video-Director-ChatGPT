@@ -1,0 +1,2051 @@
+{
+  "selected_voice": "Thiện Minh",
+  "selected": [
+    {
+      "line": "l00",
+      "take": "l00-0-2",
+      "voice": "Thiện Minh",
+      "text": "Đức vua vừa ban một sắc lệnh.",
+      "transcript": "Đức vua vừa ban một sắc lệnh.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Đức",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8119508624076843
+        },
+        {
+          "word": "vua",
+          "start": 0.2,
+          "end": 0.48,
+          "probability": 0.6716231405735016
+        },
+        {
+          "word": "vừa",
+          "start": 0.48,
+          "end": 0.72,
+          "probability": 0.9767722189426422
+        },
+        {
+          "word": "ban",
+          "start": 0.72,
+          "end": 0.82,
+          "probability": 0.7900794148445129
+        },
+        {
+          "word": "một",
+          "start": 0.82,
+          "end": 0.96,
+          "probability": 0.9169571995735168
+        },
+        {
+          "word": "sắc",
+          "start": 0.96,
+          "end": 1.2,
+          "probability": 0.7531392872333527
+        },
+        {
+          "word": "lệnh.",
+          "start": 1.2,
+          "end": 1.42,
+          "probability": 0.8308436274528503
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.52,
+        "speech_energy_spread_db": 18.35,
+        "nonquiet_fraction": 0.699,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-0",
+      "voice": "Thiện Minh",
+      "text": "Từ nay, phải cắt giảm giấy tờ!",
+      "transcript": "Từ nay phải cắt giảm giấy tờ.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.8248000741004944
+        },
+        {
+          "word": "nay",
+          "start": 0.16,
+          "end": 0.38,
+          "probability": 0.8411937952041626
+        },
+        {
+          "word": "phải",
+          "start": 0.38,
+          "end": 0.74,
+          "probability": 0.6826828718185425
+        },
+        {
+          "word": "cắt",
+          "start": 0.74,
+          "end": 1.0,
+          "probability": 0.9000760018825531
+        },
+        {
+          "word": "giảm",
+          "start": 1.0,
+          "end": 1.24,
+          "probability": 0.9013756910959879
+        },
+        {
+          "word": "giấy",
+          "start": 1.24,
+          "end": 1.42,
+          "probability": 0.9333271384239197
+        },
+        {
+          "word": "tờ.",
+          "start": 1.42,
+          "end": 1.68,
+          "probability": 0.9375927448272705
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.46,
+        "speech_energy_spread_db": 18.39,
+        "nonquiet_fraction": 0.702,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-1",
+      "voice": "Thiện Minh",
+      "text": "Viên quan gật đầu, đóng dấu.",
+      "transcript": "tuyên quan vệch đầu, đóng dấu.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "tuyên",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.7377396325270335
+        },
+        {
+          "word": "quan",
+          "start": 0.14,
+          "end": 0.28,
+          "probability": 0.9486966133117676
+        },
+        {
+          "word": "vệch",
+          "start": 0.28,
+          "end": 0.58,
+          "probability": 0.4308971365292867
+        },
+        {
+          "word": "đầu,",
+          "start": 0.58,
+          "end": 0.78,
+          "probability": 0.8946492671966553
+        },
+        {
+          "word": "đóng",
+          "start": 0.98,
+          "end": 1.14,
+          "probability": 0.8986407816410065
+        },
+        {
+          "word": "dấu.",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.832078218460083
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.73,
+        "speech_energy_spread_db": 16.09,
+        "nonquiet_fraction": 0.715,
+        "duration": 1.68
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-2",
+      "voice": "Thiện Minh",
+      "text": "Rồi ông xin nhà vua ký thêm...",
+      "transcript": "rồi ông xin nhà vua ký thêm.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "rồi",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.6073253750801086
+        },
+        {
+          "word": "ông",
+          "start": 0.14,
+          "end": 0.32,
+          "probability": 0.9599112868309021
+        },
+        {
+          "word": "xin",
+          "start": 0.32,
+          "end": 0.54,
+          "probability": 0.9594227969646454
+        },
+        {
+          "word": "nhà",
+          "start": 0.54,
+          "end": 0.7,
+          "probability": 0.9576172232627869
+        },
+        {
+          "word": "vua",
+          "start": 0.7,
+          "end": 0.98,
+          "probability": 0.9481272399425507
+        },
+        {
+          "word": "ký",
+          "start": 0.98,
+          "end": 1.2,
+          "probability": 0.8081195056438446
+        },
+        {
+          "word": "thêm.",
+          "start": 1.2,
+          "end": 1.42,
+          "probability": 0.995328813791275
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.2,
+        "speech_energy_spread_db": 16.05,
+        "nonquiet_fraction": 0.769,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-0",
+      "voice": "Thiện Minh",
+      "text": "ba bản sao của chính sắc lệnh ấy.",
+      "transcript": "3 bản sao của chính sách lệnh ấy.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "3",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.4926864206790924
+        },
+        {
+          "word": "bản",
+          "start": 0.22,
+          "end": 0.46,
+          "probability": 0.911507785320282
+        },
+        {
+          "word": "sao",
+          "start": 0.46,
+          "end": 0.68,
+          "probability": 0.8659328818321228
+        },
+        {
+          "word": "của",
+          "start": 0.68,
+          "end": 0.86,
+          "probability": 0.9945606589317322
+        },
+        {
+          "word": "chính",
+          "start": 0.86,
+          "end": 1.04,
+          "probability": 0.9797250628471375
+        },
+        {
+          "word": "sách",
+          "start": 1.04,
+          "end": 1.26,
+          "probability": 0.5196735113859177
+        },
+        {
+          "word": "lệnh",
+          "start": 1.26,
+          "end": 1.52,
+          "probability": 0.9767554998397827
+        },
+        {
+          "word": "ấy.",
+          "start": 1.52,
+          "end": 1.62,
+          "probability": 0.9470331072807312
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.49,
+        "speech_energy_spread_db": 18.02,
+        "nonquiet_fraction": 0.831,
+        "duration": 1.92
+      }
+    }
+  ],
+  "all_takes": [
+    {
+      "line": "l00",
+      "take": "l00-0-0",
+      "voice": "Thiện Minh",
+      "text": "Đức vua vừa ban một sắc lệnh.",
+      "transcript": "Đức vua vừa ban một sắc lạnh.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Đức",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.8115494549274445
+        },
+        {
+          "word": "vua",
+          "start": 0.24,
+          "end": 0.48,
+          "probability": 0.8456163108348846
+        },
+        {
+          "word": "vừa",
+          "start": 0.48,
+          "end": 0.68,
+          "probability": 0.989607572555542
+        },
+        {
+          "word": "ban",
+          "start": 0.68,
+          "end": 0.86,
+          "probability": 0.9079081416130066
+        },
+        {
+          "word": "một",
+          "start": 0.86,
+          "end": 1.02,
+          "probability": 0.811147928237915
+        },
+        {
+          "word": "sắc",
+          "start": 1.02,
+          "end": 1.26,
+          "probability": 0.6312515139579773
+        },
+        {
+          "word": "lạnh.",
+          "start": 1.26,
+          "end": 1.46,
+          "probability": 0.8297291994094849
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.26,
+        "speech_energy_spread_db": 20.11,
+        "nonquiet_fraction": 0.711,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-0-1",
+      "voice": "Thiện Minh",
+      "text": "Đức vua vừa ban một sắc lệnh.",
+      "transcript": "Đức vô vừa ban nổ sắc lạnh.",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Đức",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.8273800611495972
+        },
+        {
+          "word": "vô",
+          "start": 0.26,
+          "end": 0.5,
+          "probability": 0.8047459423542023
+        },
+        {
+          "word": "vừa",
+          "start": 0.5,
+          "end": 0.76,
+          "probability": 0.9648164212703705
+        },
+        {
+          "word": "ban",
+          "start": 0.76,
+          "end": 0.94,
+          "probability": 0.9192069172859192
+        },
+        {
+          "word": "nổ",
+          "start": 0.94,
+          "end": 1.08,
+          "probability": 0.29579003900289536
+        },
+        {
+          "word": "sắc",
+          "start": 1.08,
+          "end": 1.28,
+          "probability": 0.8084371387958527
+        },
+        {
+          "word": "lạnh.",
+          "start": 1.28,
+          "end": 1.48,
+          "probability": 0.7264977842569351
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.39,
+        "speech_energy_spread_db": 19.69,
+        "nonquiet_fraction": 0.723,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-0-2",
+      "voice": "Thiện Minh",
+      "text": "Đức vua vừa ban một sắc lệnh.",
+      "transcript": "Đức vua vừa ban một sắc lệnh.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Đức",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8119508624076843
+        },
+        {
+          "word": "vua",
+          "start": 0.2,
+          "end": 0.48,
+          "probability": 0.6716231405735016
+        },
+        {
+          "word": "vừa",
+          "start": 0.48,
+          "end": 0.72,
+          "probability": 0.9767722189426422
+        },
+        {
+          "word": "ban",
+          "start": 0.72,
+          "end": 0.82,
+          "probability": 0.7900794148445129
+        },
+        {
+          "word": "một",
+          "start": 0.82,
+          "end": 0.96,
+          "probability": 0.9169571995735168
+        },
+        {
+          "word": "sắc",
+          "start": 0.96,
+          "end": 1.2,
+          "probability": 0.7531392872333527
+        },
+        {
+          "word": "lệnh.",
+          "start": 1.2,
+          "end": 1.42,
+          "probability": 0.8308436274528503
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.52,
+        "speech_energy_spread_db": 18.35,
+        "nonquiet_fraction": 0.699,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-1-0",
+      "voice": "Hải Đăng",
+      "text": "Đức vua vừa ban một sắc lệnh.",
+      "transcript": "Đức vua vừa ban một sắc lệnh.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Đức",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.8206677138805389
+        },
+        {
+          "word": "vua",
+          "start": 0.3,
+          "end": 0.52,
+          "probability": 0.8201127052307129
+        },
+        {
+          "word": "vừa",
+          "start": 0.52,
+          "end": 0.74,
+          "probability": 0.9944394528865814
+        },
+        {
+          "word": "ban",
+          "start": 0.74,
+          "end": 0.92,
+          "probability": 0.8853748440742493
+        },
+        {
+          "word": "một",
+          "start": 0.92,
+          "end": 1.06,
+          "probability": 0.6942158341407776
+        },
+        {
+          "word": "sắc",
+          "start": 1.06,
+          "end": 1.26,
+          "probability": 0.5785292983055115
+        },
+        {
+          "word": "lệnh.",
+          "start": 1.26,
+          "end": 1.48,
+          "probability": 0.7033291657765707
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.97,
+        "speech_energy_spread_db": 18.26,
+        "nonquiet_fraction": 0.809,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-1-1",
+      "voice": "Hải Đăng",
+      "text": "Đức vua vừa ban một sắc lệnh.",
+      "transcript": "Đức vua vừa ban một sắc lệnh.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Đức",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.8239206671714783
+        },
+        {
+          "word": "vua",
+          "start": 0.26,
+          "end": 0.5,
+          "probability": 0.7553678750991821
+        },
+        {
+          "word": "vừa",
+          "start": 0.5,
+          "end": 0.7,
+          "probability": 0.9127973914146423
+        },
+        {
+          "word": "ban",
+          "start": 0.7,
+          "end": 0.86,
+          "probability": 0.916861891746521
+        },
+        {
+          "word": "một",
+          "start": 0.86,
+          "end": 1.0,
+          "probability": 0.8290006518363953
+        },
+        {
+          "word": "sắc",
+          "start": 1.0,
+          "end": 1.22,
+          "probability": 0.7539336681365967
+        },
+        {
+          "word": "lệnh.",
+          "start": 1.22,
+          "end": 1.46,
+          "probability": 0.8266949454943339
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.3,
+        "speech_energy_spread_db": 19.21,
+        "nonquiet_fraction": 0.822,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-1-2",
+      "voice": "Hải Đăng",
+      "text": "Đức vua vừa ban một sắc lệnh.",
+      "transcript": "Đức vua vừa ban một sắc lạnh.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Đức",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8999421000480652
+        },
+        {
+          "word": "vua",
+          "start": 0.2,
+          "end": 0.46,
+          "probability": 0.8667674958705902
+        },
+        {
+          "word": "vừa",
+          "start": 0.46,
+          "end": 0.7,
+          "probability": 0.9457537233829498
+        },
+        {
+          "word": "ban",
+          "start": 0.7,
+          "end": 0.86,
+          "probability": 0.8756184577941895
+        },
+        {
+          "word": "một",
+          "start": 0.86,
+          "end": 1.0,
+          "probability": 0.5664302706718445
+        },
+        {
+          "word": "sắc",
+          "start": 1.0,
+          "end": 1.22,
+          "probability": 0.60248863697052
+        },
+        {
+          "word": "lạnh.",
+          "start": 1.22,
+          "end": 1.38,
+          "probability": 0.9347912073135376
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.9,
+        "speech_energy_spread_db": 16.94,
+        "nonquiet_fraction": 0.815,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-0",
+      "voice": "Thiện Minh",
+      "text": "Từ nay, phải cắt giảm giấy tờ!",
+      "transcript": "Từ nay phải cắt giảm giấy tờ.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.8248000741004944
+        },
+        {
+          "word": "nay",
+          "start": 0.16,
+          "end": 0.38,
+          "probability": 0.8411937952041626
+        },
+        {
+          "word": "phải",
+          "start": 0.38,
+          "end": 0.74,
+          "probability": 0.6826828718185425
+        },
+        {
+          "word": "cắt",
+          "start": 0.74,
+          "end": 1.0,
+          "probability": 0.9000760018825531
+        },
+        {
+          "word": "giảm",
+          "start": 1.0,
+          "end": 1.24,
+          "probability": 0.9013756910959879
+        },
+        {
+          "word": "giấy",
+          "start": 1.24,
+          "end": 1.42,
+          "probability": 0.9333271384239197
+        },
+        {
+          "word": "tờ.",
+          "start": 1.42,
+          "end": 1.68,
+          "probability": 0.9375927448272705
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.46,
+        "speech_energy_spread_db": 18.39,
+        "nonquiet_fraction": 0.702,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-1",
+      "voice": "Thiện Minh",
+      "text": "Từ nay, phải cắt giảm giấy tờ!",
+      "transcript": "Từ nay phải cắt giảm giấy tờ.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.5838697850704193
+        },
+        {
+          "word": "nay",
+          "start": 0.16,
+          "end": 0.36,
+          "probability": 0.8514008522033691
+        },
+        {
+          "word": "phải",
+          "start": 0.36,
+          "end": 0.76,
+          "probability": 0.538311779499054
+        },
+        {
+          "word": "cắt",
+          "start": 0.76,
+          "end": 1.0,
+          "probability": 0.7643720209598541
+        },
+        {
+          "word": "giảm",
+          "start": 1.0,
+          "end": 1.26,
+          "probability": 0.9460405707359314
+        },
+        {
+          "word": "giấy",
+          "start": 1.26,
+          "end": 1.44,
+          "probability": 0.8384833633899689
+        },
+        {
+          "word": "tờ.",
+          "start": 1.44,
+          "end": 1.7,
+          "probability": 0.9490282833576202
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.04,
+        "speech_energy_spread_db": 15.9,
+        "nonquiet_fraction": 0.656,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-2",
+      "voice": "Thiện Minh",
+      "text": "Từ nay, phải cắt giảm giấy tờ!",
+      "transcript": "Từ nay, phải cắt giảm dấy tờ.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.8518178761005402
+        },
+        {
+          "word": "nay,",
+          "start": 0.16,
+          "end": 0.36,
+          "probability": 0.9566987156867981
+        },
+        {
+          "word": "phải",
+          "start": 0.56,
+          "end": 0.76,
+          "probability": 0.9352104663848877
+        },
+        {
+          "word": "cắt",
+          "start": 0.76,
+          "end": 1.02,
+          "probability": 0.8956470191478729
+        },
+        {
+          "word": "giảm",
+          "start": 1.02,
+          "end": 1.24,
+          "probability": 0.7996924122174581
+        },
+        {
+          "word": "dấy",
+          "start": 1.24,
+          "end": 1.42,
+          "probability": 0.4465233385562897
+        },
+        {
+          "word": "tờ.",
+          "start": 1.42,
+          "end": 1.7,
+          "probability": 0.930795282125473
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.88,
+        "speech_energy_spread_db": 16.0,
+        "nonquiet_fraction": 0.656,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-1-0",
+      "voice": "Hải Đăng",
+      "text": "Từ nay, phải cắt giảm giấy tờ!",
+      "transcript": "Từ nay phải cắt giảm giấy tờ.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8963917791843414
+        },
+        {
+          "word": "nay",
+          "start": 0.2,
+          "end": 0.38,
+          "probability": 0.9921790361404419
+        },
+        {
+          "word": "phải",
+          "start": 0.38,
+          "end": 0.62,
+          "probability": 0.8796077370643616
+        },
+        {
+          "word": "cắt",
+          "start": 0.62,
+          "end": 0.84,
+          "probability": 0.955914705991745
+        },
+        {
+          "word": "giảm",
+          "start": 0.84,
+          "end": 1.08,
+          "probability": 0.978756050268809
+        },
+        {
+          "word": "giấy",
+          "start": 1.08,
+          "end": 1.24,
+          "probability": 0.803051084280014
+        },
+        {
+          "word": "tờ.",
+          "start": 1.24,
+          "end": 1.46,
+          "probability": 0.9302278161048889
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.23,
+        "speech_energy_spread_db": 16.15,
+        "nonquiet_fraction": 0.764,
+        "duration": 1.68
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-1-1",
+      "voice": "Hải Đăng",
+      "text": "Từ nay, phải cắt giảm giấy tờ!",
+      "transcript": "Từ nay phải cắt giảm giấy tờ.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.9289394617080688
+        },
+        {
+          "word": "nay",
+          "start": 0.18,
+          "end": 0.34,
+          "probability": 0.9944713115692139
+        },
+        {
+          "word": "phải",
+          "start": 0.34,
+          "end": 0.54,
+          "probability": 0.9045617580413818
+        },
+        {
+          "word": "cắt",
+          "start": 0.54,
+          "end": 0.76,
+          "probability": 0.9378377199172974
+        },
+        {
+          "word": "giảm",
+          "start": 0.76,
+          "end": 1.02,
+          "probability": 0.9464112718900045
+        },
+        {
+          "word": "giấy",
+          "start": 1.02,
+          "end": 1.2,
+          "probability": 0.7447319626808167
+        },
+        {
+          "word": "tờ.",
+          "start": 1.2,
+          "end": 1.44,
+          "probability": 0.9393549859523773
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.74,
+        "speech_energy_spread_db": 19.8,
+        "nonquiet_fraction": 0.8,
+        "duration": 1.68
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-1-2",
+      "voice": "Hải Đăng",
+      "text": "Từ nay, phải cắt giảm giấy tờ!",
+      "transcript": "Từ nay phải cắt giảm giấy tờ.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Từ",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.9388768672943115
+        },
+        {
+          "word": "nay",
+          "start": 0.2,
+          "end": 0.38,
+          "probability": 0.9926856756210327
+        },
+        {
+          "word": "phải",
+          "start": 0.38,
+          "end": 0.78,
+          "probability": 0.8883118629455566
+        },
+        {
+          "word": "cắt",
+          "start": 0.78,
+          "end": 1.1,
+          "probability": 0.9351190626621246
+        },
+        {
+          "word": "giảm",
+          "start": 1.1,
+          "end": 1.44,
+          "probability": 0.9682159622510275
+        },
+        {
+          "word": "giấy",
+          "start": 1.44,
+          "end": 1.66,
+          "probability": 0.8262443542480469
+        },
+        {
+          "word": "tờ.",
+          "start": 1.66,
+          "end": 1.88,
+          "probability": 0.8314266502857208
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.55,
+        "speech_energy_spread_db": 13.91,
+        "nonquiet_fraction": 0.678,
+        "duration": 2.08
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-0",
+      "voice": "Thiện Minh",
+      "text": "Viên quan gật đầu, đóng dấu.",
+      "transcript": "",
+      "errors": 6,
+      "fit": true,
+      "score": 600.0,
+      "words": [],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.32,
+        "speech_energy_spread_db": 13.41,
+        "nonquiet_fraction": 0.733,
+        "duration": 1.68
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-1",
+      "voice": "Thiện Minh",
+      "text": "Viên quan gật đầu, đóng dấu.",
+      "transcript": "tuyên quan vệch đầu, đóng dấu.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "tuyên",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.7377396325270335
+        },
+        {
+          "word": "quan",
+          "start": 0.14,
+          "end": 0.28,
+          "probability": 0.9486966133117676
+        },
+        {
+          "word": "vệch",
+          "start": 0.28,
+          "end": 0.58,
+          "probability": 0.4308971365292867
+        },
+        {
+          "word": "đầu,",
+          "start": 0.58,
+          "end": 0.78,
+          "probability": 0.8946492671966553
+        },
+        {
+          "word": "đóng",
+          "start": 0.98,
+          "end": 1.14,
+          "probability": 0.8986407816410065
+        },
+        {
+          "word": "dấu.",
+          "start": 1.14,
+          "end": 1.36,
+          "probability": 0.832078218460083
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.73,
+        "speech_energy_spread_db": 16.09,
+        "nonquiet_fraction": 0.715,
+        "duration": 1.68
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-2",
+      "voice": "Thiện Minh",
+      "text": "Viên quan gật đầu, đóng dấu.",
+      "transcript": "Đóng giấu.",
+      "errors": 5,
+      "fit": true,
+      "score": 500.0,
+      "words": [
+        {
+          "word": "Đóng",
+          "start": 0.78,
+          "end": 1.22,
+          "probability": 0.32335858047008514
+        },
+        {
+          "word": "giấu.",
+          "start": 1.22,
+          "end": 1.44,
+          "probability": 0.7577941715717316
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.26,
+        "speech_energy_spread_db": 13.9,
+        "nonquiet_fraction": 0.715,
+        "duration": 1.68
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-1-0",
+      "voice": "Hải Đăng",
+      "text": "Viên quan gật đầu, đóng dấu.",
+      "transcript": "Viên quan cật đầu trồng dấu.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Viên",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7076614946126938
+        },
+        {
+          "word": "quan",
+          "start": 0.22,
+          "end": 0.36,
+          "probability": 0.9761402606964111
+        },
+        {
+          "word": "cật",
+          "start": 0.36,
+          "end": 0.58,
+          "probability": 0.4046994298696518
+        },
+        {
+          "word": "đầu",
+          "start": 0.58,
+          "end": 0.78,
+          "probability": 0.9832847714424133
+        },
+        {
+          "word": "trồng",
+          "start": 0.78,
+          "end": 1.0,
+          "probability": 0.39835552871227264
+        },
+        {
+          "word": "dấu.",
+          "start": 1.0,
+          "end": 1.26,
+          "probability": 0.8906784653663635
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.01,
+        "speech_energy_spread_db": 17.01,
+        "nonquiet_fraction": 0.852,
+        "duration": 1.52
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-1-1",
+      "voice": "Hải Đăng",
+      "text": "Viên quan gật đầu, đóng dấu.",
+      "transcript": "miên quan gật đầu, đồng dấu.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "miên",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.6183173954486847
+        },
+        {
+          "word": "quan",
+          "start": 0.2,
+          "end": 0.36,
+          "probability": 0.972105085849762
+        },
+        {
+          "word": "gật",
+          "start": 0.36,
+          "end": 0.58,
+          "probability": 0.48465652763843536
+        },
+        {
+          "word": "đầu,",
+          "start": 0.58,
+          "end": 0.8,
+          "probability": 0.990662157535553
+        },
+        {
+          "word": "đồng",
+          "start": 1.04,
+          "end": 1.26,
+          "probability": 0.7497619092464447
+        },
+        {
+          "word": "dấu.",
+          "start": 1.26,
+          "end": 1.54,
+          "probability": 0.86416095495224
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.65,
+        "speech_energy_spread_db": 15.59,
+        "nonquiet_fraction": 0.711,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-1-2",
+      "voice": "Hải Đăng",
+      "text": "Viên quan gật đầu, đóng dấu.",
+      "transcript": "viên quan cận đầu, đồng dấu.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "viên",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.7378204166889191
+        },
+        {
+          "word": "quan",
+          "start": 0.24,
+          "end": 0.36,
+          "probability": 0.9810071587562561
+        },
+        {
+          "word": "cận",
+          "start": 0.36,
+          "end": 0.58,
+          "probability": 0.527847170829773
+        },
+        {
+          "word": "đầu,",
+          "start": 0.58,
+          "end": 0.78,
+          "probability": 0.9795021414756775
+        },
+        {
+          "word": "đồng",
+          "start": 0.96,
+          "end": 1.08,
+          "probability": 0.3581084609031677
+        },
+        {
+          "word": "dấu.",
+          "start": 1.08,
+          "end": 1.34,
+          "probability": 0.8763120770454407
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.94,
+        "speech_energy_spread_db": 16.0,
+        "nonquiet_fraction": 0.777,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-0",
+      "voice": "Thiện Minh",
+      "text": "Rồi ông xin nhà vua ký thêm...",
+      "transcript": "Rồi, ông xin nhạc vua ký thêm.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Rồi,",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.8347497284412384
+        },
+        {
+          "word": "ông",
+          "start": 0.4,
+          "end": 0.48,
+          "probability": 0.9442486763000488
+        },
+        {
+          "word": "xin",
+          "start": 0.48,
+          "end": 0.7,
+          "probability": 0.9593767821788788
+        },
+        {
+          "word": "nhạc",
+          "start": 0.7,
+          "end": 0.94,
+          "probability": 0.8204003572463989
+        },
+        {
+          "word": "vua",
+          "start": 0.94,
+          "end": 1.12,
+          "probability": 0.902506023645401
+        },
+        {
+          "word": "ký",
+          "start": 1.12,
+          "end": 1.32,
+          "probability": 0.6817881166934967
+        },
+        {
+          "word": "thêm.",
+          "start": 1.32,
+          "end": 1.56,
+          "probability": 0.9952767193317413
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.57,
+        "speech_energy_spread_db": 18.32,
+        "nonquiet_fraction": 0.803,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-1",
+      "voice": "Thiện Minh",
+      "text": "Rồi ông xin nhà vua ký thêm...",
+      "transcript": "Rồi ông xin nhạc vua kỹ thêm.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Rồi",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.7282359302043915
+        },
+        {
+          "word": "ông",
+          "start": 0.3,
+          "end": 0.46,
+          "probability": 0.7987971901893616
+        },
+        {
+          "word": "xin",
+          "start": 0.46,
+          "end": 0.68,
+          "probability": 0.965368926525116
+        },
+        {
+          "word": "nhạc",
+          "start": 0.68,
+          "end": 0.92,
+          "probability": 0.9431626001993815
+        },
+        {
+          "word": "vua",
+          "start": 0.92,
+          "end": 1.06,
+          "probability": 0.7209183573722839
+        },
+        {
+          "word": "kỹ",
+          "start": 1.06,
+          "end": 1.26,
+          "probability": 0.6082630604505539
+        },
+        {
+          "word": "thêm.",
+          "start": 1.26,
+          "end": 1.44,
+          "probability": 0.9852302074432373
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.89,
+        "speech_energy_spread_db": 18.39,
+        "nonquiet_fraction": 0.83,
+        "duration": 1.68
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-2",
+      "voice": "Thiện Minh",
+      "text": "Rồi ông xin nhà vua ký thêm...",
+      "transcript": "rồi ông xin nhà vua ký thêm.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "rồi",
+          "start": 0.0,
+          "end": 0.14,
+          "probability": 0.6073253750801086
+        },
+        {
+          "word": "ông",
+          "start": 0.14,
+          "end": 0.32,
+          "probability": 0.9599112868309021
+        },
+        {
+          "word": "xin",
+          "start": 0.32,
+          "end": 0.54,
+          "probability": 0.9594227969646454
+        },
+        {
+          "word": "nhà",
+          "start": 0.54,
+          "end": 0.7,
+          "probability": 0.9576172232627869
+        },
+        {
+          "word": "vua",
+          "start": 0.7,
+          "end": 0.98,
+          "probability": 0.9481272399425507
+        },
+        {
+          "word": "ký",
+          "start": 0.98,
+          "end": 1.2,
+          "probability": 0.8081195056438446
+        },
+        {
+          "word": "thêm.",
+          "start": 1.2,
+          "end": 1.42,
+          "probability": 0.995328813791275
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.2,
+        "speech_energy_spread_db": 16.05,
+        "nonquiet_fraction": 0.769,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-1-0",
+      "voice": "Hải Đăng",
+      "text": "Rồi ông xin nhà vua ký thêm...",
+      "transcript": "Rồi, ông xin nhà vô kí thêm!",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Rồi,",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.8716028034687042
+        },
+        {
+          "word": "ông",
+          "start": 0.6,
+          "end": 0.68,
+          "probability": 0.9335425496101379
+        },
+        {
+          "word": "xin",
+          "start": 0.68,
+          "end": 0.88,
+          "probability": 0.9258487224578857
+        },
+        {
+          "word": "nhà",
+          "start": 0.88,
+          "end": 1.04,
+          "probability": 0.9513143301010132
+        },
+        {
+          "word": "vô",
+          "start": 1.04,
+          "end": 1.24,
+          "probability": 0.7427741885185242
+        },
+        {
+          "word": "kí",
+          "start": 1.24,
+          "end": 1.44,
+          "probability": 0.685181200504303
+        },
+        {
+          "word": "thêm!",
+          "start": 1.44,
+          "end": 1.62,
+          "probability": 0.9856058061122894
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.91,
+        "speech_energy_spread_db": 18.97,
+        "nonquiet_fraction": 0.796,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-1-1",
+      "voice": "Hải Đăng",
+      "text": "Rồi ông xin nhà vua ký thêm...",
+      "transcript": "rồi ông xin nhạc vua ký thêm.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "rồi",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.541710376739502
+        },
+        {
+          "word": "ông",
+          "start": 0.2,
+          "end": 0.4,
+          "probability": 0.9641000032424927
+        },
+        {
+          "word": "xin",
+          "start": 0.4,
+          "end": 0.58,
+          "probability": 0.6853073835372925
+        },
+        {
+          "word": "nhạc",
+          "start": 0.58,
+          "end": 0.82,
+          "probability": 0.849806030591329
+        },
+        {
+          "word": "vua",
+          "start": 0.82,
+          "end": 0.92,
+          "probability": 0.8428134024143219
+        },
+        {
+          "word": "ký",
+          "start": 0.92,
+          "end": 1.16,
+          "probability": 0.8232650458812714
+        },
+        {
+          "word": "thêm.",
+          "start": 1.16,
+          "end": 1.34,
+          "probability": 0.9866160154342651
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 5.98,
+        "speech_energy_spread_db": 16.41,
+        "nonquiet_fraction": 0.847,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-1-2",
+      "voice": "Hải Đăng",
+      "text": "Rồi ông xin nhà vua ký thêm...",
+      "transcript": "rồi ông xin nhập vụ kỳ thêm.",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "rồi",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.6858733892440796
+        },
+        {
+          "word": "ông",
+          "start": 0.2,
+          "end": 0.42,
+          "probability": 0.974942147731781
+        },
+        {
+          "word": "xin",
+          "start": 0.42,
+          "end": 0.66,
+          "probability": 0.8565311133861542
+        },
+        {
+          "word": "nhập",
+          "start": 0.66,
+          "end": 0.78,
+          "probability": 0.6260489821434021
+        },
+        {
+          "word": "vụ",
+          "start": 0.78,
+          "end": 0.88,
+          "probability": 0.46319615840911865
+        },
+        {
+          "word": "kỳ",
+          "start": 0.88,
+          "end": 1.06,
+          "probability": 0.6449061135450999
+        },
+        {
+          "word": "thêm.",
+          "start": 1.06,
+          "end": 1.26,
+          "probability": 0.9899417161941528
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.23,
+        "speech_energy_spread_db": 15.7,
+        "nonquiet_fraction": 0.799,
+        "duration": 1.52
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-0",
+      "voice": "Thiện Minh",
+      "text": "ba bản sao của chính sắc lệnh ấy.",
+      "transcript": "3 bản sao của chính sách lệnh ấy.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "3",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.4926864206790924
+        },
+        {
+          "word": "bản",
+          "start": 0.22,
+          "end": 0.46,
+          "probability": 0.911507785320282
+        },
+        {
+          "word": "sao",
+          "start": 0.46,
+          "end": 0.68,
+          "probability": 0.8659328818321228
+        },
+        {
+          "word": "của",
+          "start": 0.68,
+          "end": 0.86,
+          "probability": 0.9945606589317322
+        },
+        {
+          "word": "chính",
+          "start": 0.86,
+          "end": 1.04,
+          "probability": 0.9797250628471375
+        },
+        {
+          "word": "sách",
+          "start": 1.04,
+          "end": 1.26,
+          "probability": 0.5196735113859177
+        },
+        {
+          "word": "lệnh",
+          "start": 1.26,
+          "end": 1.52,
+          "probability": 0.9767554998397827
+        },
+        {
+          "word": "ấy.",
+          "start": 1.52,
+          "end": 1.62,
+          "probability": 0.9470331072807312
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.49,
+        "speech_energy_spread_db": 18.02,
+        "nonquiet_fraction": 0.831,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-1",
+      "voice": "Thiện Minh",
+      "text": "ba bản sao của chính sắc lệnh ấy.",
+      "transcript": "3 bản sao của chính sách lệnh ấy",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "3",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.4679546356201172
+        },
+        {
+          "word": "bản",
+          "start": 0.16,
+          "end": 0.34,
+          "probability": 0.6666956543922424
+        },
+        {
+          "word": "sao",
+          "start": 0.34,
+          "end": 0.58,
+          "probability": 0.7629072666168213
+        },
+        {
+          "word": "của",
+          "start": 0.58,
+          "end": 0.76,
+          "probability": 0.9921642541885376
+        },
+        {
+          "word": "chính",
+          "start": 0.76,
+          "end": 0.94,
+          "probability": 0.7419785857200623
+        },
+        {
+          "word": "sách",
+          "start": 0.94,
+          "end": 1.16,
+          "probability": 0.7262399792671204
+        },
+        {
+          "word": "lệnh",
+          "start": 1.16,
+          "end": 1.44,
+          "probability": 0.9118484854698181
+        },
+        {
+          "word": "ấy",
+          "start": 1.44,
+          "end": 1.5,
+          "probability": 0.9566728472709656
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 12.26,
+        "speech_energy_spread_db": 16.21,
+        "nonquiet_fraction": 0.794,
+        "duration": 1.92
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-2",
+      "voice": "Thiện Minh",
+      "text": "ba bản sao của chính sắc lệnh ấy.",
+      "transcript": "ba bản sao của chính sách lệnh ấy.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "ba",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.3553653955459595
+        },
+        {
+          "word": "bản",
+          "start": 0.18,
+          "end": 0.42,
+          "probability": 0.9487350583076477
+        },
+        {
+          "word": "sao",
+          "start": 0.42,
+          "end": 0.62,
+          "probability": 0.8387069702148438
+        },
+        {
+          "word": "của",
+          "start": 0.62,
+          "end": 0.82,
+          "probability": 0.990713357925415
+        },
+        {
+          "word": "chính",
+          "start": 0.82,
+          "end": 1.0,
+          "probability": 0.9798094034194946
+        },
+        {
+          "word": "sách",
+          "start": 1.0,
+          "end": 1.22,
+          "probability": 0.8027848899364471
+        },
+        {
+          "word": "lệnh",
+          "start": 1.22,
+          "end": 1.5,
+          "probability": 0.8677617907524109
+        },
+        {
+          "word": "ấy.",
+          "start": 1.5,
+          "end": 1.6,
+          "probability": 0.9224260449409485
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.5,
+        "speech_energy_spread_db": 17.84,
+        "nonquiet_fraction": 0.736,
+        "duration": 2.0
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-1-0",
+      "voice": "Hải Đăng",
+      "text": "ba bản sao của chính sắc lệnh ấy.",
+      "transcript": "Ba bản sao của chính sách lệnh ấy",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Ba",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.3418095111846924
+        },
+        {
+          "word": "bản",
+          "start": 0.2,
+          "end": 0.4,
+          "probability": 0.8676857352256775
+        },
+        {
+          "word": "sao",
+          "start": 0.4,
+          "end": 0.66,
+          "probability": 0.8574029803276062
+        },
+        {
+          "word": "của",
+          "start": 0.66,
+          "end": 0.82,
+          "probability": 0.9842998385429382
+        },
+        {
+          "word": "chính",
+          "start": 0.82,
+          "end": 0.96,
+          "probability": 0.9952821135520935
+        },
+        {
+          "word": "sách",
+          "start": 0.96,
+          "end": 1.22,
+          "probability": 0.7389038503170013
+        },
+        {
+          "word": "lệnh",
+          "start": 1.22,
+          "end": 1.44,
+          "probability": 0.9195862412452698
+        },
+        {
+          "word": "ấy",
+          "start": 1.44,
+          "end": 1.56,
+          "probability": 0.9384927749633789
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.52,
+        "speech_energy_spread_db": 16.51,
+        "nonquiet_fraction": 0.856,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-1-1",
+      "voice": "Hải Đăng",
+      "text": "ba bản sao của chính sắc lệnh ấy.",
+      "transcript": "Ba bản sao của chính sắc lệnh ấy.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Ba",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.3960844576358795
+        },
+        {
+          "word": "bản",
+          "start": 0.24,
+          "end": 0.4,
+          "probability": 0.6140480935573578
+        },
+        {
+          "word": "sao",
+          "start": 0.4,
+          "end": 0.64,
+          "probability": 0.9208098649978638
+        },
+        {
+          "word": "của",
+          "start": 0.64,
+          "end": 0.82,
+          "probability": 0.9834815859794617
+        },
+        {
+          "word": "chính",
+          "start": 0.82,
+          "end": 0.98,
+          "probability": 0.9989805817604065
+        },
+        {
+          "word": "sắc",
+          "start": 0.98,
+          "end": 1.24,
+          "probability": 0.7134957015514374
+        },
+        {
+          "word": "lệnh",
+          "start": 1.24,
+          "end": 1.48,
+          "probability": 0.9123544692993164
+        },
+        {
+          "word": "ấy.",
+          "start": 1.48,
+          "end": 1.56,
+          "probability": 0.9431689977645874
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.16,
+        "speech_energy_spread_db": 18.23,
+        "nonquiet_fraction": 0.79,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-1-2",
+      "voice": "Hải Đăng",
+      "text": "ba bản sao của chính sắc lệnh ấy.",
+      "transcript": "Ba bạn xong của chính xác lệnh ấy",
+      "errors": 3,
+      "fit": true,
+      "score": 300.0,
+      "words": [
+        {
+          "word": "Ba",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.3676324486732483
+        },
+        {
+          "word": "bạn",
+          "start": 0.24,
+          "end": 0.42,
+          "probability": 0.5444155335426331
+        },
+        {
+          "word": "xong",
+          "start": 0.42,
+          "end": 0.64,
+          "probability": 0.6833356469869614
+        },
+        {
+          "word": "của",
+          "start": 0.64,
+          "end": 0.74,
+          "probability": 0.8353151082992554
+        },
+        {
+          "word": "chính",
+          "start": 0.74,
+          "end": 0.88,
+          "probability": 0.7939050793647766
+        },
+        {
+          "word": "xác",
+          "start": 0.88,
+          "end": 1.12,
+          "probability": 0.706225574016571
+        },
+        {
+          "word": "lệnh",
+          "start": 1.12,
+          "end": 1.32,
+          "probability": 0.8817517757415771
+        },
+        {
+          "word": "ấy",
+          "start": 1.32,
+          "end": 1.42,
+          "probability": 0.8536046147346497
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.42,
+        "speech_energy_spread_db": 20.27,
+        "nonquiet_fraction": 0.848,
+        "duration": 1.68
+      }
+    }
+  ],
+  "reference_metrics": [],
+  "objective_errors": 3,
+  "fit": true,
+  "human_audition": "not_checked",
+  "method": "Blind ASR, sample durations, acoustic range; no reference identity cloning"
+}

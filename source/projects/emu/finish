@@ -1,0 +1,5 @@
+set -e
+../../env/voice/bin/python mix.py
+ffmpeg -v error -y -i subbed.mp4 -i mix.wav -map 0:v -map 1:a -af 'loudnorm=I=-16:TP=-2:LRA=9,aresample=48000' -c:v copy -c:a aac -b:a 192k -movflags +faststart -metadata title='Cuộc chiến đà điểu — Tây Úc, 1932' final.mp4
+node ../../vendor/scripts/autopilot.mjs verify --project "$PWD" --style B13
+ffmpeg -v info -i final.mp4 -vn -af ebur128=peak=true -f null - 2>&1|tail -13

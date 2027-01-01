@@ -1,0 +1,7 @@
+[{"take":"0-0","accent":"tung","intent":"mở cược","pause":0.12,"lines":["Anh tung đồng xu","để chọn người thắng."],"fx":[[0.49,"click",-0.2,0.5]]},
+{"take":"0-0","accent":"ngửa","intent":"quả quyết","pause":0.27},
+{"take":"0-0","accent":"rơi","intent":"chờ","pause":0.29,"fx":[[0.82,"coin",0,0.68]]},
+{"take":"0-0","accent":"chưa","intent":"ngập ngừng","pause":0.54},
+{"take":"0-0","accent":"cười","intent":"biết trước","pause":0.26},
+{"take":"0-0","accent":"Chính anh","intent":"nhắc lại","pause":0.22},
+{"take":"0-0","accent":"hai mặt","intent":"tiết lộ","pause":0.67,"lines":["cả hai mặt","đều là mặt ngửa."],"fx":[[0.86,"click",0.2,0.4]]}]

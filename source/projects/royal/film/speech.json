@@ -1,0 +1,71 @@
+[
+  {
+    "text": "\u0110\u1ee9c vua v\u1eeba ban m\u1ed9t s\u1eafc l\u1ec7nh.",
+    "start": 0.28,
+    "voice": "00.wav",
+    "stop_sample": 81939,
+    "stop": 1.7070625,
+    "caption_end": 1.8670624999999998,
+    "lines": [
+      "\u0110\u1ee9c vua v\u1eeba ban",
+      "m\u1ed9t s\u1eafc l\u1ec7nh."
+    ],
+    "fontSize": 56,
+    "speed": 1.0
+  },
+  {
+    "text": "T\u1eeb nay, ph\u1ea3i c\u1eaft gi\u1ea3m gi\u1ea5y t\u1edd!",
+    "start": 2.26,
+    "voice": "01.wav",
+    "stop_sample": 191822,
+    "stop": 3.9962916666666666,
+    "caption_end": 4.14,
+    "lines": [
+      "T\u1eeb nay, ph\u1ea3i c\u1eaft gi\u1ea3m",
+      "gi\u1ea5y t\u1edd!"
+    ],
+    "fontSize": 56,
+    "speed": 1.0
+  },
+  {
+    "text": "Vi\u00ean quan g\u1eadt \u0111\u1ea7u, \u0111\u00f3ng d\u1ea5u.",
+    "start": 4.5,
+    "voice": "02.wav",
+    "stop_sample": 287309,
+    "stop": 5.985604166666667,
+    "caption_end": 6.145604166666667,
+    "lines": [
+      "Vi\u00ean quan g\u1eadt \u0111\u1ea7u, \u0111\u00f3ng d\u1ea5u."
+    ],
+    "fontSize": 56,
+    "speed": 1.0
+  },
+  {
+    "text": "R\u1ed3i \u00f4ng xin nh\u00e0 vua k\u00fd th\u00eam...",
+    "start": 6.78,
+    "voice": "03.wav",
+    "stop_sample": 397934,
+    "stop": 8.290291666666667,
+    "caption_end": 8.450291666666667,
+    "lines": [
+      "R\u1ed3i \u00f4ng xin nh\u00e0 vua",
+      "k\u00fd th\u00eam..."
+    ],
+    "fontSize": 56,
+    "speed": 1.0
+  },
+  {
+    "text": "ba b\u1ea3n sao c\u1ee7a ch\u00ednh s\u1eafc l\u1ec7nh \u1ea5y.",
+    "start": 9.04,
+    "voice": "04.wav",
+    "stop_sample": 517917,
+    "stop": 10.7899375,
+    "caption_end": 10.9499375,
+    "lines": [
+      "ba b\u1ea3n sao",
+      "c\u1ee7a ch\u00ednh s\u1eafc l\u1ec7nh \u1ea5y."
+    ],
+    "fontSize": 56,
+    "speed": 1.0
+  }
+]

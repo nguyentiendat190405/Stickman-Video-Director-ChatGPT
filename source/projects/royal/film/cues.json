@@ -1,0 +1,53 @@
+[
+  {
+    "text": "Đức vua vừa ban một sắc lệnh.",
+    "start": 0.28,
+    "end": 2.08,
+    "accent": "sắc lệnh",
+    "intent": "trang trọng",
+    "lines": [
+      "Đức vua vừa ban",
+      "một sắc lệnh."
+    ]
+  },
+  {
+    "text": "Từ nay, phải cắt giảm giấy tờ!",
+    "start": 2.26,
+    "end": 4.14,
+    "accent": "cắt giảm",
+    "intent": "dứt khoát",
+    "lines": [
+      "Từ nay, phải cắt giảm",
+      "giấy tờ!"
+    ]
+  },
+  {
+    "text": "Viên quan gật đầu, đóng dấu.",
+    "start": 4.5,
+    "end": 6.22,
+    "accent": "đóng dấu",
+    "intent": "tỉnh bơ"
+  },
+  {
+    "text": "Rồi ông xin nhà vua ký thêm...",
+    "start": 6.78,
+    "end": 8.58,
+    "accent": "thêm",
+    "intent": "treo câu",
+    "lines": [
+      "Rồi ông xin nhà vua",
+      "ký thêm..."
+    ]
+  },
+  {
+    "text": "ba bản sao của chính sắc lệnh ấy.",
+    "start": 9.04,
+    "end": 11.0,
+    "accent": "ba",
+    "intent": "không cười",
+    "lines": [
+      "ba bản sao",
+      "của chính sắc lệnh ấy."
+    ]
+  }
+]

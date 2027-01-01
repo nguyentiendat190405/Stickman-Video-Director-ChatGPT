@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+import hashlib,sys,os,subprocess,json,re,argparse
+from pathlib import Path
+R=Path(__file__).resolve().parent
+def sha(f):return hashlib.sha256(f.read_bytes()).hexdigest()
+def read(f):return json.loads(f.read_text())
+def require(ok,msg):
+ if not ok:raise ValueError(msg)
+def files():
+ return {p.relative_to(R).as_posix():sha(p) for k in ['vendor','refs','boards','studio','sfx'] for p in (R/k).rglob('*') if p.is_file() and not {'__pycache__','node_modules'}.intersection(p.parts) and p.suffix!='.pyc'}
+def guard(style,manifest=None):
+ require(style in ['B11','B6','B13'],'Unsupported style')
+ want=read(R/'LOCK.json') if manifest is None else manifest
+ actual=files()
+ # Optional upstream example soundtracks and films only. All supplied assets,
+ # including these eight if restored, must match the original LOCK.
+ optional={'vendor/assets/b6/studio/reference/rock.mp4', 'vendor/assets/b6/studio/sound/zip/mix.wav', 'vendor/assets/b6/studio/reference/zip.mp4', 'vendor/assets/b6/studio/sound/beam/Andrew.mp3', 'vendor/assets/b6/studio/reference/beam.mp4', 'vendor/assets/b6/studio/sound/rock/Andrew.mp3', 'vendor/assets/b6/studio/sound/rock/mix.wav', 'vendor/assets/b6/studio/sound/beam/mix.wav'}
+ if style=='B6':
+  absent=optional-set(actual)
+  if absent:
+   want={k:v for k,v in want.items() if k not in absent}
+   print('B6 portable — %d optional upstream media files absent'%len(absent),file=sys.stderr)
+ diff=[k for k in set(actual)|set(want) if actual.get(k)!=want.get(k) and (style=='B6' or not k.startswith('vendor/assets/b6/'))]
+ require(not diff,'Changed or missing files: '+str(diff[:5]))
+def run(*args):subprocess.run(list(map(str,args)),check=True,cwd=R)
+def native(*args):run('node',R/'vendor/scripts/autopilot.mjs',*args)
+def py(script,*args):run(R/'env/voice/bin/python',R/'studio'/script,*args)
+def scene(f,style,digest):
+ require(sha(f)==digest,'Unreviewed board')
+ if style=='B6':
+  require(f.name=='shots.json' and isinstance(read(f),dict),'Studio 62 JSON only');return
+ code=f.read_text().replace("require('./cues.json')",'CUES')
+ require(f.name=='scene.cjs' and 'module.exports=' in code and 'actor(' in code,'Need native actors')
+ require(not re.search(r'\b(require|import|export|process|globalThis|eval|Function|fetch|constructor|canvas|drawImage|getContext|fillRect|beginPath|putImageData|spawn|execSync|Buffer|Image|class)\b|\.svg|\.png|\.jpe?g',code),'Foreign drawing or executable')
+ require(('actor(d,' in code and 'ink' in code) if style=='B11' else 'a.camera(' in code and 'actor(d,' not in code,'Painter mismatch')
+def main():
+ p=argparse.ArgumentParser(prog='netke')
+ p.add_argument('action',choices=['doctor','init','voice','rank','context','clock','render','qc'])
+ p.add_argument('project',type=Path,nargs='?');p.add_argument('--style',choices=['B11','B13','B6']);p.add_argument('--script',type=Path)
+ p.add_argument('--ratio',choices=['16:9','9:16'],default='9:16')
+ p.add_argument('--reviewed-sha256');p.add_argument('--beats')
+ a=p.parse_args();cmd=a.action
+ d=a.project.resolve() if a.project else None
+ if cmd=='doctor':
+  for s in ([a.style] if a.style else ['B6','B11','B13']):guard(s);print(s,'integrity OK')
+  return
+ if not d:p.error('Project folder required')
+ style=a.style if cmd=='init' else (d/'style').read_text().strip()
+ guard(style)
+ sys.path.insert(0,str(R/'studio'));import flow,timecode
+ os.environ['B_CAPTION_FONT']=str(R/'vendor/assets/fonts/NotoSans.ttf')
+ if cmd=='init':return flow.init(d,style,a.script.read_text())
+ film=d/'film';six=style=='B6'
+ story=read(d/'story.json');lines=story['lines'];plan=read(d/'direction.json')
+ require(len(lines)==len(plan)>0 and ' '.join(t['text'] for t in lines)==(d/'script.txt').read_text().strip(),'Script mismatch')
+ require(all(re.fullmatch('l[0-9]+',x['id']) for x in lines) and len(set(x['id'] for x in lines))==len(lines),'Invalid IDs')
+ require(all(0<=x['pause']<=4 and x['intent'] and x['accent'].strip() and x['accent'].casefold() in t['text'].casefold() for x,t in zip(plan,lines)),'Direction mismatch')
+ if cmd in ['voice','rank']:
+  if cmd=='voice':py('direct_takes.py',d);py('choose_takes.py',d)
+  flow.rank(d)
+  if cmd=='rank':return
+ if cmd in ['voice','context']:return py('context.py',d)
+ require(len({x['take'].split('-')[0] for x in plan})==1 and all(re.fullmatch('[0-9]+-[012]',x['take']) for x in plan),'Mixed narrator or invalid takes')
+ if cmd=='clock':
+  require(not film.exists(),'Create new revision')
+  if six:
+   py('six.py',d)
+   if a.ratio=='16:9':
+    p=film/'project.json';cfg=read(p)
+    cfg.update(width=1920,height=1080,ratio=a.ratio,formats={a.ratio:'shots.json'})
+    p.write_text(json.dumps(cfg,ensure_ascii=False,indent=2))
+   return
+  return timecode.clock(d,style,a.ratio)
+ movie=film/('preview.mp4' if six else 'final.mp4')
+ if cmd=='render':
+  file=film/('shots.json' if six else 'scene.cjs')
+  scene(file,style,a.reviewed_sha256)
+  require(not movie.exists(),'Refusing to replace existing film')
+  require(not any(x.is_symlink() or (x.suffix.lower() in ('.js','.mjs','.cjs','.py','.so','.node') and x!=file) for x in film.rglob('*')),'Unexpected code')
+  cues,clips,fx=timecode.clock(d,'B6')
+  if six:
+   project=film/'project.json';cfg=read(project)
+   require(cfg['scene']=='shots.json' and cfg['renderer']=='b6-studio-62' and cfg['voice']=={'path':'mix.wav'} and read(film/'timing.json')['cues']==cues and a.beats,'Check B6 binding & --beats')
+   require((film/'story.txt').read_text()==(d/'script.txt').read_text() and ' '.join(x['text'] for x in read(film/'captions.json'))==(d/'script.txt').read_text().strip(),'Stale story or subtitles')
+   require(read(film/'mix-lock.json')==dict(audio=sha(film/'mix.wav'),takes=[sha(x) for x in clips],direction=sha(d/'direction.json')),'Stale voice mix')
+   if any(not (R/k).exists() for k in read(R/'EXTERNAL.json')):
+    # Render authored Studio JSON with the unchanged native engine and the bound audio.
+    # Historic upstream demonstration videos are not needed by Plan or Screen.
+    base=R/'vendor/assets/b6/studio'
+    def portable(action,*args):
+     subprocess.run([str(R/'env/b6/bin/python'),'-B','studio.py',action,str(film),*map(str,args)],cwd=base,check=True,env={**os.environ,'B6_FONT':str(R/'vendor/assets/fonts/NotoSans.ttf')})
+    print('Studio 62 portable. Separate visual review required. No reference-pack signoff.')
+    portable('preflight')
+    frames=film/'frames';frames.mkdir(exist_ok=True)
+    portable('probe','--times',a.beats,'--out',frames)
+    portable('preview','--out',movie)
+    run(sys.executable,R/'caption_audit.py',film)
+   else:
+    def sixrun(*args):native(*args,'--python',R/'env/b6/bin/python')
+    sixrun('preflight',project);sixrun('probe',project,'--times',a.beats);sixrun('preview',project);sixrun('review-pack',project)
+    native('caption-check','--style',style,'--ratio',cfg['ratio'],'--script',film/'story.txt','--cues',film/'captions.json','--media',movie,'--output',film/'checkcap')
+    native('style-check','--style',style,'--ratio',cfg['ratio'],'--media',movie,'--beats',a.beats,'--output',film/'checkstyle')
+  else:
+   request=read(film/'request.json')
+   require(read(film/'effects.json')==fx and request['style']==style and request['story']==(d/'script.txt').read_text().strip() and read(film/'cues.json')==cues and all(sha(f)==sha(film/'voice'/('%02d.wav'%i)) for i,f in enumerate(clips)),'Stale scene or audio')
+   for verb in ['check','render','verify']:native(verb,'--project',film,'--style',style,'--trusted-code')
+ py('qc.py',movie)
+if __name__=='__main__':main()

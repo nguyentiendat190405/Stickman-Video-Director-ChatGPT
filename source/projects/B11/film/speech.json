@@ -1,0 +1,95 @@
+[
+  {
+    "text": "Anh tung \u0111\u1ed3ng xu \u0111\u1ec3 ch\u1ecdn ng\u01b0\u1eddi th\u1eafng.",
+    "start": 0.28,
+    "voice": "00.wav",
+    "stop_sample": 95434,
+    "stop": 1.9882083333333334,
+    "caption_end": 2.1482083333333333,
+    "lines": [
+      "Anh tung \u0111\u1ed3ng xu",
+      "\u0111\u1ec3 ch\u1ecdn ng\u01b0\u1eddi th\u1eafng."
+    ],
+    "fontSize": 60,
+    "speed": 1.0
+  },
+  {
+    "text": "C\u00f4 ch\u1ecdn m\u1eb7t ng\u1eeda.",
+    "start": 2.28,
+    "voice": "01.wav",
+    "stop_sample": 157193,
+    "stop": 3.2748541666666666,
+    "caption_end": 3.36,
+    "lines": [
+      "C\u00f4 ch\u1ecdn m\u1eb7t ng\u1eeda."
+    ],
+    "fontSize": 60,
+    "speed": 1.0
+  },
+  {
+    "text": "\u0110\u1ed3ng xu r\u01a1i xu\u1ed1ng.",
+    "start": 3.63,
+    "voice": "02.wav",
+    "stop_sample": 232135,
+    "stop": 4.836145833333333,
+    "caption_end": 4.95,
+    "lines": [
+      "\u0110\u1ed3ng xu r\u01a1i xu\u1ed1ng."
+    ],
+    "fontSize": 60,
+    "speed": 1.0
+  },
+  {
+    "text": "Anh v\u1eabn ch\u01b0a m\u1edf tay.",
+    "start": 5.24,
+    "voice": "03.wav",
+    "stop_sample": 303631,
+    "stop": 6.325645833333334,
+    "caption_end": 6.48,
+    "lines": [
+      "Anh v\u1eabn ch\u01b0a m\u1edf tay."
+    ],
+    "fontSize": 60,
+    "speed": 1.0
+  },
+  {
+    "text": "C\u00f4 m\u1ec9m c\u01b0\u1eddi.",
+    "start": 7.02,
+    "voice": "04.wav",
+    "stop_sample": 373418,
+    "stop": 7.779541666666667,
+    "caption_end": 7.94,
+    "lines": [
+      "C\u00f4 m\u1ec9m c\u01b0\u1eddi."
+    ],
+    "fontSize": 60,
+    "speed": 1.0
+  },
+  {
+    "text": "Ch\u00ednh anh v\u1eeba b\u1ea3o t\u00f4i,",
+    "start": 8.2,
+    "voice": "05.wav",
+    "stop_sample": 445753,
+    "stop": 9.286520833333332,
+    "caption_end": 9.44,
+    "lines": [
+      "Ch\u00ednh anh v\u1eeba b\u1ea3o t\u00f4i,"
+    ],
+    "fontSize": 60,
+    "speed": 1.0
+  },
+  {
+    "text": "c\u1ea3 hai m\u1eb7t \u0111\u1ec1u l\u00e0 m\u1eb7t ng\u1eeda.",
+    "start": 9.66,
+    "voice": "06.wav",
+    "stop_sample": 535558,
+    "stop": 11.157458333333333,
+    "caption_end": 11.3,
+    "lines": [
+      "c\u1ea3 hai m\u1eb7t",
+      "\u0111\u1ec1u l\u00e0 m\u1eb7t ng\u1eeda."
+    ],
+    "fontSize": 60,
+    "speed": 1.0
+  }
+]

@@ -1,0 +1,47 @@
+function flash(x,y,s,ang){
+ at(x,y,s,ang,()=>{P('M0 0L35 -22L31 -9L107 -2L38 9L49 27Z','#ffbd32','#e95918',3);P('M0 0L73 -1L21 6Z',W,null);L(123,1,480,1,'#ffe984',3)})
+}
+function scope(x,y,s){at(x,y,s,0,()=>{for(let j of [-1,1]){B(-20,-13+12*j,67,21,'#3f4741',K,3);B(31,-15+12*j,26,25,K);O(56,-3+12*j,7,12,'#559093',I,2);O(55,-7+12*j,2,5,W)}})}
+function lookout(x,y,s,drop=0){
+ grunt(x,y,s,1,{tilt:-.04+.04*wig(4),hand:[77,-225+drop*105],back:[113,-226+drop*102],prop:pt=>{scope(0,0,1);return pt(0,0)},wide:drop>.55,mouth:drop>.55?2:0},true)
+}
+if(h==='d'){
+ let dam=n>9, burst=n===4&&u>.21&&u<1.16||n===15&&u>.42&&u<1.48
+ let jam=n===17||n===18,err=since('d17'),hit=[.94,1.42,1.91,2.94,3.32,3.7].reduce((a,b)=>a+pulse(err-b+.07,.14),0)
+ function team(){
+ let kick=burst?A(S(t*28)):hit*.45,ang=n===7?.2*wig(7):-.023*kick
+ grunt(443-10*kick,538,1,1,{lean:jam?12*wig(7):11,tilt:jam?.14*wig(8):ang,wide:jam||n>=19,mouth:jam?2:n===7?-1:0,smirk:n===14||n===15,hand:[54,-103-88*(n===18?1-hit:0)],back:[136,-99],angry:burst?.65:0})
+ gun(579-8*kick,409+hit*4,1.09,ang,true)
+ if(burst&&kick>.32)flash(839-8*kick,401,1,ang)
+ if(jam)for(let i=0;i<3;i++){let f=(t*2.3+i*.3)%1;at(356+f*29,294+f*69,1,.62,()=>P('M0 -13Q-10 8 0 8Q11 8 0 -13','#74c8d5',I,1.5))}
+ }
+ if(n===1||n===3||n===10||n===12){land(dam?1:0);lookout(383,512,1.14,n===3?q(.44):0)
+ grunt(152,560,.87,1,{hand:[66,-140+19*wig(4)],wide:n===12})
+ for(let j=0;j<7;j++)bird(790+j*73+42*wig(1.5),391+j%3*32,.41, -1,5,j)
+ for(let j=0;j<31;j++)grass(17+j*21,575,2.6+.83*H(j*17),'#73702e')
+ if(n===1)tag('2 THÁNG 11');if(n===10)tag('4 THÁNG 11')
+ }else if(n===2||n===11||n===13){
+ land(dam?1:0)
+ let scale=n===13?1.19:n===2?.8:.59
+ for(let j=0;j<(n===11?30:11);j++)bird(130+(j%10)*132-50*p+H(j*7)*52,377+F(j/10)*61+S(j*42)*24,scale,-1,5,j)
+ if(n===13)bird(720-161*p,554,1.35,-1,6,0)
+ at(627+27*wig(2),342+11*wig(4),1,0,()=>{O(0,0,643,495,null,'#15191d',485);O(0,0,405,256,null,K,10);L(-105,0,105,0,K,2);L(0,-94,0,94,K,2);for(let i=-3;i<=3;i++)L(i*23,-6,i*23,6,K,2)})
+ if(n!==13)text(640,56,n===2?'KHOẢNG 50 CON':'> 1.000 CON',31,W)
+ }else if(n===5||n===6){land();flock(1280,398,.78,12,381,-1,70);flock(0,486,.84,12,471,1,49)
+ let X=n===5?530+291*p:821+182*S(p*5)
+ bird(X,553,1.29,n===5||p<.314||p>.943?1:-1,17);dust(X,552,1,t)
+ }else if(n===8){board();text(640,113,'MỤC TIÊU DI ĐỘNG',47,jade)
+ for(let i=0;i<3;i++){let x=640+350*(i-1)+70*S(4*t+i);O(x,330,139,139,null,red,4);O(x,330,97,97,null,red,4);O(x,330,40,40,red);bird(x,456,.91,i===1?-1:1,16,i)}
+ L(640,500,640,549,I,6);gun(640,490,.86,.1*wig(6))
+ }else if(n===9){land(1);carry(155+p*730,531+6*wig(13),.95,0,wig(13))}
+ else if(n===20||n===21){let close=n===21;a.camera(close?650:640,close?363:360,close?2.15:1,()=>{land(1);grunt(183,525,1,1,{wide:1,tilt:.12*wig(3)});cameraMan(539,544,1.16,1,0,true);bird(923,545,1.14,-1,0,0,0,1)})}
+ else{
+ let zoom=n===14?1.92:n===17?1.68:n===18?1.42:n===7?1.37:1
+ a.camera(zoom===1?640:n===14?484:554,n===14?293:zoom===1?360:333,zoom,()=>{
+ land(dam?1:0);if(n===4||n===15||n===16||n===7)flock(880,419,.67,19,319,1,61)
+ lookout(191,528,1,n>=16?1:0);team()
+ if(n===19){cameraMan(928,530,1.01,-1,0,true);flock(0,572,1.11,12,668)}
+ if(n===16)for(let j=0;j<6;j++)grass(900+j*58,522,2,'#9e6932')
+ })
+ }
+}

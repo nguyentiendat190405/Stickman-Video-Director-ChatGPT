@@ -1,0 +1,15 @@
+{
+  "seconds": 8.095838368999921,
+  "source": {
+    "input_i": "-15.87",
+    "input_tp": "-2.04",
+    "input_lra": "4.10",
+    "input_thresh": "-26.27",
+    "output_i": "-15.90",
+    "output_tp": "-2.00",
+    "output_lra": "4.10",
+    "output_thresh": "-26.31",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.10"
+  }
+}

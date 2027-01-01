@@ -1,0 +1,109 @@
+{
+  "motion_windows": [],
+  "schema_version": 3,
+  "ratio": "9:16",
+  "report_sha256": "c91f9d1be83374de34cb225ab97596fb9128da83b43d784ccd35956424ac075b",
+  "fingerprint": "3e9e8884620ec89a7547ef20cd56bab26cdd6a6fc2e30d959770b39b39ff5a8e",
+  "preview": {
+    "start": 0,
+    "end": 14,
+    "sha256": "f661b54369ba63afc40e9d4b0642716c4cd610f041410d0e350c691232edb66e"
+  },
+  "full_playback": {
+    "start": 0,
+    "end": 14,
+    "preview_sha256": "f661b54369ba63afc40e9d4b0642716c4cd610f041410d0e350c691232edb66e",
+    "speed": 1,
+    "observed": false
+  },
+  "review": {
+    "status": "pending"
+  },
+  "checks": [
+    {
+      "id": "reference_motion",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "hand_drawn_light",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "proportions_and_face",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "full_body_and_feet",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "camera_depth",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "contact_and_recovery",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "captions",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "id": "sound_and_sync",
+      "status": "pending",
+      "note": ""
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "beat": "Full body, first drops, lone umbrella",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "start": 1.1743,
+      "beat": "Notice old man awaiting",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "start": 2.04328,
+      "beat": "Offer umbrella, approach palms",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "start": 3.08606,
+      "beat": "Contact with same umbrella handle",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "start": 3.79,
+      "beat": "Old man invites to stall; raincoat in hand",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "start": 5.59003,
+      "beat": "New gift, matching hand contact",
+      "status": "pending",
+      "note": ""
+    },
+    {
+      "start": 7.83,
+      "beat": "Reaction and final two-shot under rain",
+      "status": "pending",
+      "note": ""
+    }
+  ],
+  "remaining_gaps": []
+}

@@ -1,0 +1,1380 @@
+{
+  "selected_voice": "Hải Đăng",
+  "selected": [
+    {
+      "line": "l00",
+      "take": "l00-0-0",
+      "voice": "Hải Đăng",
+      "text": "Anh tung đồng xu để chọn người thắng.",
+      "transcript": "Anh tung đồng xu để chọn người thắng.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.746050238609314
+        },
+        {
+          "word": "tung",
+          "start": 0.2,
+          "end": 0.42,
+          "probability": 0.5020067691802979
+        },
+        {
+          "word": "đồng",
+          "start": 0.42,
+          "end": 0.62,
+          "probability": 0.9033852219581604
+        },
+        {
+          "word": "xu",
+          "start": 0.62,
+          "end": 0.84,
+          "probability": 0.2256219983100891
+        },
+        {
+          "word": "để",
+          "start": 0.84,
+          "end": 1.04,
+          "probability": 0.9686846733093262
+        },
+        {
+          "word": "chọn",
+          "start": 1.04,
+          "end": 1.22,
+          "probability": 0.9625954329967499
+        },
+        {
+          "word": "người",
+          "start": 1.22,
+          "end": 1.36,
+          "probability": 0.9958001971244812
+        },
+        {
+          "word": "thắng.",
+          "start": 1.36,
+          "end": 1.64,
+          "probability": 0.9219679236412048
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.72,
+        "speech_energy_spread_db": 17.26,
+        "nonquiet_fraction": 0.851,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-0",
+      "voice": "Hải Đăng",
+      "text": "Cô chọn mặt ngửa.",
+      "transcript": "Cô chọn mặt ngừa.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cô",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7283637821674347
+        },
+        {
+          "word": "chọn",
+          "start": 0.18,
+          "end": 0.36,
+          "probability": 0.8396852910518646
+        },
+        {
+          "word": "mặt",
+          "start": 0.36,
+          "end": 0.52,
+          "probability": 0.747253030538559
+        },
+        {
+          "word": "ngừa.",
+          "start": 0.52,
+          "end": 0.78,
+          "probability": 0.8828561305999756
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.55,
+        "speech_energy_spread_db": 15.32,
+        "nonquiet_fraction": 0.723,
+        "duration": 1.04
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-0",
+      "voice": "Hải Đăng",
+      "text": "Đồng xu rơi xuống.",
+      "transcript": "Đồng sư rơi xuống.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Đồng",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.8553741276264191
+        },
+        {
+          "word": "sư",
+          "start": 0.24,
+          "end": 0.48,
+          "probability": 0.4627396799623966
+        },
+        {
+          "word": "rơi",
+          "start": 0.48,
+          "end": 0.74,
+          "probability": 0.837334156036377
+        },
+        {
+          "word": "xuống.",
+          "start": 0.74,
+          "end": 1.04,
+          "probability": 0.9971572756767273
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.9,
+        "speech_energy_spread_db": 17.31,
+        "nonquiet_fraction": 0.816,
+        "duration": 1.28
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-0",
+      "voice": "Hải Đăng",
+      "text": "Anh vẫn chưa mở tay.",
+      "transcript": "Anh vẫn chưa mở tay.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7065640091896057
+        },
+        {
+          "word": "vẫn",
+          "start": 0.22,
+          "end": 0.36,
+          "probability": 0.998145341873169
+        },
+        {
+          "word": "chưa",
+          "start": 0.36,
+          "end": 0.56,
+          "probability": 0.9963139891624451
+        },
+        {
+          "word": "mở",
+          "start": 0.56,
+          "end": 0.76,
+          "probability": 0.9433864951133728
+        },
+        {
+          "word": "tay.",
+          "start": 0.76,
+          "end": 0.9,
+          "probability": 0.9935750365257263
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.17,
+        "speech_energy_spread_db": 13.24,
+        "nonquiet_fraction": 0.761,
+        "duration": 1.2
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-0",
+      "voice": "Hải Đăng",
+      "text": "Cô mỉm cười.",
+      "transcript": "Cô Mìm Cười",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cô",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.534708097577095
+        },
+        {
+          "word": "Mìm",
+          "start": 0.18,
+          "end": 0.34,
+          "probability": 0.5690648208061854
+        },
+        {
+          "word": "Cười",
+          "start": 0.34,
+          "end": 0.56,
+          "probability": 0.7984122931957245
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.28,
+        "speech_energy_spread_db": 17.48,
+        "nonquiet_fraction": 0.682,
+        "duration": 0.88
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-0",
+      "voice": "Hải Đăng",
+      "text": "Chính anh vừa bảo tôi,",
+      "transcript": "Chính anh vừa bảo tôi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Chính",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8202835917472839
+        },
+        {
+          "word": "anh",
+          "start": 0.2,
+          "end": 0.3,
+          "probability": 0.787030816078186
+        },
+        {
+          "word": "vừa",
+          "start": 0.3,
+          "end": 0.5,
+          "probability": 0.9761647284030914
+        },
+        {
+          "word": "bảo",
+          "start": 0.5,
+          "end": 0.68,
+          "probability": 0.9382340312004089
+        },
+        {
+          "word": "tôi.",
+          "start": 0.68,
+          "end": 0.84,
+          "probability": 0.8861401677131653
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.22,
+        "speech_energy_spread_db": 13.96,
+        "nonquiet_fraction": 0.744,
+        "duration": 1.2
+      }
+    },
+    {
+      "line": "l06",
+      "take": "l06-0-1",
+      "voice": "Hải Đăng",
+      "text": "cả hai mặt đều là mặt ngửa.",
+      "transcript": "Cả hai mặt đều là mặt ngừa.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cả",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.713891476392746
+        },
+        {
+          "word": "hai",
+          "start": 0.16,
+          "end": 0.32,
+          "probability": 0.9105821847915649
+        },
+        {
+          "word": "mặt",
+          "start": 0.32,
+          "end": 0.5,
+          "probability": 0.9834049344062805
+        },
+        {
+          "word": "đều",
+          "start": 0.5,
+          "end": 0.76,
+          "probability": 0.9239296913146973
+        },
+        {
+          "word": "là",
+          "start": 0.76,
+          "end": 0.88,
+          "probability": 0.9826382994651794
+        },
+        {
+          "word": "mặt",
+          "start": 0.88,
+          "end": 1.08,
+          "probability": 0.8982172906398773
+        },
+        {
+          "word": "ngừa.",
+          "start": 1.08,
+          "end": 1.32,
+          "probability": 0.9237072765827179
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.76,
+        "speech_energy_spread_db": 10.87,
+        "nonquiet_fraction": 0.792,
+        "duration": 1.52
+      }
+    }
+  ],
+  "all_takes": [
+    {
+      "line": "l00",
+      "take": "l00-0-0",
+      "voice": "Hải Đăng",
+      "text": "Anh tung đồng xu để chọn người thắng.",
+      "transcript": "Anh tung đồng xu để chọn người thắng.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.746050238609314
+        },
+        {
+          "word": "tung",
+          "start": 0.2,
+          "end": 0.42,
+          "probability": 0.5020067691802979
+        },
+        {
+          "word": "đồng",
+          "start": 0.42,
+          "end": 0.62,
+          "probability": 0.9033852219581604
+        },
+        {
+          "word": "xu",
+          "start": 0.62,
+          "end": 0.84,
+          "probability": 0.2256219983100891
+        },
+        {
+          "word": "để",
+          "start": 0.84,
+          "end": 1.04,
+          "probability": 0.9686846733093262
+        },
+        {
+          "word": "chọn",
+          "start": 1.04,
+          "end": 1.22,
+          "probability": 0.9625954329967499
+        },
+        {
+          "word": "người",
+          "start": 1.22,
+          "end": 1.36,
+          "probability": 0.9958001971244812
+        },
+        {
+          "word": "thắng.",
+          "start": 1.36,
+          "end": 1.64,
+          "probability": 0.9219679236412048
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.72,
+        "speech_energy_spread_db": 17.26,
+        "nonquiet_fraction": 0.851,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-0-1",
+      "voice": "Hải Đăng",
+      "text": "Anh tung đồng xu để chọn người thắng.",
+      "transcript": "Anh tung đồng xù để chọn người thắng.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.662627100944519
+        },
+        {
+          "word": "tung",
+          "start": 0.16,
+          "end": 0.36,
+          "probability": 0.4321676194667816
+        },
+        {
+          "word": "đồng",
+          "start": 0.36,
+          "end": 0.58,
+          "probability": 0.9215844571590424
+        },
+        {
+          "word": "xù",
+          "start": 0.58,
+          "end": 0.84,
+          "probability": 0.5276039093732834
+        },
+        {
+          "word": "để",
+          "start": 0.84,
+          "end": 1.0,
+          "probability": 0.97223961353302
+        },
+        {
+          "word": "chọn",
+          "start": 1.0,
+          "end": 1.18,
+          "probability": 0.923879086971283
+        },
+        {
+          "word": "người",
+          "start": 1.18,
+          "end": 1.28,
+          "probability": 0.9966788291931152
+        },
+        {
+          "word": "thắng.",
+          "start": 1.28,
+          "end": 1.56,
+          "probability": 0.7616244852542877
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.72,
+        "speech_energy_spread_db": 14.72,
+        "nonquiet_fraction": 0.856,
+        "duration": 1.84
+      }
+    },
+    {
+      "line": "l00",
+      "take": "l00-0-2",
+      "voice": "Hải Đăng",
+      "text": "Anh tung đồng xu để chọn người thắng.",
+      "transcript": "Anh Tung đồng xu để chọn người thằng.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.6466480493545532
+        },
+        {
+          "word": "Tung",
+          "start": 0.16,
+          "end": 0.34,
+          "probability": 0.6357720792293549
+        },
+        {
+          "word": "đồng",
+          "start": 0.34,
+          "end": 0.52,
+          "probability": 0.8688694536685944
+        },
+        {
+          "word": "xu",
+          "start": 0.52,
+          "end": 0.78,
+          "probability": 0.5238447114825249
+        },
+        {
+          "word": "để",
+          "start": 0.78,
+          "end": 0.92,
+          "probability": 0.9155502319335938
+        },
+        {
+          "word": "chọn",
+          "start": 0.92,
+          "end": 1.12,
+          "probability": 0.8728621602058411
+        },
+        {
+          "word": "người",
+          "start": 1.12,
+          "end": 1.24,
+          "probability": 0.9946215152740479
+        },
+        {
+          "word": "thằng.",
+          "start": 1.24,
+          "end": 1.52,
+          "probability": 0.5822506695985794
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 10.25,
+        "speech_energy_spread_db": 14.84,
+        "nonquiet_fraction": 0.873,
+        "duration": 1.76
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-0",
+      "voice": "Hải Đăng",
+      "text": "Cô chọn mặt ngửa.",
+      "transcript": "Cô chọn mặt ngừa.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cô",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7283637821674347
+        },
+        {
+          "word": "chọn",
+          "start": 0.18,
+          "end": 0.36,
+          "probability": 0.8396852910518646
+        },
+        {
+          "word": "mặt",
+          "start": 0.36,
+          "end": 0.52,
+          "probability": 0.747253030538559
+        },
+        {
+          "word": "ngừa.",
+          "start": 0.52,
+          "end": 0.78,
+          "probability": 0.8828561305999756
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 7.55,
+        "speech_energy_spread_db": 15.32,
+        "nonquiet_fraction": 0.723,
+        "duration": 1.04
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-1",
+      "voice": "Hải Đăng",
+      "text": "Cô chọn mặt ngửa.",
+      "transcript": "Cô chọn mặt ngừa.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cô",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7008591145277023
+        },
+        {
+          "word": "chọn",
+          "start": 0.22,
+          "end": 0.38,
+          "probability": 0.7839390337467194
+        },
+        {
+          "word": "mặt",
+          "start": 0.38,
+          "end": 0.56,
+          "probability": 0.9347069561481476
+        },
+        {
+          "word": "ngừa.",
+          "start": 0.56,
+          "end": 0.78,
+          "probability": 0.9334482550621033
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 11.03,
+        "speech_energy_spread_db": 18.39,
+        "nonquiet_fraction": 0.762,
+        "duration": 1.04
+      }
+    },
+    {
+      "line": "l01",
+      "take": "l01-0-2",
+      "voice": "Hải Đăng",
+      "text": "Cô chọn mặt ngửa.",
+      "transcript": "Cô chọn mặt ngừa.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cô",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.6060443967580795
+        },
+        {
+          "word": "chọn",
+          "start": 0.26,
+          "end": 0.44,
+          "probability": 0.8370002210140228
+        },
+        {
+          "word": "mặt",
+          "start": 0.44,
+          "end": 0.58,
+          "probability": 0.8833571076393127
+        },
+        {
+          "word": "ngừa.",
+          "start": 0.58,
+          "end": 0.82,
+          "probability": 0.8383254408836365
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.6,
+        "speech_energy_spread_db": 19.59,
+        "nonquiet_fraction": 0.812,
+        "duration": 1.04
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-0",
+      "voice": "Hải Đăng",
+      "text": "Đồng xu rơi xuống.",
+      "transcript": "Đồng sư rơi xuống.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Đồng",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.8553741276264191
+        },
+        {
+          "word": "sư",
+          "start": 0.24,
+          "end": 0.48,
+          "probability": 0.4627396799623966
+        },
+        {
+          "word": "rơi",
+          "start": 0.48,
+          "end": 0.74,
+          "probability": 0.837334156036377
+        },
+        {
+          "word": "xuống.",
+          "start": 0.74,
+          "end": 1.04,
+          "probability": 0.9971572756767273
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.9,
+        "speech_energy_spread_db": 17.31,
+        "nonquiet_fraction": 0.816,
+        "duration": 1.28
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-1",
+      "voice": "Hải Đăng",
+      "text": "Đồng xu rơi xuống.",
+      "transcript": "Đồng xu dậy xuống.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Đồng",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.7799608111381531
+        },
+        {
+          "word": "xu",
+          "start": 0.26,
+          "end": 0.44,
+          "probability": 0.304584801197052
+        },
+        {
+          "word": "dậy",
+          "start": 0.44,
+          "end": 0.72,
+          "probability": 0.4915699064731598
+        },
+        {
+          "word": "xuống.",
+          "start": 0.72,
+          "end": 0.98,
+          "probability": 0.9979822337627411
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.38,
+        "speech_energy_spread_db": 16.22,
+        "nonquiet_fraction": 0.812,
+        "duration": 1.2
+      }
+    },
+    {
+      "line": "l02",
+      "take": "l02-0-2",
+      "voice": "Hải Đăng",
+      "text": "Đồng xu rơi xuống.",
+      "transcript": "Đồng sư dây xuống.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Đồng",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.8114213347434998
+        },
+        {
+          "word": "sư",
+          "start": 0.22,
+          "end": 0.42,
+          "probability": 0.4572250097990036
+        },
+        {
+          "word": "dây",
+          "start": 0.42,
+          "end": 0.64,
+          "probability": 0.7036778926849365
+        },
+        {
+          "word": "xuống.",
+          "start": 0.64,
+          "end": 0.92,
+          "probability": 0.9907342791557312
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 5.62,
+        "speech_energy_spread_db": 15.77,
+        "nonquiet_fraction": 0.862,
+        "duration": 1.12
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-0",
+      "voice": "Hải Đăng",
+      "text": "Anh vẫn chưa mở tay.",
+      "transcript": "Anh vẫn chưa mở tay.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7065640091896057
+        },
+        {
+          "word": "vẫn",
+          "start": 0.22,
+          "end": 0.36,
+          "probability": 0.998145341873169
+        },
+        {
+          "word": "chưa",
+          "start": 0.36,
+          "end": 0.56,
+          "probability": 0.9963139891624451
+        },
+        {
+          "word": "mở",
+          "start": 0.56,
+          "end": 0.76,
+          "probability": 0.9433864951133728
+        },
+        {
+          "word": "tay.",
+          "start": 0.76,
+          "end": 0.9,
+          "probability": 0.9935750365257263
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.17,
+        "speech_energy_spread_db": 13.24,
+        "nonquiet_fraction": 0.761,
+        "duration": 1.2
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-1",
+      "voice": "Hải Đăng",
+      "text": "Anh vẫn chưa mở tay.",
+      "transcript": "Anh vẫn chưa mở tay.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7370216250419617
+        },
+        {
+          "word": "vẫn",
+          "start": 0.18,
+          "end": 0.32,
+          "probability": 0.9975572824478149
+        },
+        {
+          "word": "chưa",
+          "start": 0.32,
+          "end": 0.54,
+          "probability": 0.996996283531189
+        },
+        {
+          "word": "mở",
+          "start": 0.54,
+          "end": 0.76,
+          "probability": 0.9901888966560364
+        },
+        {
+          "word": "tay.",
+          "start": 0.76,
+          "end": 0.92,
+          "probability": 0.9924152493476868
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.56,
+        "speech_energy_spread_db": 14.37,
+        "nonquiet_fraction": 0.821,
+        "duration": 1.2
+      }
+    },
+    {
+      "line": "l03",
+      "take": "l03-0-2",
+      "voice": "Hải Đăng",
+      "text": "Anh vẫn chưa mở tay.",
+      "transcript": "Anh vẫn chưa mở tay",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Anh",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7812678217887878
+        },
+        {
+          "word": "vẫn",
+          "start": 0.18,
+          "end": 0.34,
+          "probability": 0.9955997467041016
+        },
+        {
+          "word": "chưa",
+          "start": 0.34,
+          "end": 0.52,
+          "probability": 0.9927963614463806
+        },
+        {
+          "word": "mở",
+          "start": 0.52,
+          "end": 0.72,
+          "probability": 0.9917235672473907
+        },
+        {
+          "word": "tay",
+          "start": 0.72,
+          "end": 0.84,
+          "probability": 0.9935872554779053
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.69,
+        "speech_energy_spread_db": 14.59,
+        "nonquiet_fraction": 0.798,
+        "duration": 1.12
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-0",
+      "voice": "Hải Đăng",
+      "text": "Cô mỉm cười.",
+      "transcript": "Cô Mìm Cười",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cô",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.534708097577095
+        },
+        {
+          "word": "Mìm",
+          "start": 0.18,
+          "end": 0.34,
+          "probability": 0.5690648208061854
+        },
+        {
+          "word": "Cười",
+          "start": 0.34,
+          "end": 0.56,
+          "probability": 0.7984122931957245
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.28,
+        "speech_energy_spread_db": 17.48,
+        "nonquiet_fraction": 0.682,
+        "duration": 0.88
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-1",
+      "voice": "Hải Đăng",
+      "text": "Cô mỉm cười.",
+      "transcript": "Có mình cười",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Có",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.4283170700073242
+        },
+        {
+          "word": "mình",
+          "start": 0.16,
+          "end": 0.3,
+          "probability": 0.6022793650627136
+        },
+        {
+          "word": "cười",
+          "start": 0.3,
+          "end": 0.6,
+          "probability": 0.8373588025569916
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.04,
+        "speech_energy_spread_db": 14.18,
+        "nonquiet_fraction": 0.694,
+        "duration": 0.88
+      }
+    },
+    {
+      "line": "l04",
+      "take": "l04-0-2",
+      "voice": "Hải Đăng",
+      "text": "Cô mỉm cười.",
+      "transcript": "Cô mìm cười!",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cô",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.553426519036293
+        },
+        {
+          "word": "mìm",
+          "start": 0.2,
+          "end": 0.42,
+          "probability": 0.6729606886704763
+        },
+        {
+          "word": "cười!",
+          "start": 0.42,
+          "end": 0.7,
+          "probability": 0.9868564009666443
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 13.33,
+        "speech_energy_spread_db": 16.18,
+        "nonquiet_fraction": 0.71,
+        "duration": 0.96
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-0",
+      "voice": "Hải Đăng",
+      "text": "Chính anh vừa bảo tôi,",
+      "transcript": "Chính anh vừa bảo tôi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Chính",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8202835917472839
+        },
+        {
+          "word": "anh",
+          "start": 0.2,
+          "end": 0.3,
+          "probability": 0.787030816078186
+        },
+        {
+          "word": "vừa",
+          "start": 0.3,
+          "end": 0.5,
+          "probability": 0.9761647284030914
+        },
+        {
+          "word": "bảo",
+          "start": 0.5,
+          "end": 0.68,
+          "probability": 0.9382340312004089
+        },
+        {
+          "word": "tôi.",
+          "start": 0.68,
+          "end": 0.84,
+          "probability": 0.8861401677131653
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.22,
+        "speech_energy_spread_db": 13.96,
+        "nonquiet_fraction": 0.744,
+        "duration": 1.2
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-1",
+      "voice": "Hải Đăng",
+      "text": "Chính anh vừa bảo tôi,",
+      "transcript": "Chính anh vừa bảo tôi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Chính",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.7950073182582855
+        },
+        {
+          "word": "anh",
+          "start": 0.22,
+          "end": 0.34,
+          "probability": 0.7524561285972595
+        },
+        {
+          "word": "vừa",
+          "start": 0.34,
+          "end": 0.56,
+          "probability": 0.8725429773330688
+        },
+        {
+          "word": "bảo",
+          "start": 0.56,
+          "end": 0.72,
+          "probability": 0.9383355975151062
+        },
+        {
+          "word": "tôi.",
+          "start": 0.72,
+          "end": 0.84,
+          "probability": 0.9021716117858887
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.1,
+        "speech_energy_spread_db": 11.73,
+        "nonquiet_fraction": 0.761,
+        "duration": 1.2
+      }
+    },
+    {
+      "line": "l05",
+      "take": "l05-0-2",
+      "voice": "Hải Đăng",
+      "text": "Chính anh vừa bảo tôi,",
+      "transcript": "Chính anh vừa bảo tôi.",
+      "errors": 0,
+      "fit": true,
+      "score": 0.0,
+      "words": [
+        {
+          "word": "Chính",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.7111661732196808
+        },
+        {
+          "word": "anh",
+          "start": 0.2,
+          "end": 0.3,
+          "probability": 0.7555582523345947
+        },
+        {
+          "word": "vừa",
+          "start": 0.3,
+          "end": 0.5,
+          "probability": 0.9668550789356232
+        },
+        {
+          "word": "bảo",
+          "start": 0.5,
+          "end": 0.66,
+          "probability": 0.943482905626297
+        },
+        {
+          "word": "tôi.",
+          "start": 0.66,
+          "end": 0.8,
+          "probability": 0.936099648475647
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.07,
+        "speech_energy_spread_db": 14.59,
+        "nonquiet_fraction": 0.789,
+        "duration": 1.12
+      }
+    },
+    {
+      "line": "l06",
+      "take": "l06-0-0",
+      "voice": "Hải Đăng",
+      "text": "cả hai mặt đều là mặt ngửa.",
+      "transcript": "Các hai mặt đều là mặt ngừa.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Các",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.8388437628746033
+        },
+        {
+          "word": "hai",
+          "start": 0.16,
+          "end": 0.3,
+          "probability": 0.7508493661880493
+        },
+        {
+          "word": "mặt",
+          "start": 0.3,
+          "end": 0.52,
+          "probability": 0.9795202612876892
+        },
+        {
+          "word": "đều",
+          "start": 0.52,
+          "end": 0.84,
+          "probability": 0.9521547853946686
+        },
+        {
+          "word": "là",
+          "start": 0.84,
+          "end": 0.98,
+          "probability": 0.9882261157035828
+        },
+        {
+          "word": "mặt",
+          "start": 0.98,
+          "end": 1.18,
+          "probability": 0.9502644538879395
+        },
+        {
+          "word": "ngừa.",
+          "start": 1.18,
+          "end": 1.38,
+          "probability": 0.9525001049041748
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 8.96,
+        "speech_energy_spread_db": 13.09,
+        "nonquiet_fraction": 0.815,
+        "duration": 1.6
+      }
+    },
+    {
+      "line": "l06",
+      "take": "l06-0-1",
+      "voice": "Hải Đăng",
+      "text": "cả hai mặt đều là mặt ngửa.",
+      "transcript": "Cả hai mặt đều là mặt ngừa.",
+      "errors": 1,
+      "fit": true,
+      "score": 100.0,
+      "words": [
+        {
+          "word": "Cả",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.713891476392746
+        },
+        {
+          "word": "hai",
+          "start": 0.16,
+          "end": 0.32,
+          "probability": 0.9105821847915649
+        },
+        {
+          "word": "mặt",
+          "start": 0.32,
+          "end": 0.5,
+          "probability": 0.9834049344062805
+        },
+        {
+          "word": "đều",
+          "start": 0.5,
+          "end": 0.76,
+          "probability": 0.9239296913146973
+        },
+        {
+          "word": "là",
+          "start": 0.76,
+          "end": 0.88,
+          "probability": 0.9826382994651794
+        },
+        {
+          "word": "mặt",
+          "start": 0.88,
+          "end": 1.08,
+          "probability": 0.8982172906398773
+        },
+        {
+          "word": "ngừa.",
+          "start": 1.08,
+          "end": 1.32,
+          "probability": 0.9237072765827179
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 9.76,
+        "speech_energy_spread_db": 10.87,
+        "nonquiet_fraction": 0.792,
+        "duration": 1.52
+      }
+    },
+    {
+      "line": "l06",
+      "take": "l06-0-2",
+      "voice": "Hải Đăng",
+      "text": "cả hai mặt đều là mặt ngửa.",
+      "transcript": "Cá hai mặt đều là mặt ngừa.",
+      "errors": 2,
+      "fit": true,
+      "score": 200.0,
+      "words": [
+        {
+          "word": "Cá",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.7059317529201508
+        },
+        {
+          "word": "hai",
+          "start": 0.18,
+          "end": 0.32,
+          "probability": 0.4175416827201843
+        },
+        {
+          "word": "mặt",
+          "start": 0.32,
+          "end": 0.48,
+          "probability": 0.9539103209972382
+        },
+        {
+          "word": "đều",
+          "start": 0.48,
+          "end": 0.68,
+          "probability": 0.7651100158691406
+        },
+        {
+          "word": "là",
+          "start": 0.68,
+          "end": 0.8,
+          "probability": 0.9896466135978699
+        },
+        {
+          "word": "mặt",
+          "start": 0.8,
+          "end": 0.98,
+          "probability": 0.9778781831264496
+        },
+        {
+          "word": "ngừa.",
+          "start": 0.98,
+          "end": 1.24,
+          "probability": 0.806636244058609
+        }
+      ],
+      "acoustic": {
+        "pitch_p90_p10_semitones": 6.22,
+        "speech_energy_spread_db": 12.01,
+        "nonquiet_fraction": 0.837,
+        "duration": 1.44
+      }
+    }
+  ],
+  "reference_metrics": [],
+  "objective_errors": 4,
+  "fit": true,
+  "human_audition": "not_checked",
+  "method": "Blind ASR, sample durations, acoustic range; no reference identity cloning"
+}

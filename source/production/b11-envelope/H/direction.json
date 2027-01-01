@@ -1,0 +1,162 @@
+[
+  {
+    "accent": "thật sự",
+    "intent": "mỉa mai",
+    "rate": 4.0,
+    "pause": 0.16,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "ba lần",
+    "intent": "tự tin",
+    "rate": 3.85,
+    "pause": 0.18,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 3,
+    "normalizedASRErrors": 3
+  },
+  {
+    "accent": "còng tay",
+    "intent": "vặn lại",
+    "rate": 4.25,
+    "pause": 0.18,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "đếm ngược",
+    "intent": "đắc ý",
+    "rate": 3.9,
+    "pause": 0.7,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "sự thật",
+    "intent": "tăng nhịp",
+    "rate": 4.25,
+    "pause": 0.25,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "ở nhà",
+    "intent": "lập luận",
+    "rate": 4.3,
+    "pause": 0.14,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "hóa đơn",
+    "intent": "dồn dẫn chứng",
+    "rate": 4.35,
+    "pause": 0.16,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 5,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "bảo vệ",
+    "intent": "chuyển nghi vấn",
+    "rate": 4.35,
+    "pause": 0.18,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 4,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "đi ngủ",
+    "intent": "khinh thường",
+    "rate": 4.1,
+    "pause": 0.22,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "nợ ngân hàng",
+    "intent": "kết",
+    "rate": 4.2,
+    "pause": 0.5,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "sắp hết",
+    "intent": "giễu nhẹ",
+    "rate": 4.05,
+    "pause": 0.22,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "xé phong bì",
+    "intent": "thách thức",
+    "rate": 4.1,
+    "pause": 0.17,
+    "take": "0-2",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "tò mò",
+    "intent": "khiêu khích",
+    "rate": 3.8,
+    "pause": 0.65,
+    "take": "0-1",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 2
+  },
+  {
+    "accent": "đoán",
+    "intent": "ấp úng",
+    "rate": 3.7,
+    "pause": 0.2,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 0,
+    "normalizedASRErrors": 0
+  },
+  {
+    "accent": "xoay lệch",
+    "intent": "nói vội",
+    "rate": 4.55,
+    "pause": 0.14,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 2,
+    "normalizedASRErrors": 1
+  },
+  {
+    "accent": "chẳng quay thấy",
+    "intent": "phản xạ",
+    "rate": 4.65,
+    "pause": 0.7,
+    "take": "0-0",
+    "listen": false,
+    "asr_edits": 1,
+    "normalizedASRErrors": 1
+  }
+]

@@ -1,0 +1,28 @@
+name: Publish the verified Nét Kể 0.8 archive
+on:
+  push:
+    branches: [main]
+    paths: ['release/0.8.sha256']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reassemble and check the three films
+        run: |
+          set -euo pipefail
+          cat parts/NetKe-0.8.zip.?? > NetKe-0.8.zip
+          echo 'ffe8c603a1fe2976ec51a7838a5dac7b8f8dbd37dc95f0afe8b7d89bcce1269a  NetKe-0.8.zip' | sha256sum --check -
+          unzip -tq NetKe-0.8.zip
+          unzip -q NetKe-0.8.zip 'NetKe/videos/*'
+      - name: Publish once, with the original video files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v0.8.0 NetKe-0.8.zip NetKe/videos/B6.mp4 NetKe/videos/B11.mp4 NetKe/videos/B13.mp4 --target "$GITHUB_SHA" --title 'Nét Kể 0.8' --notes 'Bộ dựng và ba phim tiếng Việt. Tải NetKe-0.8.zip, giải nén và mở README.md. SHA-256 ffe8c603a1fe2976ec51a7838a5dac7b8f8dbd37dc95f0afe8b7d89bcce1269a.'

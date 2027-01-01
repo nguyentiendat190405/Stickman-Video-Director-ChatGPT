@@ -1,0 +1,14 @@
+/env/
+/voice/
+/local-home/
+.uv-cache/
+node_modules/
+__pycache__/
+*.pyc
+.env*
+*.partial
+/outputs/
+/projects/clean/?.mp4
+/projects/clean/mix.wav
+/projects/emu/mix.wav
+/projects/emu/part?/
